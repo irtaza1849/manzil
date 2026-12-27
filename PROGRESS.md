@@ -3,8 +3,38 @@
 New session: read this file and Manzil-plan.md first. Update this file after every piece of work.
 
 ## Now
-Steps 1 and 2 are done. Step 3 version 0.1.0 is installed on the owner's phone and tested by Claude over USB (27 December 2026).
-**Next:** the owner tests it by hand and reports problems; the owner checks Lesson 1 facts. Then Step 4 (small pieces, in the plan's build order).
+Version 1.0.0 is built, tested on emulators and published (27 December 2026).
+- Phone app: release/Manzil-1.0.0.apk, also on GitHub release v1.0.0. Installs over 0.1.0 and keeps progress.
+- PC app "Manzil Studio": pc-app/ (source), pc-app/installer/ManzilStudio-Setup-1.0.0.exe, also on the release.
+- Daily news job: .github/workflows/news.yml (06:30 Pakistan time). It skips quietly until the owner adds the GEMINI_API_KEY secret.
+**Next for the owner:** 1) add the Gemini key (phone Settings, PC app Settings, which can also set the GitHub secret); 2) check lessons l001-l010 (all marked "Needs owner review"); 3) make more lessons with Manzil Studio. Only 10 lessons exist: the 150-day course has lessons for days 1-2, the 100-day for day 1, the 365-day for days 1-5. Later days say "not written yet".
+
+## Version 1.0.0 (27 December 2026)
+Built:
+- Three courses, run side by side: 150 days x 1 h (5 lessons: 35 min lessons, 10 revision, 10 games, 5 news), 100 days x 2 h (10 lessons: 70/20/20/10), 365 days x 25 min (2 lessons: 15/5/3/2). Writing replaces games and news every 7th day (every 4th in the 100-day course). Content files: content/courses, content/index.json (syllabus order), content/lessons, content/vocab.json.
+- Day screen, course road per course, lesson player with tap-a-word Urdu meaning (Noto Nastaliq Urdu font, OFL), "Go deeper" step with an exam-style question, notes (key points, highlights, my mistakes filled in by itself).
+- Revision of missed questions after 1, 3, 7, 16, 35 days. Practice test (15 mixed questions, exam mode, score, accuracy, time, weak subjects, history).
+- Games, levels 1-10: timeline, word builder (Urdu hint), mental maths (60 s), memory palace.
+- News screen (reads news/latest.json from GitHub). Lessons and news download by themselves (Wi-Fi only by default) and are checked before saving.
+- Writing check: photo or gallery, blur check, EXIF rotation and manual rotate, a queue that survives no internet, Gemini typing exactly as written, owner fixes misreads, Gemini marking, notification.
+- Settings: theme, daily reminder (time picker), Wi-Fi only, backup save and restore (merge, never deletes), API key behind the password (starts "password", must be changed on first use, stored as a PBKDF2 hash; key encrypted with Android Keystore), model name. About screen with the FPSC statement.
+- Database upgraded to version 2 automatically (old progress kept).
+- Signing: same key as 0.1.0 (Android debug key), backup copy in D:\Irtaza\softwares\keys\manzil-signing.keystore. Keep it: updates need the same key.
+
+Tested by Claude on emulators (Android 16 and Android 11, made in D:\Irtaza\softwares\avd), using taps over adb and screenshots:
+- Upgrade from 0.1.0 with a lesson half done: progress kept, 150-day course picked up. Lesson reopened at step 3.
+- Day screen times for 150 and 365 days. Tap-a-word Urdu popup. Quiz: Next blocked until answered; wrong answer goes to revision and "My mistakes". Summary saved to notes. Go deeper. Finish marks the lesson done.
+- Moved the phone date 2 days ahead: the missed question came back in Revision, answered right, moved on.
+- All four games played to the end and levelled up. Practice test taken to the end with results.
+- API key: wrong password refused, "password" refused as the new password, new password set, fake key saved. Checked the settings file: key encrypted, password only as a hash.
+- Writing check: emulator camera photo, rotate, sent; reached Google, which refused the fake key; the app showed the error. Marking with a real key was NOT tested (no key; Claude must not use the owner's key).
+- News: "No news yet" state, and a test news file showed in the planned format (test file removed).
+- Dark mode (found and fixed unreadable text), reminder notification fired, alarm set with a 30-minute window. Backup saved, app data wiped, restore brought back lessons and game levels.
+- Android 11: installs, opens, lesson works, no crash.
+- Start time on the emulator: 1.7 to 2.1 s (slow software graphics, first start after install). The real phone did 0.3 to 0.8 s with 0.1.0; 1.0 not yet timed on a real phone.
+- PC app: 10 unit tests pass (all lessons valid, course minutes right, password gate, key encrypted with Windows DPAPI, fake Gemini draft and check). Installer installs, program opens, Lessons list loads, uninstall clean. Real Gemini drafting NOT tested (no key).
+- News job: 5 offline tests pass; real feeds fetched from this PC (Dawn, Tribune, BBC worked; The News feed is out of date; Al Jazeera refused this PC). The GitHub run with Gemini NOT tested (no secret yet).
+Not tested: a real phone with 1.0, very large text, slow phones, the real Gemini path anywhere.
 
 ## Owner's instructions, 27 December 2026 (owner is travelling, may be away a long time)
 - Owner is happy with 0.1.0. Courses must have real daily durations: 150 days x 1 hour, 100 days x 2 hours, 365 days x 20-30 minutes.
@@ -44,7 +74,7 @@ Steps 1 and 2 are done. Step 3 version 0.1.0 is installed on the owner's phone a
 - In Git Bash: set JAVA_HOME, ANDROID_HOME and GRADLE_USER_HOME (see below), then `./gradlew assembleRelease`.
 
 ## Owner's accounts
-- GitHub: https://github.com/irtaza1849 . Nothing pushed yet; ask before pushing.
+- GitHub: https://github.com/irtaza1849/manzil (public). Releases: https://github.com/irtaza1849/manzil/releases
 - Git commits here use name "irtaza1849" and a GitHub no-reply address, set for this folder only.
 
 ## Steps
@@ -81,7 +111,7 @@ Read from Windows System Information and folder names. No commands were run.
 
 ## Known problems and notes
 - The processor is one generation below Google's current minimum for Android Studio (8th generation Intel). Expected to work, but not tested.
-- Virtualization is off in the BIOS, so the Android emulator will not run. Plan: test on the owner's real phone.
+- Virtualization is now on (BIOS changed 27 December). Emulator works (WHPX).
 - C: has the least space. Suggestion: keep the Android SDK and Gradle cache on D: or E:. The owner has not decided yet.
 - Confirmed by commands on 27 December 2026: Git 2.56.1, Python 3.11.9, Java not installed (not on PATH, no JAVA_HOME).
 - Plugins: none enabled on the owner's Claude account, and none installed locally. No .claude folder was found in E:\Irtaza\tryv-app. This session only has the built-in Anthropic tools.

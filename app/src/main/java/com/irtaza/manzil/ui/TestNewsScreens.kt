@@ -97,7 +97,7 @@ fun TestScreen(app: AppController, courseId: String?) {
             Text("Answers", style = MaterialTheme.typography.titleMedium)
             questions.forEachIndexed { k, tq ->
                 val ok = answers.getOrNull(k) == tq.q.answer
-                Text("${k + 1}. ${tq.q.q}", style = MaterialTheme.typography.bodyLarge)
+                Text("${k + 1}. ${tq.q.q} (${repo.lessonInfo(tq.lessonId)?.title ?: ""})", style = MaterialTheme.typography.bodyLarge)
                 Text((if (ok) "✓ " else "✕ ") + "Answer: ${tq.q.options[tq.q.answer]}", style = MaterialTheme.typography.bodyMedium,
                     color = if (ok) com.irtaza.manzil.ui.theme.Brand.Correct else com.irtaza.manzil.ui.theme.Brand.Wrong)
             }
@@ -105,6 +105,7 @@ fun TestScreen(app: AppController, courseId: String?) {
             return@Page
         }
         val tq = questions[i]
+        Text("From the lesson: " + (repo.lessonInfo(tq.lessonId)?.title ?: tq.lessonId), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Text("Question ${i + 1} of ${questions.size} · ${seconds / 60}:%02d".format(seconds % 60), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
         QuestionBlock(tq.q, answers.getOrNull(i) ?: -1, showFeedback = false) { c ->
             if (answers.size == i) answers.add(c)

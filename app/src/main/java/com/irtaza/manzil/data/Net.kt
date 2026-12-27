@@ -39,7 +39,9 @@ object Http {
             val code = c.responseCode
             if (code !in 200..299) {
                 val err = runCatching { c.errorStream?.bufferedReader()?.use { it.readText() } }.getOrNull().orEmpty()
-                throw HttpError(code, "HTTP $code ${err.take(300)}")
+                // Google sends {"error": {"message": "..."}}; keep just the message.
+                val msg = runCatching { JSONObject(err).getJSONObject("error").getString("message") }.getOrNull() ?: err.take(200)
+                throw HttpError(code, msg)
             }
             return c.inputStream.bufferedReader().use { it.readText() }
         } finally {
@@ -139,8 +141,9 @@ object Sync {
 
     fun newsFile(context: Context) = File(context.filesDir, "news/latest.json")
 
+    /** False when there is no news file yet (the daily job has not run). */
     fun news(context: Context): Boolean {
-        val text = Http.get("$BASE/news/latest.json")
+        val text = try { Http.get("$BASE/news/latest.json") } catch (e: HttpError) { if (e.code == 404) return false else throw e }
         News.parse(JSONObject(text)) // throws if bad
         newsFile(context).apply { parentFile?.mkdirs() }.writeText(text)
         return true

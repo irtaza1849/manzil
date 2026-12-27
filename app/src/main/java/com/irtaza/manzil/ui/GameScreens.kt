@@ -84,12 +84,13 @@ fun GameScreen(app: AppController, gameId: String, courseId: String?, day: Int) 
         if (r != null) {
             val (score, max) = r
             val passed = max > 0 && score * 10 >= max * 8
-            Text("$score of $max", style = MaterialTheme.typography.displaySmall, color = MaterialTheme.colorScheme.primary)
+            Text(if (gameId == "maths") "$score correct" else "$score of $max", style = MaterialTheme.typography.displaySmall, color = MaterialTheme.colorScheme.primary)
             Text(
                 if (passed && stat.level < MAX_LEVEL) "Well done. Level ${stat.level} unlocked." else if (passed) "Top level. Excellent."
                 else "Score 80% to reach the next level. Each try makes it stick.",
                 style = MaterialTheme.typography.titleMedium,
             )
+            if (gameId == "maths") Text("The aim at this level was $max.", style = MaterialTheme.typography.bodyMedium)
             Row(horizontalArrangement = Arrangement.spacedBy(LocalSpacing.current.s)) {
                 Button(onClick = { result = null; round++ }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Play again") }
                 OutlinedButton(onClick = { app.back() }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Done") }
@@ -112,7 +113,8 @@ private fun yearOf(s: String): Int? = Regex("\\d{3,4}").find(s)?.value?.toIntOrN
 
 private fun allEvents(app: AppController): List<TimelineItem> =
     app.repo.index.lessons.mapNotNull { app.repo.lesson(it.id) }
-        .flatMap { l -> l.steps.filterIsInstance<Step.Timeline>().flatMap { it.items } }
+        // The lesson name gives each event its context (an event may say "it" about the lesson's topic).
+        .flatMap { l -> l.steps.filterIsInstance<Step.Timeline>().flatMap { s -> s.items.map { TimelineItem(it.year, "${it.text} (${l.title})") } } }
         .filter { yearOf(it.year) != null }
         .distinctBy { yearOf(it.year) }
 
@@ -297,7 +299,7 @@ private fun PalaceGame(app: AppController, level: Int, round: Int, finish: (Int,
         return
     }
     val options = remember(i) { facts.shuffled(Random(i * 13L + round)) }
-    Text("Room ${i + 1} of ${rooms.size}: what is in the ${rooms[i].lowercase()}?", style = MaterialTheme.typography.titleMedium)
+    Text("Room ${i + 1} of ${rooms.size}: ${rooms[i]}. What did you place here?", style = MaterialTheme.typography.titleMedium)
     options.forEach { f ->
         val idx = options.indexOf(f)
         OptionRow(

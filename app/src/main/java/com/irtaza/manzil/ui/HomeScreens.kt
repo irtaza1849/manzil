@@ -70,7 +70,7 @@ fun HomeScreen(app: AppController) {
             enrolled.forEach { c -> CourseCard(app, c) }
             val due = repo.dueReviews().size
             Text("Practice", style = MaterialTheme.typography.titleMedium)
-            MenuCard("Revision", if (due > 0) "$due questions to revise today" else "Nothing due today", if (due > 0) "$due" else "") {
+            MenuCard("Revision", if (due > 0) "$due ${if (due == 1) "question" else "questions"} to revise today" else "Nothing due today", if (due > 0) "$due" else "") {
                 app.open(Screen.Revision(null, 0))
             }
             MenuCard("Games", "Timeline, word builder, mental maths, memory palace") { app.open(Screen.Games(null, 0)) }
@@ -250,7 +250,7 @@ fun DayScreen(app: AppController, courseId: String, day: Int) {
         Text("2. Revision · ${p.revision} min", style = MaterialTheme.typography.titleMedium)
         MenuCard(
             "Revise missed questions",
-            if (due > 0) "$due questions due" else "Nothing due. Questions you miss come back after 1, 3, 7, 16 and 35 days.",
+            if (due > 0) "$due ${if (due == 1) "question" else "questions"} due" else "Nothing due. Questions you miss come back after 1, 3, 7, 16 and 35 days.",
             if (repo.partDone(courseId, day, "revision")) "Done ✓" else "Open",
         ) { app.open(Screen.Revision(courseId, day)) }
 

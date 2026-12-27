@@ -138,7 +138,10 @@ class CheckWorker(context: Context, params: WorkerParameters) : CoroutineWorker(
                     repo.updateJob(job.copy(error = "Waiting to try again (${e.code})."))
                     retry = true
                 } else {
-                    repo.updateJob(job.copy(status = "failed", error = e.message ?: "Error ${e.code}"))
+                    val keyProblem = e.code == 403 || (e.message ?: "").contains("API key", ignoreCase = true)
+                    repo.updateJob(job.copy(status = "failed", error =
+                        if (keyProblem) "Google did not accept the API key. Change it in Settings, then tap Try again."
+                        else "Google could not check this page (${e.code}): ${e.message}"))
                 }
             } catch (e: IOException) {
                 repo.updateJob(job.copy(error = "No internet. Will try again."))
@@ -187,13 +190,15 @@ object Reminder {
             set(Calendar.SECOND, 0); set(Calendar.MILLISECOND, 0)
             if (timeInMillis <= System.currentTimeMillis()) add(Calendar.DAY_OF_YEAR, 1)
         }
-        am.setInexactRepeating(AlarmManager.RTC_WAKEUP, cal.timeInMillis, AlarmManager.INTERVAL_DAY, pi)
+        // A 30-minute window: on time without the special "exact alarm" permission. Re-armed each day by the receiver.
+        am.setWindow(AlarmManager.RTC_WAKEUP, cal.timeInMillis, 30 * 60 * 1000L, pi)
     }
 }
 
 class ReminderReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         Notify.show(context, Notify.CH_REMINDER, 1, "Manzil", "Today's step is ready. One step closer every day.")
+        Reminder.schedule(context) // tomorrow
     }
 }
 

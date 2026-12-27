@@ -213,6 +213,9 @@ fun JobScreen(app: AppController, jobId: Long) {
             "done" -> MarkResult(job)
             "failed" -> {
                 Panel { Text("Something went wrong", style = MaterialTheme.typography.titleMedium); Text(job.error, style = MaterialTheme.typography.bodyMedium) }
+                if (job.error.contains("API key")) {
+                    OutlinedButton(onClick = { app.open(Screen.Settings) }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Open Settings") }
+                }
                 Button(onClick = {
                     scope.launch {
                         app.repo.updateJob(job.copy(status = if (job.ocrText.isBlank()) "queued_ocr" else "queued_mark", error = ""))

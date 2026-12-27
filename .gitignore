@@ -12,3 +12,9 @@ captures/
 # Claude tools (third-party skills), not part of the app
 .claude/
 skills-lock.json
+
+# PC app build output
+pc-app/dist/
+pc-app/installer-output/
+__pycache__/
+*.pyc

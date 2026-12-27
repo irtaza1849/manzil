@@ -6,6 +6,15 @@ New session: read this file and Manzil-plan.md first. Update this file after eve
 Steps 1 and 2 are done. Step 3 version 0.1.0 is installed on the owner's phone and tested by Claude over USB (27 December 2026).
 **Next:** the owner tests it by hand and reports problems; the owner checks Lesson 1 facts. Then Step 4 (small pieces, in the plan's build order).
 
+## Owner's instructions, 27 December 2026 (owner is travelling, may be away a long time)
+- Owner is happy with 0.1.0. Courses must have real daily durations: 150 days x 1 hour, 100 days x 2 hours, 365 days x 20-30 minutes.
+- Build the complete app in one go, plus the PC lesson-maker app with a Windows installer.
+- GitHub repo is PUBLIC. Put the Android APK in a GitHub release and the PC app in its own folder/release.
+- Copy the installable files to this PC's Desktop (C:\Users\STC\Desktop).
+- Claude has full authority to work alone. Still: never put keys or passwords in the repo or app.
+- GitHub CLI 2.108.0 is in D:\Irtaza\softwares\gh (SHA-256 checked).
+- Owner is turning on virtualization in BIOS so the Android emulator can be used for testing.
+
 ## Step 3 status (version 0.1.0)
 - Release APK: release\Manzil-0.1.0.apk (1.1 MB), signed with the debug key.
 - Test phone: Tecno CM6, Android 16 (API 36), 1080x2436. Connected with USB debugging; adb is in D:\Irtaza\softwares\Android\Sdk\platform-tools.

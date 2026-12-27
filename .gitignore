@@ -8,3 +8,7 @@ local.properties
 captures/
 *.apk
 !release/*.apk
+
+# Claude tools (third-party skills), not part of the app
+.claude/
+skills-lock.json

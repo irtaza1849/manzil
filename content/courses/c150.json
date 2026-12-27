@@ -1,0 +1,9 @@
+{
+  "id": "c150",
+  "title": "150-day foundation",
+  "subtitle": "1 hour a day",
+  "days": 150,
+  "lessons": [
+    { "day": 1, "lessonId": "l001" }
+  ]
+}

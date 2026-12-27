@@ -1,0 +1,125 @@
+{
+  "id": "l001",
+  "title": "The Lahore Resolution, 1940",
+  "subject": "Pakistan Affairs",
+  "minutes": 7,
+  "review": "Needs owner review. Facts checked against Wikipedia on 27 December 2026; please confirm with a textbook before sharing.",
+  "steps": [
+    {
+      "type": "goal",
+      "title": "Today's goal",
+      "body": "By the end of this lesson you can explain what the Lahore Resolution asked for, who presented it, and why 23 March matters in Pakistan."
+    },
+    {
+      "type": "recall",
+      "title": "Quick recall",
+      "prompt": "Before we start: which political party led the demand for a separate Muslim homeland in British India?",
+      "answer": "The All-India Muslim League."
+    },
+    {
+      "type": "idea",
+      "title": "One big idea",
+      "body": "In March 1940 the All-India Muslim League met in Lahore for a three-day session (22 to 24 March). There it adopted a resolution asking that the areas where Muslims were a majority, in the North-Western and Eastern zones of India, be grouped into \"Independent States\". Their units would be autonomous and sovereign.\n\nThe resolution was presented by A. K. Fazlul Huq, the head of the government of Bengal at the time. It became the political foundation of the Pakistan movement."
+    },
+    {
+      "type": "timeline",
+      "title": "See it on a timeline",
+      "items": [
+        { "year": "1933", "text": "Choudhary Rahmat Ali proposes the name \"Pakistan\"." },
+        { "year": "1940", "text": "The Muslim League adopts the Lahore Resolution in Lahore." },
+        { "year": "1956", "text": "Pakistan becomes an Islamic Republic." },
+        { "year": "1968", "text": "Minar-e-Pakistan is completed at the place where the session was held." }
+      ]
+    },
+    {
+      "type": "order",
+      "title": "Activity: put them in order",
+      "prompt": "Tap the events from earliest to latest.",
+      "items": [
+        "The name \"Pakistan\" is proposed",
+        "The Lahore Resolution is adopted",
+        "Pakistan becomes an Islamic Republic",
+        "Minar-e-Pakistan is completed"
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A Pakistani example",
+      "body": "If you visit Greater Iqbal Park in Lahore (called Minto Park in 1940), you will see Minar-e-Pakistan. It stands where the 1940 session was held. It was built from 1960 to 1968 and designed by the architect Nasreddin Murat-Khan.\n\nEvery year on 23 March, Pakistan Day, the country remembers both the Lahore Resolution of 1940 and Republic Day of 1956."
+    },
+    {
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "q": "Where was the Lahore Resolution adopted?",
+          "options": ["Karachi", "Lahore", "Delhi", "Dhaka"],
+          "answer": 1,
+          "explain": "It was adopted at the Muslim League's session in Lahore, held from 22 to 24 March 1940."
+        },
+        {
+          "q": "Who presented the resolution?",
+          "options": ["Liaquat Ali Khan", "Allama Iqbal", "A. K. Fazlul Huq", "Choudhary Rahmat Ali"],
+          "answer": 2,
+          "explain": "A. K. Fazlul Huq of Bengal presented (moved) the resolution."
+        },
+        {
+          "q": "What did the resolution ask for?",
+          "options": [
+            "One united India with a strong centre",
+            "Muslim-majority areas in the North-West and East grouped into independent states",
+            "Separate electorates only",
+            "Dominion status for all of India"
+          ],
+          "answer": 1,
+          "explain": "It asked that Muslim-majority areas in the North-Western and Eastern zones be grouped into \"Independent States\"."
+        },
+        {
+          "q": "Did the text of the Lahore Resolution use the word \"Pakistan\"?",
+          "options": ["Yes", "No"],
+          "answer": 1,
+          "explain": "No. The word does not appear in the text. The name had been proposed in 1933 and came into wide use after 1940."
+        },
+        {
+          "q": "Pakistan Day (23 March) remembers the Lahore Resolution and which other event?",
+          "options": ["Independence in 1947", "Republic Day in 1956", "The 1973 Constitution", "The founding of the Muslim League"],
+          "answer": 1,
+          "explain": "23 March marks both the Lahore Resolution (1940) and Republic Day (1956)."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Summary",
+      "points": [
+        "Muslim League session in Lahore, 22 to 24 March 1940.",
+        "Presented by A. K. Fazlul Huq of Bengal.",
+        "Asked for Muslim-majority areas in the North-West and East to form \"Independent States\".",
+        "The word \"Pakistan\" is not in the text.",
+        "23 March, Pakistan Day, remembers 1940 and 1956.",
+        "Minar-e-Pakistan (1960 to 1968) stands at the site."
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources",
+      "items": [
+        {
+          "title": "Lahore Resolution (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Lahore_Resolution",
+          "note": "Read 27 December 2026."
+        },
+        {
+          "title": "Minar-e-Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Minar-e-Pakistan",
+          "note": "Read 27 December 2026."
+        },
+        {
+          "title": "Needs review: adoption date",
+          "url": "",
+          "note": "The page says the resolution was adopted on 23 March 1940, but also says it was moved on 24 March. This lesson avoids giving one exact day. Check a Pakistan Studies textbook."
+        }
+      ]
+    }
+  ]
+}

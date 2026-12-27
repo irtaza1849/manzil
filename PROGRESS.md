@@ -1,0 +1,82 @@
+# Manzil: progress
+
+New session: read this file and Manzil-plan.md first. Update this file after every piece of work.
+
+## Now
+Steps 1 and 2 are done. Step 3 first version is built (27 December 2026) but **not tested on a phone yet**.
+**Next:** install release\Manzil-0.1.0.apk on the owner's phone and test. Then fix what the owner finds.
+
+## Step 3 status (version 0.1.0)
+- Built: debug and release APKs compile. Release APK is release\Manzil-0.1.0.apk (1.1 MB), signed with the debug key.
+- Not tested: nothing has run on a phone yet (no emulator; no phone connected). Do not call any feature working until tested.
+- Screens: Home (road progress, continue card), course road (150 days), lesson player (goal, recall, idea, timeline, order activity, example, quiz, summary, sources).
+- Saving: Room database (manzil.db). Every tap saves step, question, answers and the open screen. App reopens at the same screen, step and question.
+- Lesson 1: content\lessons\l001.json, "The Lahore Resolution, 1940". Needs owner review. Facts from Wikipedia; one date conflict is marked "Needs review".
+- Theme: app\src\main\java\com\irtaza\manzil\ui\theme\ManzilTheme.kt holds all colours, type, spacing, shapes and motion.
+- Not done yet: Urdu text, word meanings, spaced revision, backup file, app icon for all launchers (uses the logo PNG), signing key of our own.
+
+## How to build
+- Versions: Android Gradle Plugin 9.5.3, Gradle 9.9.4, Kotlin compose plugin 2.5.0, KSP 2.3.16, Compose BOM 2026.12.00, Room 2.8.5, compileSdk 37.2, minSdk 24.
+- In Git Bash: set JAVA_HOME, ANDROID_HOME and GRADLE_USER_HOME (see below), then `./gradlew assembleRelease`.
+
+## Owner's accounts
+- GitHub: https://github.com/irtaza1849 . Nothing pushed yet; ask before pushing.
+- Git commits here use name "irtaza1849" and a GitHub no-reply address, set for this folder only.
+
+## Steps
+1. CHECK: done 27 December 2026, results below.
+2. SETUP: list what must be installed, with sizes and official links. Ask the owner before installing or downloading anything.
+3. FIRST WORKING APP: Kotlin, Jetpack Compose, Material 3 and Room. Build only:
+   - Home, course road, lesson player and quiz
+   - Lesson 1, with sources, stored as JSON separate from the code
+   - Exact resume and automatic saving
+   - Fully offline, with no loading screens
+   - Colours, type, spacing and motion in one theme file, so the final design can be applied later
+
+   Build the APK, help the owner install it on their phone, then stop so they can test it.
+4. CONTINUE IN SMALL PIECES: follow the plan's build order. After each piece: build, test, say briefly what works and what doesn't, and wait for approval.
+
+## Owner's rules
+- Work only inside this folder. Never delete the owner's files without asking.
+- Use Git and save a version after each working piece.
+- Everything must be free. Never ask for an API key or password in chat.
+- Do not invent facts, news or past papers. Mark uncertain facts "Needs review".
+- Do not say something works unless it was tested.
+- Simple English and short replies. If a decision is needed, ask one question and recommend an answer.
+- The logo is final. Another AI is designing the UI; its screenshots will go in a "design" folder.
+
+## This PC
+Read from Windows System Information and folder names. No commands were run.
+- Windows 11 Pro 64-bit, build 22000
+- Intel Core i5-7500 (4 cores), 16 GB RAM, AMD Radeon RX 5600 XT
+- Free space: C: 49 GB, D: 155 GB, E: 290 GB
+- Git and Python 3.11: installed in E:\Irtaza\tools
+- Android Studio: not found
+- Android SDK: not found in the usual place
+- Java: not found (no Java folder in Program Files, no JAVA_HOME)
+
+## Known problems and notes
+- The processor is one generation below Google's current minimum for Android Studio (8th generation Intel). Expected to work, but not tested.
+- Virtualization is off in the BIOS, so the Android emulator will not run. Plan: test on the owner's real phone.
+- C: has the least space. Suggestion: keep the Android SDK and Gradle cache on D: or E:. The owner has not decided yet.
+- Confirmed by commands on 27 December 2026: Git 2.56.1, Python 3.11.9, Java not installed (not on PATH, no JAVA_HOME).
+- Plugins: none enabled on the owner's Claude account, and none installed locally. No .claude folder was found in E:\Irtaza\tryv-app. This session only has the built-in Anthropic tools.
+
+## Design skills (installed 27 December 2026, for this project only)
+- In .claude\skills (12 MB), listed in skills-lock.json. Installed with `npx skills add`. Nothing was installed outside this folder, apart from npm's download cache.
+- Hallmark (nutlope/hallmark), Impeccable (pbakaus/impeccable), Unslop (heydamir/unslop), and Emil Kowalski's set (emilkowalski/skills, 18 skills; some are iOS or Expo only and won't be used).
+- Impeccable usage data is off: .impeccable\config.json has "telemetry": false.
+- Security scans on skills.sh show only low-risk warnings. Main risk: the skills read web pages, which could contain hidden instructions.
+- Owner chose not to install: Astryx, Hairline, 21st.dev MCP (web only), Decepticon (hacking tool).
+- Most of these skills are written for websites. Use them for design review and the theme file, not as Android code.
+
+## Step 2: install list (waiting for the owner's yes)
+- Android Studio Rabbit 3 | 2026.2.3 Patch 1, Windows .exe, 1.5 GB: https://developer.android.com/studio. It includes its own Java (JetBrains Runtime), so Java is not installed separately.
+- Android SDK parts, downloaded by Android Studio's setup: Platform-Tools, Build-Tools, one Android platform. Sizes are shown in the SDK Manager before download. Needs review.
+- Gradle, Kotlin, Compose and Room are downloaded automatically on the first build. Size not published. Needs review.
+- Not needed: the emulator (virtualization is off).
+- Decided by the owner (27 December 2026): put the Android SDK and the Gradle download cache in D:\Irtaza\softwares. Create the folder during Android Studio setup.
+- Done 27 December 2026: Android Studio Rabbit 3 Patch 1 .zip downloaded from Google (SHA-256 matched) and unpacked to D:\Irtaza\softwares\android-studio. Its Java is OpenJDK 25.0.4.1.
+- User environment variables set: ANDROID_HOME=D:\Irtaza\softwares\Android\Sdk, GRADLE_USER_HOME=D:\Irtaza\softwares\gradle, JAVA_HOME=D:\Irtaza\softwares\android-studio\jbr.
+- Downloaded zip kept in D:\Irtaza\softwares\downloads (1.5 GB). Can be deleted once setup works; ask the owner first.
+- Waiting: the owner finishes Android Studio's setup wizard and accepts the SDK licence (SDK folder D:\Irtaza\softwares\Android\Sdk).

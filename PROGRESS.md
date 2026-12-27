@@ -13,7 +13,12 @@ Steps 1 and 2 are done. Step 3 version 0.1.0 is installed on the owner's phone a
 - Copy the installable files to this PC's Desktop (C:\Users\STC\Desktop).
 - Claude has full authority to work alone. Still: never put keys or passwords in the repo or app.
 - GitHub CLI 2.108.0 is in D:\Irtaza\softwares\gh (SHA-256 checked).
-- Owner is turning on virtualization in BIOS so the Android emulator can be used for testing.
+- Owner is turning on virtualization in BIOS so the Android emulator can be used for testing. (After a restart on 27 December, it was still OFF.)
+- Public repo created: https://github.com/irtaza1849/manzil (Claude's .claude skills are kept out of it).
+- API key design (owner's request): Settings page has "Add / change API key". It first asks for a password, which starts as "password". The owner can change that password later in Settings; store only a hash, never the plain password. Then the owner pastes the Gemini key.
+  - PC app: saving the key stores it encrypted on the PC (Windows DPAPI) and, if GitHub CLI is signed in, also updates the GitHub secret GEMINI_API_KEY used by the daily news job.
+  - Android app: saving the key stores it encrypted on that phone (Android Keystore).
+  - The key never goes in code, in Git, in the APK or in chat. Claude never types it in anywhere.
 
 ## Step 3 status (version 0.1.0)
 - Release APK: release\Manzil-0.1.0.apk (1.1 MB), signed with the debug key.

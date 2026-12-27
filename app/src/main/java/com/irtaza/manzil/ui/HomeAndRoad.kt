@@ -68,7 +68,7 @@ fun HomeScreen(app: AppController) {
         ) {
             Column(Modifier.fillMaxWidth().padding(sp.l), verticalArrangement = Arrangement.spacedBy(sp.s)) {
                 Text(course.title, style = MaterialTheme.typography.labelLarge)
-                Text("$done days travelled, ${course.days - done} to go", style = MaterialTheme.typography.titleLarge)
+                Text("$done ${if (done == 1) "day" else "days"} travelled, ${course.days - done} to go", style = MaterialTheme.typography.titleLarge)
                 LinearProgressIndicator(
                     progress = { done / course.days.toFloat() },
                     modifier = Modifier.fillMaxWidth().height(6.dp).clip(CircleShape),

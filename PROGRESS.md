@@ -3,12 +3,21 @@
 New session: read this file and Manzil-plan.md first. Update this file after every piece of work.
 
 ## Now
-Steps 1 and 2 are done. Step 3 first version is built (27 December 2026) but **not tested on a phone yet**.
-**Next:** install release\Manzil-0.1.0.apk on the owner's phone and test. Then fix what the owner finds.
+Steps 1 and 2 are done. Step 3 version 0.1.0 is installed on the owner's phone and tested by Claude over USB (27 December 2026).
+**Next:** the owner tests it by hand and reports problems; the owner checks Lesson 1 facts. Then Step 4 (small pieces, in the plan's build order).
 
 ## Step 3 status (version 0.1.0)
-- Built: debug and release APKs compile. Release APK is release\Manzil-0.1.0.apk (1.1 MB), signed with the debug key.
-- Not tested: nothing has run on a phone yet (no emulator; no phone connected). Do not call any feature working until tested.
+- Release APK: release\Manzil-0.1.0.apk (1.1 MB), signed with the debug key.
+- Test phone: Tecno CM6, Android 16 (API 36), 1080x2436. Connected with USB debugging; adb is in D:\Irtaza\softwares\Android\Sdk\platform-tools.
+- Tested and working on that phone (by Claude, using taps over adb):
+  - App opens with no crash. Cold start 0.3 to 0.8 seconds (Android's own measure).
+  - Home, course road, all 9 lesson steps, recall reveal, ordering activity, quiz (wrong and right answers, explanations), summary score (4 of 5 shown correctly), sources, Finish.
+  - Force-closed the app mid-activity and mid-quiz: it reopened at the same step and question, with answers kept.
+  - Finish marks Day 1 done (gold milestone; home says "1 day travelled, 149 to go"). Progress kept after installing an update.
+  - Back button: lesson to road, road to home.
+- Fixed after testing: progress bar track was lavender (now brand colours); "1 days" wording.
+- Not tested yet: dark mode, the "Open link" buttons, a slow or old phone, very large text size.
+- Note: this phone uses a custom system font (handwriting style), and the app follows it. Bundling our own font is a design decision for later.
 - Screens: Home (road progress, continue card), course road (150 days), lesson player (goal, recall, idea, timeline, order activity, example, quiz, summary, sources).
 - Saving: Room database (manzil.db). Every tap saves step, question, answers and the open screen. App reopens at the same screen, step and question.
 - Lesson 1: content\lessons\l001.json, "The Lahore Resolution, 1940". Needs owner review. Facts from Wikipedia; one date conflict is marked "Needs review".

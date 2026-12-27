@@ -153,6 +153,7 @@ fun LessonScreen(app: AppController, lessonId: String) {
             LinearProgressIndicator(
                 progress = { (session.step + 1) / lesson.steps.size.toFloat() },
                 modifier = Modifier.weight(1f).height(6.dp).clip(CircleShape),
+                trackColor = MaterialTheme.colorScheme.surfaceContainerHighest,
                 drawStopIndicator = {},
             )
             Spacer(Modifier.width(sp.m))
@@ -293,7 +294,7 @@ private fun StepBody(session: LessonSession, stepIndex: Int, q: Int) {
                     Text(s.title, style = MaterialTheme.typography.titleMedium)
                     if (s.note.isNotBlank()) Text(s.note, style = MaterialTheme.typography.bodyMedium)
                     if (s.url.isNotBlank()) {
-                        TextButton(onClick = { runCatching { uri.openUri(s.url) } }, modifier = Modifier.heightIn(min = sp.minTouch)) {
+                        TextButton(onClick = { try { uri.openUri(s.url) } catch (_: Exception) { } }, modifier = Modifier.heightIn(min = sp.minTouch)) {
                             Text("Open link (needs internet)")
                         }
                     }

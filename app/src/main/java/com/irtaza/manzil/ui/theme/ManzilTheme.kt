@@ -16,7 +16,9 @@ import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
+import com.irtaza.manzil.R
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -90,6 +92,9 @@ private val DarkColors = darkColorScheme(
 )
 
 private val Body = FontFamily.Default
+
+/** Urdu in Nastaliq (Noto Nastaliq Urdu, SIL Open Font License). */
+val UrduFont = FontFamily(Font(R.font.noto_nastaliq_urdu))
 private val Display = FontFamily.Serif
 
 private val ManzilTypography = Typography(

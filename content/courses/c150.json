@@ -3,7 +3,8 @@
   "title": "150-day foundation",
   "subtitle": "1 hour a day",
   "days": 150,
-  "lessons": [
-    { "day": 1, "lessonId": "l001" }
-  ]
+  "lessonsPerDay": 5,
+  "plan": { "lessons": 35, "revision": 10, "games": 10, "news": 5 },
+  "writingEvery": 7,
+  "order": 1
 }

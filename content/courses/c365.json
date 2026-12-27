@@ -1,0 +1,10 @@
+{
+  "id": "c365",
+  "title": "365-day steady path",
+  "subtitle": "20 to 30 minutes a day",
+  "days": 365,
+  "lessonsPerDay": 2,
+  "plan": { "lessons": 15, "revision": 5, "games": 3, "news": 2 },
+  "writingEvery": 7,
+  "order": 3
+}

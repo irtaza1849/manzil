@@ -16,8 +16,19 @@ android {
         applicationId = "com.irtaza.manzil"
         minSdk = 24
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "1.0.0"
+    }
+
+    // Same key as version 0.1.0 (the standard Android debug key), so updates install over it and keep progress.
+    // A backup copy lives in D:\\Irtaza\\softwares\\keys. Losing it means friends must uninstall before updating.
+    signingConfigs {
+        create("manzil") {
+            storeFile = file("D:/Irtaza/softwares/keys/manzil-signing.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
     }
 
     buildTypes {
@@ -26,7 +37,7 @@ android {
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
             // Signed with the debug key for now so friends can install the APK directly.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("manzil")
         }
     }
 
@@ -62,6 +73,9 @@ dependencies {
     implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.activity:activity-compose:1.13.1")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
+
+    implementation("androidx.work:work-runtime-ktx:2.12.0")
+    implementation("androidx.exifinterface:exifinterface:1.4.2")
 
     implementation("androidx.room:room-runtime:2.8.5")
     implementation("androidx.room:room-ktx:2.8.5")

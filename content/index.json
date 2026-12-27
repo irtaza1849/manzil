@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "updated": "2026-12-27",
+  "courses": [
+    "c150",
+    "c100",
+    "c365"
+  ],
+  "syllabus": [
+    "l001",
+    "l003",
+    "l004",
+    "l005",
+    "l006",
+    "l002",
+    "l007",
+    "l010",
+    "l008",
+    "l009"
+  ],
+  "lessons": [
+    {
+      "id": "l001",
+      "title": "The Lahore Resolution, 1940",
+      "subject": "Pakistan Affairs",
+      "minutes": 7
+    },
+    {
+      "id": "l002",
+      "title": "Allama Iqbal's Allahabad Address, 1930",
+      "subject": "Pakistan Affairs",
+      "minutes": 7
+    },
+    {
+      "id": "l003",
+      "title": "What is a précis?",
+      "subject": "English Precis and Composition",
+      "minutes": 7
+    },
+    {
+      "id": "l004",
+      "title": "The cell: the unit of life",
+      "subject": "General Science and Ability",
+      "minutes": 7
+    },
+    {
+      "id": "l005",
+      "title": "The first revelation",
+      "subject": "Islamic Studies",
+      "minutes": 7
+    },
+    {
+      "id": "l006",
+      "title": "How to follow the news for CSS",
+      "subject": "Current Affairs",
+      "minutes": 6
+    },
+    {
+      "id": "l007",
+      "title": "Subject-verb agreement",
+      "subject": "English Precis and Composition",
+      "minutes": 7
+    },
+    {
+      "id": "l008",
+      "title": "Percentages made easy",
+      "subject": "General Science and Ability",
+      "minutes": 7
+    },
+    {
+      "id": "l009",
+      "title": "The Constitution of 1956",
+      "subject": "Pakistan Affairs",
+      "minutes": 7
+    },
+    {
+      "id": "l010",
+      "title": "The water cycle",
+      "subject": "General Science and Ability",
+      "minutes": 6
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "c100",
+  "title": "100-day intensive",
+  "subtitle": "2 hours a day",
+  "days": 100,
+  "lessonsPerDay": 10,
+  "plan": { "lessons": 70, "revision": 20, "games": 20, "news": 10 },
+  "writingEvery": 4,
+  "order": 2
+}

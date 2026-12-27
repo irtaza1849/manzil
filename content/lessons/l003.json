@@ -1,0 +1,131 @@
+{
+  "id": "l003",
+  "title": "What is a précis?",
+  "subject": "English Precis and Composition",
+  "minutes": 7,
+  "review": "Needs owner review. A skills lesson written by Claude on 27 December 2026; it teaches a method, not outside facts.",
+  "glossary": [
+    {
+      "word": "précis",
+      "urdu": "خلاصہ",
+      "meaning": "A short summary that keeps the main ideas of a passage."
+    },
+    {
+      "word": "concise",
+      "urdu": "مختصر",
+      "meaning": "Short and clear, without extra words."
+    }
+  ],
+  "steps": [
+    {
+      "type": "goal",
+      "title": "Today's goal",
+      "body": "You will know what a précis is, how it differs from a paraphrase, and the five steps to write one."
+    },
+    {
+      "type": "recall",
+      "title": "Quick recall",
+      "prompt": "Think of the last article you read. Can you say its main point in one sentence?",
+      "answer": "If you can, you already have the core skill of précis writing: finding the main idea."
+    },
+    {
+      "type": "idea",
+      "title": "One big idea",
+      "body": "A précis is a short, clear summary of a passage in your own words. It keeps the main ideas and the author's tone, and drops examples, repetition and decoration.\n\nA paraphrase says the same thing in different words and is about as long as the original. A précis is much shorter, often about one third of the original length.\n\nFive steps: 1) Read the passage twice. 2) Find the main idea and the supporting points. 3) Write a rough draft in your own words. 4) Cut extra words and check the length. 5) Give it a short title."
+    },
+    {
+      "type": "order",
+      "title": "Activity: order the steps",
+      "prompt": "Tap the steps of writing a précis in the right order.",
+      "items": [
+        "Read the passage twice",
+        "Find the main idea and key points",
+        "Write a rough draft in your own words",
+        "Cut extra words and check the length",
+        "Add a short title"
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A Pakistani example",
+      "body": "Original: \"Lahore, the capital of Punjab, is famous for its Mughal buildings, its food streets and its love of poetry, and every year thousands of visitors come from across Pakistan to see the Badshahi Mosque and the Lahore Fort.\"\n\nPrécis: \"Lahore attracts many visitors with its Mughal heritage, food and culture.\""
+    },
+    {
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "q": "What does a précis keep?",
+          "options": [
+            "Every example",
+            "The main ideas and tone",
+            "The author's exact sentences",
+            "Only the title"
+          ],
+          "answer": 1,
+          "explain": "A précis keeps the main ideas and tone, in your own words."
+        },
+        {
+          "q": "How is a précis different from a paraphrase?",
+          "options": [
+            "It is longer",
+            "It is much shorter",
+            "It copies the original",
+            "There is no difference"
+          ],
+          "answer": 1,
+          "explain": "A paraphrase is about as long as the original; a précis is much shorter."
+        },
+        {
+          "q": "Which should you usually remove in a précis?",
+          "options": [
+            "The main idea",
+            "Repetition and examples",
+            "The author's point of view",
+            "The conclusion"
+          ],
+          "answer": 1,
+          "explain": "Cut repetition, examples and decoration; keep the main points."
+        },
+        {
+          "q": "What is the last step?",
+          "options": [
+            "Read the passage",
+            "Write a short title",
+            "Copy key sentences",
+            "Add new ideas"
+          ],
+          "answer": 1,
+          "explain": "Finish with a short title that shows the main idea."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Summary",
+      "points": [
+        "A précis is a short summary in your own words.",
+        "Keep main ideas and tone; drop examples and repetition.",
+        "Often about one third of the original length.",
+        "Read, find the idea, draft, cut, title."
+      ]
+    },
+    {
+      "type": "deeper",
+      "title": "Go deeper",
+      "body": "Practise daily: take one newspaper editorial paragraph and reduce it to one third. Count the words before and after.",
+      "cssQuestion": "Make a précis of a 300-word passage of your choice and suggest a suitable title. (Practice task.)"
+    },
+    {
+      "type": "sources",
+      "title": "Sources",
+      "items": [
+        {
+          "title": "Skills lesson",
+          "url": "",
+          "note": "Teaches a writing method; it contains no outside facts. Check the CSS syllabus on the FPSC website for the exact paper format."
+        }
+      ]
+    }
+  ]
+}

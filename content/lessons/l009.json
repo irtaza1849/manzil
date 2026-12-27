@@ -1,0 +1,163 @@
+{
+  "id": "l009",
+  "title": "The Constitution of 1956",
+  "subject": "Pakistan Affairs",
+  "minutes": 7,
+  "review": "Needs owner review. Written by Claude on 27 December 2026 from the sources listed at the end.",
+  "glossary": [
+    {
+      "word": "constitution",
+      "urdu": "آئین",
+      "meaning": "The basic law of a country."
+    },
+    {
+      "word": "abrogated",
+      "urdu": "منسوخ",
+      "meaning": "Officially cancelled."
+    },
+    {
+      "word": "unicameral",
+      "urdu": "یک ایوانی",
+      "meaning": "Having only one house of parliament."
+    }
+  ],
+  "steps": [
+    {
+      "type": "goal",
+      "title": "Today's goal",
+      "body": "You will know when Pakistan's first constitution was adopted and enforced, its main features, and how it ended."
+    },
+    {
+      "type": "recall",
+      "title": "Quick recall",
+      "prompt": "From Day 1: which two events does Pakistan Day (23 March) remember?",
+      "answer": "The Lahore Resolution (1940) and Republic Day (1956)."
+    },
+    {
+      "type": "idea",
+      "title": "One big idea",
+      "body": "The Constituent Assembly adopted Pakistan's first constitution on 29 February 1956. It was enforced on 23 March 1956.\n\nMain features: the country was named the Islamic Republic of Pakistan; it set up a parliamentary form of government; parliament had only one house, the National Assembly (unicameral); and it followed the principle of parity between East Pakistan and West Pakistan.\n\nIt did not last long. On 7 October 1958, President Iskander Mirza abrogated the constitution and imposed martial law."
+    },
+    {
+      "type": "timeline",
+      "title": "See it on a timeline",
+      "items": [
+        {
+          "year": "29 Feb 1956",
+          "text": "Constituent Assembly adopts the constitution."
+        },
+        {
+          "year": "23 Mar 1956",
+          "text": "The constitution comes into force."
+        },
+        {
+          "year": "7 Oct 1958",
+          "text": "Iskander Mirza abrogates it and imposes martial law."
+        }
+      ]
+    },
+    {
+      "type": "order",
+      "title": "Activity: put them in order",
+      "prompt": "Tap from earliest to latest.",
+      "items": [
+        "Constitution adopted",
+        "Constitution enforced",
+        "Constitution abrogated"
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A Pakistani example",
+      "body": "The name \"Islamic Republic of Pakistan\" printed on your passport and on currency notes was first adopted by this constitution."
+    },
+    {
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "q": "When was the 1956 Constitution enforced?",
+          "options": [
+            "14 August 1956",
+            "23 March 1956",
+            "29 February 1956",
+            "7 October 1958"
+          ],
+          "answer": 1,
+          "explain": "It came into force on 23 March 1956."
+        },
+        {
+          "q": "What form of government did it set up?",
+          "options": [
+            "Presidential",
+            "Parliamentary",
+            "Military",
+            "Monarchy"
+          ],
+          "answer": 1,
+          "explain": "A parliamentary form of government."
+        },
+        {
+          "q": "How many houses did parliament have?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "None"
+          ],
+          "answer": 0,
+          "explain": "One house, the National Assembly: unicameral."
+        },
+        {
+          "q": "Who abrogated it in 1958?",
+          "options": [
+            "Ayub Khan",
+            "Iskander Mirza",
+            "Liaquat Ali Khan",
+            "Ghulam Muhammad"
+          ],
+          "answer": 1,
+          "explain": "President Iskander Mirza, on 7 October 1958."
+        },
+        {
+          "q": "What principle linked East and West Pakistan?",
+          "options": [
+            "Parity",
+            "Majority",
+            "Monarchy",
+            "Separation"
+          ],
+          "answer": 0,
+          "explain": "The principle of parity between the two wings."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Summary",
+      "points": [
+        "Adopted 29 Feb 1956; enforced 23 Mar 1956.",
+        "Islamic Republic of Pakistan; parliamentary; unicameral.",
+        "Parity between East and West Pakistan.",
+        "Abrogated by Iskander Mirza on 7 Oct 1958."
+      ]
+    },
+    {
+      "type": "deeper",
+      "title": "Go deeper",
+      "body": "Why did it take nine years (1947-1956) to make a constitution? List the problems: representation of East and West, the role of Islam, federal powers.",
+      "cssQuestion": "Critically evaluate the salient features of the 1956 Constitution and the causes of its failure. (CSS-style practice question.)"
+    },
+    {
+      "type": "sources",
+      "title": "Sources",
+      "items": [
+        {
+          "title": "1956 Constitution of Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/1956_Constitution_of_Pakistan",
+          "note": "Read 27 December 2026."
+        }
+      ]
+    }
+  ]
+}

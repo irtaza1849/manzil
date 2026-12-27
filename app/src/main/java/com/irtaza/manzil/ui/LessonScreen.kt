@@ -5,7 +5,6 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.togetherWith
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -27,7 +26,6 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -40,7 +38,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.unit.dp
 import com.irtaza.manzil.AppController
@@ -55,7 +52,7 @@ import org.json.JSONObject
 import kotlin.random.Random
 
 /** The state of one lesson. Every change is saved at once, so the lesson reopens at the exact step and question. */
-class LessonSession(private val app: AppController, val lesson: Lesson, saved: ProgressEntity?) {
+class LessonSession(val app: AppController, private val courseId: String, val lesson: Lesson, saved: ProgressEntity?) {
     var step by mutableIntStateOf(saved?.stepIndex?.coerceIn(0, lesson.steps.lastIndex) ?: 0)
         private set
     var question by mutableIntStateOf(saved?.questionIndex ?: 0)
@@ -85,9 +82,9 @@ class LessonSession(private val app: AppController, val lesson: Lesson, saved: P
     }
 
     private fun persist() {
-        app.save(
+        app.repo.saveProgress(
             ProgressEntity(
-                courseId = app.courseId,
+                courseId = courseId,
                 lessonId = lesson.id,
                 stepIndex = step,
                 questionIndex = question,
@@ -109,14 +106,25 @@ class LessonSession(private val app: AppController, val lesson: Lesson, saved: P
         if (a[q] != -1) return
         a[q] = choice
         set("quiz:$stepIndex", a.joinToString(","))
+        val question = (lesson.steps[stepIndex] as? Step.Quiz)?.questions?.getOrNull(q) ?: return
+        val correct = choice == question.answer
+        app.repo.recordLessonAnswer(lesson.id, q, correct)
+        if (!correct) {
+            // "My mistakes" fills itself in, so the notes page is useful without typing.
+            val line = "• ${question.q} → ${question.options[question.answer]}"
+            val old = app.repo.note(lesson.id, "mistakes")
+            if (!old.contains(line)) app.repo.saveNote(lesson.id, "mistakes", (old + "\n" + line).trim())
+        }
     }
 }
 
 @Composable
-fun LessonScreen(app: AppController, lessonId: String) {
+fun LessonScreen(app: AppController, courseId: String, lessonId: String) {
     val sp = LocalSpacing.current
     val motion = LocalMotion.current
-    val session = remember(lessonId) { LessonSession(app, app.repo.lesson(lessonId), app.progressFor(lessonId)) }
+    val loaded = remember(lessonId) { app.repo.lesson(lessonId) }
+        ?: return Page(app, "Lesson") { Text("This lesson could not be opened. It may still be downloading.") }
+    val session = remember(courseId, lessonId) { LessonSession(app, courseId, loaded, app.repo.progressFor(courseId, lessonId)) }
     val lesson = session.lesson
     val step = lesson.steps[session.step]
     val isLast = session.step == lesson.steps.lastIndex
@@ -131,7 +139,7 @@ fun LessonScreen(app: AppController, lessonId: String) {
             session.goTo(session.step, session.question + 1)
         } else if (isLast) {
             session.finish()
-            app.open(Screen.Road)
+            app.back()
         } else {
             session.goTo(session.step + 1)
         }
@@ -148,7 +156,7 @@ fun LessonScreen(app: AppController, lessonId: String) {
 
     Column(Modifier.fillMaxSize().safeDrawingPadding()) {
         Row(Modifier.fillMaxWidth().padding(horizontal = sp.s, vertical = sp.xs), verticalAlignment = Alignment.CenterVertically) {
-            TextButton(onClick = { app.open(Screen.Road) }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("✕  Close") }
+            TextButton(onClick = { app.back() }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("✕  Close") }
             Spacer(Modifier.width(sp.s))
             LinearProgressIndicator(
                 progress = { (session.step + 1) / lesson.steps.size.toFloat() },
@@ -158,7 +166,7 @@ fun LessonScreen(app: AppController, lessonId: String) {
             )
             Spacer(Modifier.width(sp.m))
             Text("${session.step + 1}/${lesson.steps.size}", style = MaterialTheme.typography.labelMedium)
-            Spacer(Modifier.width(sp.s))
+            TextButton(onClick = { app.open(Screen.Notes(lesson.id)) }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Notes") }
         }
 
         AnimatedContent(
@@ -201,16 +209,19 @@ private fun StepBody(session: LessonSession, stepIndex: Int, q: Int) {
         is Step.Text -> {
             if (stepIndex == 0) Text(session.lesson.title, style = MaterialTheme.typography.labelLarge, color = colors.primary)
             Text(step.title, style = MaterialTheme.typography.headlineSmall)
-            Text(step.body, style = MaterialTheme.typography.bodyLarge)
-            if (stepIndex == 0 && session.lesson.review.isNotBlank()) ReviewNote(session.lesson.review)
+            GlossaryText(step.body, session.lesson.glossary)
+            if (stepIndex == 0 && session.lesson.glossary.isNotEmpty()) {
+                Text("Underlined words: tap to see the Urdu meaning.", style = MaterialTheme.typography.labelMedium, color = colors.onSurfaceVariant)
+            }
+            if (stepIndex == 0 && session.lesson.review.isNotBlank()) SmallNote(session.lesson.review)
         }
 
         is Step.Recall -> {
             Text(step.title, style = MaterialTheme.typography.headlineSmall)
-            Text(step.prompt, style = MaterialTheme.typography.bodyLarge)
+            GlossaryText(step.prompt, session.lesson.glossary)
             val shown = session.get("recall:$stepIndex") != null
             if (shown) {
-                Panel { Text(step.answer, style = MaterialTheme.typography.bodyLarge) }
+                Panel { GlossaryText(step.answer, session.lesson.glossary) }
             } else {
                 OutlinedButton(onClick = { session.set("recall:$stepIndex", "1") }, modifier = Modifier.heightIn(min = sp.minTouch)) {
                     Text("Think first, then tap to see the answer")
@@ -283,7 +294,27 @@ private fun StepBody(session: LessonSession, stepIndex: Int, q: Int) {
                 val right = qs.indices.count { a[it] == qs[it].answer }
                 Text("Quiz: $right of ${qs.size} correct", style = MaterialTheme.typography.titleMedium, color = colors.primary)
             }
-            step.points.forEach { Text("•  $it", style = MaterialTheme.typography.bodyLarge) }
+            step.points.forEach { GlossaryText("•  $it", session.lesson.glossary) }
+            TextButton(onClick = {
+                val old = session.app.repo.note(session.lesson.id, "keypoints")
+                if (old.isBlank()) session.app.repo.saveNote(session.lesson.id, "keypoints", step.points.joinToString("\n") { "• $it" })
+                session.app.open(Screen.Notes(session.lesson.id))
+            }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Save these to my notes") }
+        }
+
+        is Step.Deeper -> {
+            Text(step.title.ifBlank { "Go deeper" }, style = MaterialTheme.typography.headlineSmall)
+            Text("Optional. For when you want more.", style = MaterialTheme.typography.bodyMedium, color = colors.onSurfaceVariant)
+            val open = session.get("deeper:$stepIndex") != null
+            if (open) {
+                GlossaryText(step.body, session.lesson.glossary)
+                if (step.cssQuestion.isNotBlank()) Panel {
+                    Text("Exam-style question", style = MaterialTheme.typography.titleMedium)
+                    Text(step.cssQuestion, style = MaterialTheme.typography.bodyLarge)
+                }
+            } else {
+                OutlinedButton(onClick = { session.set("deeper:$stepIndex", "1") }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Show more detail") }
+            }
         }
 
         is Step.Sources -> {
@@ -300,7 +331,7 @@ private fun StepBody(session: LessonSession, stepIndex: Int, q: Int) {
                     }
                 }
             }
-            Text("Tap Finish to mark Day 1 as done.", style = MaterialTheme.typography.bodyMedium, color = colors.onSurfaceVariant)
+            Text("Tap Finish to complete this lesson.", style = MaterialTheme.typography.bodyMedium, color = colors.onSurfaceVariant)
         }
     }
 }
@@ -351,36 +382,3 @@ private fun OrderActivity(session: LessonSession, stepIndex: Int, step: Step.Ord
     }
 }
 
-@Composable
-private fun OptionRow(text: String, border: Color, mark: String, enabled: Boolean, onClick: () -> Unit) {
-    val sp = LocalSpacing.current
-    Surface(
-        onClick = onClick,
-        enabled = enabled,
-        shape = MaterialTheme.shapes.medium,
-        border = BorderStroke(2.dp, border),
-        color = MaterialTheme.colorScheme.surface,
-        modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp),
-    ) {
-        Row(Modifier.padding(horizontal = sp.m, vertical = sp.m), verticalAlignment = Alignment.CenterVertically) {
-            Text(text, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-            if (mark.isNotEmpty()) Text(mark, style = MaterialTheme.typography.titleMedium, color = border)
-        }
-    }
-}
-
-@Composable
-private fun Panel(content: @Composable () -> Unit) {
-    val sp = LocalSpacing.current
-    Surface(shape = MaterialTheme.shapes.medium, color = MaterialTheme.colorScheme.primaryContainer, modifier = Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(sp.m), verticalArrangement = Arrangement.spacedBy(sp.s)) { content() }
-    }
-}
-
-@Composable
-private fun ReviewNote(text: String) {
-    val sp = LocalSpacing.current
-    Surface(shape = MaterialTheme.shapes.small, color = MaterialTheme.colorScheme.surfaceVariant, modifier = Modifier.fillMaxWidth()) {
-        Text(text, style = MaterialTheme.typography.labelMedium, modifier = Modifier.padding(sp.s + sp.xs))
-    }
-}

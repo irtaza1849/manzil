@@ -1,0 +1,160 @@
+{
+  "id": "l004",
+  "title": "The cell: the unit of life",
+  "subject": "General Science and Ability",
+  "minutes": 7,
+  "review": "Needs owner review. Written by Claude on 27 December 2026 from the sources listed at the end.",
+  "glossary": [
+    {
+      "word": "cell",
+      "urdu": "خلیہ",
+      "meaning": "The smallest unit of a living thing."
+    },
+    {
+      "word": "nucleus",
+      "urdu": "مرکزہ",
+      "meaning": "The part of a cell that holds its chromosomes."
+    },
+    {
+      "word": "organism",
+      "urdu": "جاندار",
+      "meaning": "A living thing."
+    }
+  ],
+  "steps": [
+    {
+      "type": "goal",
+      "title": "Today's goal",
+      "body": "You will know what a cell is, the two main types of cells, and what the nucleus and mitochondria do."
+    },
+    {
+      "type": "recall",
+      "title": "Quick recall",
+      "prompt": "Name one thing all living things have in common.",
+      "answer": "All living things are made of one or more cells."
+    },
+    {
+      "type": "idea",
+      "title": "One big idea",
+      "body": "The cell is the basic unit of structure and function of all living things.\n\nThere are two main types. Prokaryotes are single-celled and include bacteria. Eukaryotes have a nucleus; they include plants and animals, and some single-celled life.\n\nInside a eukaryotic cell, the nucleus houses the chromosomes (the DNA). Mitochondria produce the cell's energy through respiration.\n\nCells were discovered by Robert Hooke in 1665. Cell theory says: all organisms are made of cells; the cell is the basic unit of structure and function; and all cells come from earlier cells."
+    },
+    {
+      "type": "timeline",
+      "title": "See it on a timeline",
+      "items": [
+        {
+          "year": "1665",
+          "text": "Robert Hooke discovers and names cells."
+        },
+        {
+          "year": "1838-1839",
+          "text": "Schleiden and Schwann develop cell theory."
+        }
+      ]
+    },
+    {
+      "type": "order",
+      "title": "Activity: from small to big",
+      "prompt": "Tap from the smallest to the largest.",
+      "items": [
+        "Chromosome",
+        "Nucleus",
+        "Cell",
+        "Plant"
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A Pakistani example",
+      "body": "When yoghurt (dahi) is made at home, bacteria turn milk into dahi. Each of those bacteria is a single prokaryotic cell. The milk itself came from a cow, made of trillions of eukaryotic cells."
+    },
+    {
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "q": "Who discovered cells in 1665?",
+          "options": [
+            "Louis Pasteur",
+            "Robert Hooke",
+            "Charles Darwin",
+            "Isaac Newton"
+          ],
+          "answer": 1,
+          "explain": "Robert Hooke discovered and named cells in 1665."
+        },
+        {
+          "q": "Bacteria are…",
+          "options": [
+            "Eukaryotes",
+            "Prokaryotes",
+            "Viruses",
+            "Plants"
+          ],
+          "answer": 1,
+          "explain": "Bacteria are prokaryotes: single-celled, with no nucleus."
+        },
+        {
+          "q": "What does the nucleus house?",
+          "options": [
+            "Chromosomes",
+            "Water only",
+            "Mitochondria",
+            "The cell wall"
+          ],
+          "answer": 0,
+          "explain": "The nucleus houses the cell's chromosomes."
+        },
+        {
+          "q": "What do mitochondria do?",
+          "options": [
+            "Store water",
+            "Produce energy",
+            "Make the cell wall",
+            "Copy chromosomes"
+          ],
+          "answer": 1,
+          "explain": "Mitochondria produce energy through respiration."
+        },
+        {
+          "q": "Which is part of cell theory?",
+          "options": [
+            "All cells come from earlier cells",
+            "Cells appear from nothing",
+            "Only animals have cells",
+            "Cells were found in 1947"
+          ],
+          "answer": 0,
+          "explain": "Cell theory: all cells come from pre-existing cells."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Summary",
+      "points": [
+        "The cell is the basic unit of life.",
+        "Prokaryotes (e.g. bacteria) and eukaryotes (e.g. plants, animals).",
+        "Nucleus: chromosomes. Mitochondria: energy.",
+        "Hooke, 1665. Cell theory: Schleiden and Schwann."
+      ]
+    },
+    {
+      "type": "deeper",
+      "title": "Go deeper",
+      "body": "Make a two-column table: prokaryote vs eukaryote. Rows: nucleus, size, examples, single or many cells.",
+      "cssQuestion": "Differentiate between prokaryotic and eukaryotic cells with examples. (CSS-style practice question.)"
+    },
+    {
+      "type": "sources",
+      "title": "Sources",
+      "items": [
+        {
+          "title": "Cell (biology) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Cell_(biology)",
+          "note": "Read 27 December 2026."
+        }
+      ]
+    }
+  ]
+}

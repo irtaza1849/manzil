@@ -18,7 +18,8 @@ Steps 1 and 2 are done. Step 3 version 0.1.0 is installed on the owner's phone a
 - API key design (owner's request): Settings page has "Add / change API key". It first asks for a password, which starts as "password". The owner can change that password later in Settings; store only a hash, never the plain password. Then the owner pastes the Gemini key.
   - PC app: saving the key stores it encrypted on the PC (Windows DPAPI) and, if GitHub CLI is signed in, also updates the GitHub secret GEMINI_API_KEY used by the daily news job.
   - Android app: saving the key stores it encrypted on that phone (Android Keystore).
-  - The key never goes in code, in Git, in the APK or in chat. Claude never types it in anywhere.
+  - The key never goes in code, in Git, in the APK or in chat. Claude never types it in anywhere (owner asked; Claude declined: entering real API keys is not allowed for Claude). Owner adds it on the phone (Settings), in GitHub secrets, or in the PC app.
+  - Gemini facts (aistudio.google.com docs, 27 Dec 2026): keys made since 28 May 2026 are "auth keys" and may start "AQ."; they can take ~1 minute to activate. Free-tier models include gemini-helium (text+image), gemini-3.8-flash, gemini-3.5-flash-lite. Endpoint: POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent, header x-goog-api-key. Model is a setting in both apps.
 
 ## Step 3 status (version 0.1.0)
 - Release APK: release\Manzil-0.1.0.apk (1.1 MB), signed with the debug key.

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small white icon for notifications: four rising layers and a flame, from the Manzil logo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M12,2.5C13.2,3.6 13.6,5.2 12,6.5C10.4,5.2 10.8,3.6 12,2.5Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M9.5,8h5a0.8,0.8 0 0 1 0.8,0.8v1.2h-6.6v-1.2a0.8,0.8 0 0 1 0.8,-0.8z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M8,11.5h8a0.8,0.8 0 0 1 0.8,0.8v1.2h-9.6v-1.2a0.8,0.8 0 0 1 0.8,-0.8z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M6.5,15h11a0.8,0.8 0 0 1 0.8,0.8v1.2h-12.6v-1.2a0.8,0.8 0 0 1 0.8,-0.8z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M5,18.5h14a0.8,0.8 0 0 1 0.8,0.8v1.2h-15.6v-1.2a0.8,0.8 0 0 1 0.8,-0.8z" />
+</vector>

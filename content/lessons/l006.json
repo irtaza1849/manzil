@@ -1,0 +1,113 @@
+{
+  "id": "l006",
+  "title": "How to follow the news for CSS",
+  "subject": "Current Affairs",
+  "minutes": 6,
+  "review": "Needs owner review. A skills lesson written by Claude on 27 December 2026; it teaches a method, not outside facts.",
+  "glossary": [
+    {
+      "word": "editorial",
+      "urdu": "اداریہ",
+      "meaning": "A newspaper's own opinion article."
+    },
+    {
+      "word": "bias",
+      "urdu": "جانبداری",
+      "meaning": "Leaning unfairly to one side."
+    }
+  ],
+  "steps": [
+    {
+      "type": "goal",
+      "title": "Today's goal",
+      "body": "You will have a simple daily method to follow the news and turn it into CSS notes."
+    },
+    {
+      "type": "recall",
+      "title": "Quick recall",
+      "prompt": "Where do you usually get your news?",
+      "answer": "Whatever it is, check it against a trusted newspaper and note the date and source."
+    },
+    {
+      "type": "idea",
+      "title": "One big idea",
+      "body": "For CSS you do not need every story. You need the important ones, understood well.\n\nA daily 15-minute method:\n1) Read the front page of one national newspaper and one international source.\n2) Pick at most three stories.\n3) For each, write: what happened, why it matters for Pakistan, two key terms, and one possible exam question.\n4) Always write the date and the source.\n5) Read one editorial a day and note the writer's argument and any bias."
+    },
+    {
+      "type": "order",
+      "title": "Activity: order the method",
+      "prompt": "Tap the steps in order.",
+      "items": [
+        "Read one national and one international source",
+        "Pick at most three stories",
+        "Write what happened and why it matters",
+        "Note the date and source"
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Practice",
+      "body": "Open the News section of this app. Each story there already follows this pattern: a short summary, why it matters, key terms and one question. Use it as a model for your own notes."
+    },
+    {
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "q": "How many stories should you pick each day?",
+          "options": [
+            "Every story",
+            "At most three",
+            "None",
+            "Twenty"
+          ],
+          "answer": 1,
+          "explain": "Depth beats volume: at most three a day."
+        },
+        {
+          "q": "What must every news note include?",
+          "options": [
+            "The date and source",
+            "A photo",
+            "Your opinion only",
+            "Nothing"
+          ],
+          "answer": 0,
+          "explain": "Always note the date and source."
+        },
+        {
+          "q": "Why read an editorial?",
+          "options": [
+            "To copy it into the exam",
+            "To learn an argument and spot bias",
+            "To find sports scores",
+            "It is not useful"
+          ],
+          "answer": 1,
+          "explain": "Editorials show arguments; notice the writer's bias."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Summary",
+      "points": [
+        "15 minutes a day, at most three stories.",
+        "What happened, why it matters, key terms, one question.",
+        "Always note the date and source.",
+        "One editorial a day; watch for bias."
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources",
+      "items": [
+        {
+          "title": "Skills lesson",
+          "url": "",
+          "note": "Teaches a study method; it contains no news facts."
+        }
+      ]
+    }
+  ]
+}

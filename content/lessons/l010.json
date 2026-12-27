@@ -1,0 +1,129 @@
+{
+  "id": "l010",
+  "title": "The water cycle",
+  "subject": "General Science and Ability",
+  "minutes": 6,
+  "review": "Needs owner review. Written by Claude on 27 December 2026 from the sources listed at the end.",
+  "glossary": [
+    {
+      "word": "evaporation",
+      "urdu": "تبخیر",
+      "meaning": "Water turning into vapour (gas)."
+    },
+    {
+      "word": "condensation",
+      "urdu": "تکثیف",
+      "meaning": "Vapour turning back into liquid drops."
+    },
+    {
+      "word": "precipitation",
+      "urdu": "بارش",
+      "meaning": "Water falling from clouds as rain, snow or hail."
+    }
+  ],
+  "steps": [
+    {
+      "type": "goal",
+      "title": "Today's goal",
+      "body": "You will explain the water cycle in four steps and name what powers it."
+    },
+    {
+      "type": "recall",
+      "title": "Quick recall",
+      "prompt": "What happens to a wet cloth left in the sun?",
+      "answer": "It dries: the water evaporates into the air."
+    },
+    {
+      "type": "idea",
+      "title": "One big idea",
+      "body": "The water cycle is powered by energy from the Sun.\n\n1) Evaporation: the Sun heats water, which turns into vapour (a gas).\n2) Transpiration: plants release water vapour into the air.\n3) Condensation: the vapour cools and forms tiny liquid droplets, making clouds.\n4) Precipitation: droplets join, grow and fall as rain, snow or hail.\n\nThe water then runs off into rivers or soaks into the ground (infiltration), and the cycle starts again."
+    },
+    {
+      "type": "order",
+      "title": "Activity: order the cycle",
+      "prompt": "Tap the steps in order, starting from water in the sea.",
+      "items": [
+        "Evaporation",
+        "Condensation",
+        "Precipitation",
+        "Runoff to rivers and the sea"
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A Pakistani example",
+      "body": "In summer, heat evaporates water from the Arabian Sea and the Bay of Bengal. Monsoon winds carry the moist air over Pakistan, where it cools, condenses into clouds and falls as monsoon rain."
+    },
+    {
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "q": "What powers the water cycle?",
+          "options": [
+            "The Moon",
+            "The Sun",
+            "Wind only",
+            "Volcanoes"
+          ],
+          "answer": 1,
+          "explain": "Energy from the Sun powers it."
+        },
+        {
+          "q": "Vapour cooling into droplets is called…",
+          "options": [
+            "Evaporation",
+            "Condensation",
+            "Precipitation",
+            "Transpiration"
+          ],
+          "answer": 1,
+          "explain": "Condensation forms clouds."
+        },
+        {
+          "q": "Rain and snow are forms of…",
+          "options": [
+            "Precipitation",
+            "Evaporation",
+            "Infiltration",
+            "Condensation"
+          ],
+          "answer": 0,
+          "explain": "They are precipitation."
+        },
+        {
+          "q": "Plants releasing water vapour is…",
+          "options": [
+            "Runoff",
+            "Transpiration",
+            "Condensation",
+            "Sublimation"
+          ],
+          "answer": 1,
+          "explain": "That is transpiration."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Summary",
+      "points": [
+        "Powered by the Sun.",
+        "Evaporation and transpiration put vapour in the air.",
+        "Condensation makes clouds; precipitation brings it down.",
+        "Runoff and infiltration return it to the start."
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources",
+      "items": [
+        {
+          "title": "Water cycle (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Water_cycle",
+          "note": "Read 27 December 2026. The monsoon example is general knowledge: Needs review."
+        }
+      ]
+    }
+  ]
+}

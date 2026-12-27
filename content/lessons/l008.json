@@ -1,0 +1,119 @@
+{
+  "id": "l008",
+  "title": "Percentages made easy",
+  "subject": "General Science and Ability",
+  "minutes": 7,
+  "review": "Needs owner review. A skills lesson written by Claude on 27 December 2026; it teaches a method, not outside facts.",
+  "glossary": [
+    {
+      "word": "percentage",
+      "urdu": "فیصد",
+      "meaning": "A number out of 100."
+    }
+  ],
+  "steps": [
+    {
+      "type": "goal",
+      "title": "Today's goal",
+      "body": "You will find a percentage of a number, and a percentage increase or decrease, quickly in your head."
+    },
+    {
+      "type": "recall",
+      "title": "Quick recall",
+      "prompt": "What is half of 80?",
+      "answer": "40. Half is the same as 50%."
+    },
+    {
+      "type": "idea",
+      "title": "One big idea",
+      "body": "\"Per cent\" means \"out of 100\". 25% means 25 out of 100.\n\nTo find a percentage of a number: number × percentage ÷ 100. Example: 20% of 150 = 150 × 20 ÷ 100 = 30.\n\nShortcuts: 10% = divide by 10. 5% = half of 10%. 1% = divide by 100. So 15% of 200 = 20 + 10 = 30.\n\nPercentage change = (new − old) ÷ old × 100. From 50 to 60: (60 − 50) ÷ 50 × 100 = 20% increase."
+    },
+    {
+      "type": "order",
+      "title": "Activity: smallest to largest",
+      "prompt": "Tap from the smallest value to the largest.",
+      "items": [
+        "5% of 100",
+        "10% of 100",
+        "25% of 100",
+        "50% of 100"
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A Pakistani example",
+      "body": "A shirt costs Rs 2,000 and the shop gives 15% off. 10% of 2,000 is 200; 5% is 100; so 15% is 300. You pay Rs 1,700."
+    },
+    {
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "q": "What is 20% of 150?",
+          "options": [
+            "15",
+            "20",
+            "30",
+            "300"
+          ],
+          "answer": 2,
+          "explain": "150 × 20 ÷ 100 = 30."
+        },
+        {
+          "q": "What is 15% of 200?",
+          "options": [
+            "15",
+            "30",
+            "35",
+            "300"
+          ],
+          "answer": 1,
+          "explain": "10% is 20, 5% is 10, total 30."
+        },
+        {
+          "q": "A price rises from 50 to 60. What is the increase?",
+          "options": [
+            "10%",
+            "20%",
+            "60%",
+            "16%"
+          ],
+          "answer": 1,
+          "explain": "(60 − 50) ÷ 50 × 100 = 20%."
+        },
+        {
+          "q": "Rs 2,000 with 15% off costs…",
+          "options": [
+            "Rs 1,500",
+            "Rs 1,700",
+            "Rs 1,850",
+            "Rs 300"
+          ],
+          "answer": 1,
+          "explain": "15% of 2,000 is 300; 2,000 − 300 = 1,700."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Summary",
+      "points": [
+        "Per cent means out of 100.",
+        "Number × percentage ÷ 100.",
+        "10%: divide by 10; 5%: half of that.",
+        "Change = (new − old) ÷ old × 100."
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources",
+      "items": [
+        {
+          "title": "Skills lesson",
+          "url": "",
+          "note": "Basic arithmetic; every answer can be checked with a calculator."
+        }
+      ]
+    }
+  ]
+}

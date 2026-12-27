@@ -1,0 +1,156 @@
+{
+  "id": "l002",
+  "title": "Allama Iqbal's Allahabad Address, 1930",
+  "subject": "Pakistan Affairs",
+  "minutes": 7,
+  "review": "Needs owner review. Written by Claude on 27 December 2026 from the sources listed at the end.",
+  "glossary": [
+    {
+      "word": "address",
+      "urdu": "خطبہ",
+      "meaning": "A formal speech."
+    },
+    {
+      "word": "consolidated",
+      "urdu": "متحد",
+      "meaning": "Joined together into one."
+    },
+    {
+      "word": "amalgamated",
+      "urdu": "ضم",
+      "meaning": "Merged or combined."
+    }
+  ],
+  "steps": [
+    {
+      "type": "goal",
+      "title": "Today's goal",
+      "body": "You will be able to say where and when Allama Iqbal gave his Allahabad Address, which areas he named, and why the address matters."
+    },
+    {
+      "type": "recall",
+      "title": "Quick recall",
+      "prompt": "From yesterday: what did the Lahore Resolution of 1940 ask for?",
+      "answer": "That Muslim-majority areas in the North-Western and Eastern zones of India be grouped into \"Independent States\"."
+    },
+    {
+      "type": "idea",
+      "title": "One big idea",
+      "body": "In December 1930, Allama Muhammad Iqbal gave his presidential address at the 21st annual session of the All-India Muslim League, held at Allahabad in the United Provinces.\n\nHe said he would like to see the Punjab, the North-West Frontier Province, Sindh and Baluchistan amalgamated into a single state. He called it a consolidated North-West Indian Muslim State.\n\nThis was ten years before the Lahore Resolution. It is often described as one of the first clear statements of the ideas later called the Two-Nation Theory."
+    },
+    {
+      "type": "timeline",
+      "title": "See it on a timeline",
+      "items": [
+        {
+          "year": "1930",
+          "text": "Iqbal's Allahabad Address names the north-western Muslim-majority provinces."
+        },
+        {
+          "year": "1933",
+          "text": "Choudhary Rahmat Ali proposes the name \"Pakistan\"."
+        },
+        {
+          "year": "1940",
+          "text": "The Lahore Resolution is adopted."
+        }
+      ]
+    },
+    {
+      "type": "order",
+      "title": "Activity: put them in order",
+      "prompt": "Tap the events from earliest to latest.",
+      "items": [
+        "The Allahabad Address",
+        "The name \"Pakistan\" is proposed",
+        "The Lahore Resolution"
+      ]
+    },
+    {
+      "type": "example",
+      "title": "A Pakistani example",
+      "body": "Look at a map of Pakistan's provinces today: Punjab, Khyber Pakhtunkhwa (the old North-West Frontier Province), Sindh and Balochistan. These are the same four areas Iqbal named in 1930."
+    },
+    {
+      "type": "quiz",
+      "title": "Quiz",
+      "questions": [
+        {
+          "q": "Where did Allama Iqbal give the address?",
+          "options": [
+            "Lahore",
+            "Allahabad",
+            "Aligarh",
+            "Delhi"
+          ],
+          "answer": 1,
+          "explain": "He spoke at Allahabad, in the United Provinces."
+        },
+        {
+          "q": "At whose session did he speak?",
+          "options": [
+            "Indian National Congress",
+            "All-India Muslim League",
+            "Khilafat Committee",
+            "Unionist Party"
+          ],
+          "answer": 1,
+          "explain": "It was the 21st annual session of the All-India Muslim League; Iqbal was its president."
+        },
+        {
+          "q": "Which of these was NOT one of the areas he named?",
+          "options": [
+            "Punjab",
+            "Sindh",
+            "Bengal",
+            "Baluchistan"
+          ],
+          "answer": 2,
+          "explain": "He named the Punjab, the North-West Frontier Province, Sindh and Baluchistan. Bengal was not in the list."
+        },
+        {
+          "q": "In which year was the address given?",
+          "options": [
+            "1930",
+            "1933",
+            "1940",
+            "1947"
+          ],
+          "answer": 0,
+          "explain": "December 1930. (Sources give 29 or 30 December; see Needs review.)"
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Summary",
+      "points": [
+        "Allahabad, December 1930: Iqbal's presidential address to the Muslim League.",
+        "He proposed joining the Punjab, NWFP, Sindh and Baluchistan into one state.",
+        "It came ten years before the Lahore Resolution."
+      ]
+    },
+    {
+      "type": "deeper",
+      "title": "Go deeper",
+      "body": "Compare the two documents: Iqbal (1930) spoke of one north-western Muslim state; the Lahore Resolution (1940) spoke of \"Independent States\" in both the North-Western and the Eastern zones. Notice how the idea grew to include the east.",
+      "cssQuestion": "Trace the development of the demand for a separate Muslim homeland from 1930 to 1940. (CSS-style practice question, not a past paper.)"
+    },
+    {
+      "type": "sources",
+      "title": "Sources",
+      "items": [
+        {
+          "title": "Allahabad Address (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Allahabad_Address",
+          "note": "Read 27 December 2026."
+        },
+        {
+          "title": "Needs review: exact date",
+          "url": "",
+          "note": "The same page gives both 29 and 30 December 1930. Check a textbook."
+        }
+      ]
+    }
+  ]
+}

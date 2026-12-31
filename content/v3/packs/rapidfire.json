@@ -862,6 +862,306 @@
 },
 "lesson": "l010",
 "source": ""
+},
+{
+"id": "rf-ror-b001-0",
+"level": 1,
+"prompt": "When did the 1972 COLREGs enter into force?",
+"answer": "15 July 1977",
+"options": [
+"20 October 1972",
+"15 July 1977",
+"1 June 1983",
+"19 November 1989"
+],
+"order": [],
+"data": {
+"why": "The convention was adopted on 20 October 1972 and entered into force on 15 July 1977.",
+"title": "What Are the COLREGs?",
+"section": "navy"
+},
+"lesson": "ror-b001",
+"source": ""
+},
+{
+"id": "rf-ror-b001-1",
+"level": 2,
+"prompt": "Which development in 1967 particularly motivated updating the Collision Regulations of 1960?",
+"answer": "The introduction of the first Traffic Separation Scheme in the Strait of Dover",
+"options": [
+"The first recognition of radar at sea",
+"The introduction of the first Traffic Separation Scheme in the Strait of Dover",
+"The renaming of IMCO to IMO",
+"The publication of CEVNI for European inland waters"
+],
+"order": [],
+"data": {
+"why": "The 1972 COLREGs updated and replaced the 1960 regulations, particularly regarding Traffic Separation Schemes (TSS) after the first one began in the Strait of Dover in 1967.",
+"title": "What Are the COLREGs?",
+"section": "navy"
+},
+"lesson": "ror-b001",
+"source": ""
+},
+{
+"id": "rf-ror-b001-2",
+"level": 3,
+"prompt": "What is the purpose of COLREGs Demarcation Lines?",
+"answer": "To separate inland waters using local rules from outside waters using the 72 COLREGS",
+"options": [
+"To mark the boundary between red and green navigation lights",
+"To separate inland waters using local rules from outside waters using the 72 COLREGS",
+"To divide merchant fleets by country tonnage",
+"To separate sailing vessels from power-driven vessels"
+],
+"order": [],
+"data": {
+"why": "Waters inside the demarcation lines are Inland Rules waters, while waters outside the lines are COLREGS waters.",
+"title": "What Are the COLREGs?",
+"section": "navy"
+},
+"lesson": "ror-b001",
+"source": ""
+},
+{
+"id": "rf-ror-b001-3",
+"level": 4,
+"prompt": "What was the Inter-Governmental Maritime Consultative Organization (IMCO) renamed in May 1982?",
+"answer": "International Maritime Organization (IMO)",
+"options": [
+"Maritime and Coastguard Agency (MCA)",
+"International Maritime Organization (IMO)",
+"European Code for Navigation on Inland Waters (CEVNI)",
+"Safety of Life at Sea (SOLAS)"
+],
+"order": [],
+"data": {
+"why": "IMCO developed the 72 COLREGS and was renamed the International Maritime Organization (IMO) in May 1982.",
+"title": "What Are the COLREGs?",
+"section": "navy"
+},
+"lesson": "ror-b001",
+"source": ""
+},
+{
+"id": "rf-ror-b001-4",
+"level": 1,
+"prompt": "In addition to red and green navigation lights, what white light may a small power-driven vessel under 12 metres (39 ft) carry instead of the two or three white lights carried by larger vessels?",
+"answer": "A single all-round white light",
+"options": [
+"Two masthead lights with the forward one higher",
+"A single all-round white light",
+"Only a white sternlight",
+"No white lights at all"
+],
+"order": [],
+"data": {
+"why": "Small power-driven vessels under 12 metres (39 ft) may carry a single all-round white light along with red and green navigation lights.",
+"title": "What Are the COLREGs?",
+"section": "navy"
+},
+"lesson": "ror-b001",
+"source": ""
+},
+{
+"id": "rf-ror-b002-0",
+"level": 1,
+"prompt": "Under Rule 1(a) of the international COLREGs, where do the Rules apply?",
+"answer": "Upon the high seas and in all waters connected therewith navigable by seagoing vessels",
+"options": [
+"Only on the high seas outside every harbor",
+"Upon the high seas and in all waters connected therewith navigable by seagoing vessels",
+"Only inside harbors, rivers, and lakes",
+"Only on waters marked by U.S. demarcation lines"
+],
+"order": [],
+"data": {
+"why": "Rule 1(a) states that the Rules apply to all vessels upon the high seas and in all waters connected therewith navigable by seagoing vessels.",
+"title": "Where the Rules Apply",
+"section": "navy"
+},
+"lesson": "ror-b002",
+"source": ""
+},
+{
+"id": "rf-ror-b002-1",
+"level": 2,
+"prompt": "Which requirement applies to special local rules made under Rule 1(b)?",
+"answer": "They must conform as closely as possible to the international Rules",
+"options": [
+"They must replace the COLREGs on the high seas",
+"They must be approved by a fleet of fishing vessels",
+"They must conform as closely as possible to the international Rules",
+"They apply only to ships of war and convoys"
+],
+"order": [],
+"data": {
+"why": "Rule 1(b) allows special local rules for roadsteads, harbors, rivers, lakes, or connected inland waterways, but states they shall conform as closely as possible to the international Rules.",
+"title": "Where the Rules Apply",
+"section": "navy"
+},
+"lesson": "ror-b002",
+"source": ""
+},
+{
+"id": "rf-ror-b002-2",
+"level": 3,
+"prompt": "Under Rule 1(c), what additional signals may a State's Government prescribe for fishing vessels engaged in fishing as a fleet?",
+"answer": "Additional station or signal lights or shapes",
+"options": [
+"Additional station or signal lights or shapes",
+"Additional station or signal lights, shapes, or whistle signals",
+"Permission to omit a lookout",
+"Whistle signals only"
+],
+"order": [],
+"data": {
+"why": "Rule 1(c) includes whistle signals for ships of war and convoys, but only additional station or signal lights or shapes for fishing vessels engaged in fishing as a fleet.",
+"title": "Where the Rules Apply",
+"section": "navy"
+},
+"lesson": "ror-b002",
+"source": ""
+},
+{
+"id": "rf-ror-b002-3",
+"level": 4,
+"prompt": "What key safeguard applies to all additional signals authorized under Rule 1(c)?",
+"answer": "So far as possible, they must not be mistaken for any light, shape, or signal authorized elsewhere under the Rules",
+"options": [
+"They may only be shown in clear weather",
+"They must replace standard navigation lights entirely",
+"They must be brighter than every other light on board",
+"So far as possible, they must not be mistaken for any light, shape, or signal authorized elsewhere under the Rules"
+],
+"order": [],
+"data": {
+"why": "Rule 1(c) requires that additional station or signal lights, shapes, or whistle signals shall, so far as possible, be such that they cannot be mistaken for any authorized light, shape, or signal.",
+"title": "Where the Rules Apply",
+"section": "navy"
+},
+"lesson": "ror-b002",
+"source": ""
+},
+{
+"id": "rf-ror-b002-4",
+"level": 1,
+"prompt": "According to 33 CFR § 80.01 in the U.S. handbook, which waters lie inside and outside the lines of demarcation?",
+"answer": "Inside: Inland Rules Waters; Outside: COLREGS Waters",
+"options": [
+"Inside: COLREGS Waters; Outside: Inland Rules Waters",
+"Inside: Inland Rules Waters; Outside: COLREGS Waters",
+"Both inside and outside are exclusively high seas waters",
+"Inside: warship waters only; Outside: fishing waters only"
+],
+"order": [],
+"data": {
+"why": "33 CFR § 80.01(b) states that waters inside the lines are Inland Rules Waters and waters outside the lines are COLREGS Waters.",
+"title": "Where the Rules Apply",
+"section": "navy"
+},
+"lesson": "ror-b002",
+"source": ""
+},
+{
+"id": "rf-ror-b004-0",
+"level": 1,
+"prompt": "Under Rule 3(a) of the International text, which of the following is included in the definition of a 'vessel'?",
+"answer": "Every description of water craft, including nondisplacement craft, WIG craft, and seaplanes, used or capable of being used as a means of transportation on water",
+"options": [
+"Only steel ships greater than 50 metres in length",
+"Every description of water craft, including nondisplacement craft, WIG craft, and seaplanes, used or capable of being used as a means of transportation on water",
+"Only craft propelled by machinery on the high seas",
+"Any aircraft flying over open water"
+],
+"order": [],
+"data": {
+"why": "Rule 3(a) in the International text defines 'vessel' broadly to include every description of water craft, including nondisplacement craft, WIG craft, and seaplanes, used or capable of being used as a means of transportation on water.",
+"title": "Basic Vessel Definitions",
+"section": "navy"
+},
+"lesson": "ror-b004",
+"source": ""
+},
+{
+"id": "rf-ror-b004-1",
+"level": 2,
+"prompt": "A craft has sails raised, and its fitted propelling machinery is running. Under Rule 3(c), how is it classified?",
+"answer": "Not a sailing vessel, because its propelling machinery is being used",
+"options": [
+"A sailing vessel, because its sails are up",
+"A vessel restricted in her ability to maneuver",
+"Not a sailing vessel, because its propelling machinery is being used",
+"A vessel not under command"
+],
+"order": [],
+"data": {
+"why": "Rule 3(c) states that a 'sailing vessel' means any vessel under sail provided that propelling machinery, if fitted, is not being used. Because the machinery is running, it is propelled by machinery and is a power-driven vessel under Rule 3(b).",
+"title": "Basic Vessel Definitions",
+"section": "navy"
+},
+"lesson": "ror-b004",
+"source": ""
+},
+{
+"id": "rf-ror-b004-2",
+"level": 3,
+"prompt": "Which craft counts as a 'vessel engaged in fishing' under Rule 3(d)?",
+"answer": "A vessel fishing with nets, lines, trawls, or other fishing apparatus which restrict maneuverability",
+"options": [
+"A vessel fishing with trolling lines",
+"A vessel fishing with nets, lines, trawls, or other fishing apparatus which restrict maneuverability",
+"A vessel carrying fish cargo to port",
+"Any vessel fishing with apparatus which do not restrict maneuverability"
+],
+"order": [],
+"data": {
+"why": "Rule 3(d) defines a 'vessel engaged in fishing' as one using nets, lines, trawls, or other fishing apparatus which restrict maneuverability. It does not include a vessel fishing with trolling lines or other fishing apparatus which do not restrict maneuverability.",
+"title": "Basic Vessel Definitions",
+"section": "navy"
+},
+"lesson": "ror-b004",
+"source": ""
+},
+{
+"id": "rf-ror-b004-3",
+"level": 4,
+"prompt": "What is the key difference between a 'vessel not under command' (Rule 3(f)) and a 'vessel restricted in her ability to maneuver' (Rule 3(g))?",
+"answer": "One is unable to maneuver due to an exceptional circumstance; the other is restricted from the nature of her work",
+"options": [
+"One is unable to maneuver due to an exceptional circumstance; the other is restricted from the nature of her work",
+"One is always under sail; the other is always a seaplane",
+"One must keep out of the way of power-driven vessels; the other does not",
+"One applies only in restricted visibility; the other applies only on the high seas"
+],
+"order": [],
+"data": {
+"why": "Under Rule 3(f), a vessel not under command is unable to maneuver through some exceptional circumstance. Under Rule 3(g), a vessel restricted in her ability to maneuver is restricted from the nature of her work. Both are unable to keep out of the way of another vessel.",
+"title": "Basic Vessel Definitions",
+"section": "navy"
+},
+"lesson": "ror-b004",
+"source": ""
+},
+{
+"id": "rf-ror-b004-4",
+"level": 1,
+"prompt": "Except where Rules 9, 10, and 13 otherwise require, which vessel is a power-driven vessel underway NOT required to keep out of the way of solely under Rule 18(a)?",
+"answer": "A vessel fishing with trolling lines or other fishing apparatus which do not restrict maneuverability",
+"options": [
+"A vessel not under command",
+"A vessel restricted in her ability to maneuver",
+"A vessel fishing with trolling lines or other fishing apparatus which do not restrict maneuverability",
+"A sailing vessel"
+],
+"order": [],
+"data": {
+"why": "Except where Rules 9, 10, and 13 otherwise require, Rule 18(a) directs a power-driven vessel underway to keep out of the way of a vessel not under command, a vessel restricted in her ability to maneuver, a vessel engaged in fishing, and a sailing vessel. A vessel fishing with trolling lines or other fishing apparatus which do not restrict maneuverability is excluded from 'vessel engaged in fishing' by Rule 3(d).",
+"title": "Basic Vessel Definitions",
+"section": "navy"
+},
+"lesson": "ror-b004",
+"source": ""
 }
 ]
 }

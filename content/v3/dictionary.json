@@ -37,6 +37,20 @@
 "context": ""
 },
 {
+"word": "Amendment",
+"urdu": "ترمیم",
+"roman": "Tarmeem",
+"meaning": "A formal change or addition made to a law or regulation.",
+"context": "IMO adopted 55 amendments in November 1981 and 9 more effective in November 1989."
+},
+{
+"word": "apparatus",
+"urdu": "آلات اور سامان",
+"roman": "aalaat aur saamaan",
+"meaning": "Equipment or gear used for a particular task, such as nets or lines for fishing.",
+"context": "A vessel engaged in fishing uses nets, lines, trawls, or other fishing apparatus which restrict maneuverability (Rule 3(d))."
+},
+{
 "word": "BENIGN",
 "urdu": "بے ضرر",
 "roman": "",
@@ -79,6 +93,13 @@
 "context": ""
 },
 {
+"word": "Collision",
+"urdu": "تصادم",
+"roman": "Tasadum",
+"meaning": "A crash or impact between two or more vessels.",
+"context": "The COLREGs exist to prevent collisions at sea."
+},
+{
 "word": "concise",
 "urdu": "مختصر",
 "roman": "",
@@ -107,6 +128,20 @@
 "context": ""
 },
 {
+"word": "Convention",
+"urdu": "معاہدہ",
+"roman": "Muahida",
+"meaning": "A formal international treaty agreed between states.",
+"context": "The 72 COLREGS were adopted as an IMO convention in London on 20 October 1972."
+},
+{
+"word": "convoy",
+"urdu": "قافلہ",
+"roman": "qaafila",
+"meaning": "A group of ships sailing together under shared protection or coordination.",
+"context": "Rule 1(c) allows special rules for vessels proceeding under convoy."
+},
+{
 "word": "CURTAIL",
 "urdu": "کم کرنا",
 "roman": "",
@@ -119,6 +154,20 @@
 "roman": "",
 "meaning": "A shortage of something",
 "context": ""
+},
+{
+"word": "Demarcation",
+"urdu": "حد بندی",
+"roman": "Had-bandi",
+"meaning": "The fixing of a boundary line separating two areas.",
+"context": "COLREGS Demarcation Lines divide Inland Rules waters from COLREGS waters."
+},
+{
+"word": "demarcation line",
+"urdu": "حد بندی کی لکیر",
+"roman": "hadbandi ki lakeer",
+"meaning": "A boundary line separating Inland Rules Waters from COLREGS Waters.",
+"context": "In the U.S. handbook, waters outside the demarcation lines are COLREGS Waters."
 },
 {
 "word": "DIGRESS",
@@ -156,6 +205,13 @@
 "context": ""
 },
 {
+"word": "exceptional",
+"urdu": "غیر معمولی",
+"roman": "ghair mamooli",
+"meaning": "Unusual and not part of normal working conditions.",
+"context": "A vessel not under command cannot maneuver through some exceptional circumstance (Rule 3(f))."
+},
+{
 "word": "FERVENT",
 "urdu": "پرجوش",
 "roman": "",
@@ -175,6 +231,13 @@
 "roman": "",
 "meaning": "Very serious",
 "context": ""
+},
+{
+"word": "high seas",
+"urdu": "کھلے سمندر",
+"roman": "khulay samandar",
+"meaning": "Open ocean waters outside harbors, rivers, and inland waters.",
+"context": "Rule 1(a) applies to all vessels upon the high seas and connected navigable waters."
 },
 {
 "word": "HOSTILE",
@@ -212,6 +275,13 @@
 "context": ""
 },
 {
+"word": "maneuver",
+"urdu": "حرکت یا رخ بدلنا",
+"roman": "harkat ya rukh badalna",
+"meaning": "To move or change course skillfully, especially to keep out of the way of another vessel.",
+"context": "A vessel not under command is unable to maneuver as required by the COLREGs (Rule 3(f))."
+},
+{
 "word": "MERIT",
 "urdu": "خوبی",
 "roman": "",
@@ -224,6 +294,13 @@
 "roman": "",
 "meaning": "To make less severe",
 "context": ""
+},
+{
+"word": "navigable",
+"urdu": "جہاز رانی کے قابل",
+"roman": "jahaz raani ke qaabil",
+"meaning": "Deep and wide enough for vessels to travel through safely.",
+"context": "Rule 1(a) covers connected waters navigable by seagoing vessels."
 },
 {
 "word": "NOVICE",
@@ -282,6 +359,13 @@
 "context": ""
 },
 {
+"word": "propelled",
+"urdu": "آگے دھکیلا گیا",
+"roman": "aage dhakela gaya",
+"meaning": "Driven or pushed forward by a force such as machinery.",
+"context": "A power-driven vessel is any vessel propelled by machinery (Rule 3(b))."
+},
+{
 "word": "PRUDENT",
 "urdu": "محتاط",
 "roman": "",
@@ -294,6 +378,13 @@
 "roman": "",
 "meaning": "A short summary that keeps the main ideas of a passage.",
 "context": ""
+},
+{
+"word": "Ratify",
+"urdu": "توثیق کرنا",
+"roman": "Tauseeq karna",
+"meaning": "To formally approve and make a treaty legally binding for a country.",
+"context": "Vessels flying the flags of states that ratify the treaty are bound to the Rules."
 },
 {
 "word": "RECTIFY",
@@ -317,11 +408,25 @@
 "context": ""
 },
 {
+"word": "roadstead",
+"urdu": "لنگر گاہ",
+"roman": "langar gaah",
+"meaning": "A sheltered stretch of water near a harbor where ships can lie at anchor.",
+"context": "Rule 1(b) mentions roadsteads among the areas where special local rules may apply."
+},
+{
 "word": "SCARCE",
 "urdu": "نایاب",
 "roman": "",
 "meaning": "Not enough; hard to find",
 "context": ""
+},
+{
+"word": "seaplane",
+"urdu": "سمندری طیارہ",
+"roman": "samandari tayyara",
+"meaning": "An aircraft designed to maneuver on the water.",
+"context": "Rule 3(a) includes seaplanes inside the definition of a vessel."
 },
 {
 "word": "singular",

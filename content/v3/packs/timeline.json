@@ -248,6 +248,94 @@
 "data": {},
 "lesson": "l010",
 "source": ""
+},
+{
+"id": "tl-ror-b001-0-3",
+"level": 1,
+"prompt": "Put in order (What Are the COLREGs?)",
+"answer": "",
+"options": [],
+"order": [
+"Minor changes made at the Brussels Maritime Conference.",
+"Rule changes proposed at the SOLAS Conference, but never ratified.",
+"Maritime nations informally agree to reference turn direction by the rudder instead of the helm or tiller."
+],
+"data": {
+"dates": [
+"1910",
+"1929",
+"1935"
+]
+},
+"lesson": "ror-b001",
+"source": ""
+},
+{
+"id": "tl-ror-b001-0-4",
+"level": 4,
+"prompt": "Put in order (What Are the COLREGs?)",
+"answer": "",
+"options": [],
+"order": [
+"Minor changes made at the Brussels Maritime Conference.",
+"Rule changes proposed at the SOLAS Conference, but never ratified.",
+"Maritime nations informally agree to reference turn direction by the rudder instead of the helm or tiller.",
+"SOLAS Conference makes recommendations including recognition of radar (ratified 1952, effective 1954)."
+],
+"data": {
+"dates": [
+"1910",
+"1929",
+"1935",
+"1948"
+]
+},
+"lesson": "ror-b001",
+"source": ""
+},
+{
+"id": "tl-ror-b001-0-6",
+"level": 7,
+"prompt": "Put in order (What Are the COLREGs?)",
+"answer": "",
+"options": [],
+"order": [
+"Minor changes made at the Brussels Maritime Conference.",
+"Rule changes proposed at the SOLAS Conference, but never ratified.",
+"Maritime nations informally agree to reference turn direction by the rudder instead of the helm or tiller.",
+"SOLAS Conference makes recommendations including recognition of radar (ratified 1952, effective 1954).",
+"Further recommendations made by a SOLAS Conference in London (effective 1965).",
+"First Traffic Separation Scheme (TSS) introduced in the Strait of Dover."
+],
+"data": {
+"dates": [
+"1910",
+"1929",
+"1935",
+"1948",
+"1960",
+"1967"
+]
+},
+"lesson": "ror-b001",
+"source": ""
+},
+{
+"id": "tl-ror-b001-act",
+"level": 1,
+"prompt": "Put these milestones in the history of the COLREGs in the correct chronological order (earliest to latest).",
+"answer": "",
+"options": [],
+"order": [
+"1910 Brussels Maritime Conference makes minor changes to the rules",
+"1935 informal agreement references turn direction by the rudder instead of the helm or tiller",
+"1948 SOLAS recommendations, including recognition of radar, become effective in 1954",
+"1967 first Traffic Separation Scheme is introduced in the Strait of Dover",
+"1972 COLREGs convention is adopted in London and enters into force on 15 July 1977"
+],
+"data": {},
+"lesson": "ror-b001",
+"source": ""
 }
 ]
 }

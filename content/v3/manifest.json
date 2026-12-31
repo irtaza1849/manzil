@@ -1,13 +1,13 @@
 {
 "schema": 3,
-"version": 4,
+"version": 5,
 "minAppVersion": 3,
-"created": "2026-12-31T17:57:28+00:00",
+"created": "2026-12-31T19:31:29+00:00",
 "files": [
 {
 "path": "catalog.json",
-"sha256": "14a3df009de1021bd5027245583e9f4e3ddc382ba3c188642a482a24da9a6246",
-"size": 26238
+"sha256": "0d4601c0aedf8e91c5ef4a61d69954c39d4fe37c76649554833c0e8221ebed0e",
+"size": 26427
 },
 {
 "path": "colregs.json",
@@ -16,8 +16,8 @@
 },
 {
 "path": "dictionary.json",
-"sha256": "2870392b6f80b7aba6614f9c386de55bc939d72b2a928cebfef9065ca5ea8c66",
-"size": 6334
+"sha256": "66fc2667bac467f2453dd9c1e7ce1e89534f99ab554bb78994e70c121b65908b",
+"size": 10127
 },
 {
 "path": "lessons/l001.json",
@@ -70,6 +70,86 @@
 "size": 3484
 },
 {
+"path": "lessons/ror-b001.json",
+"sha256": "c11129cbfe2edfd1ae3c05b9ed25bfb15582017fd0e7cd7576b94a303df68d08",
+"size": 17332
+},
+{
+"path": "lessons/ror-b002.json",
+"sha256": "2a8220f54063626999059c8ebab77a8940e7d8d0bb0d1989368274db9769cc91",
+"size": 16583
+},
+{
+"path": "lessons/ror-b004.json",
+"sha256": "267dc0c26769701dacf782deb7fc21e94eaee74efdf62708eac131499632b4d5",
+"size": 18073
+},
+{
+"path": "media/0ecc4c5e17fff683.jpg",
+"sha256": "3752d339460d199ab2103af28b743794c028185e4c82c869b64de0678c07ee0f",
+"size": 53664
+},
+{
+"path": "media/1ddab3284d4f1f05.jpg",
+"sha256": "790206142ba1041706ae352da298c0d767082e0ffb8cedeb42167fd611ec0a82",
+"size": 189272
+},
+{
+"path": "media/308dc2919221b959.jpg",
+"sha256": "933d280d8b4c0a449383ae0cf17baaeb9229b77c2f84773b08c1c05908fde544",
+"size": 196255
+},
+{
+"path": "media/32c69688a4601e8b.jpg",
+"sha256": "b45972135d2cd6e1609426eb08f759c127792c4d0ef3caf84a0288cdc8c636b6",
+"size": 174444
+},
+{
+"path": "media/3b00c8d85459f35b.jpg",
+"sha256": "afbcf0d3746368217985f21832f3f5af5157d7ff141d6253418173d1eff553a9",
+"size": 242362
+},
+{
+"path": "media/6ea9246e33d82643.jpg",
+"sha256": "8a57d19bde7532b33305b2db8489e85489da59bc867362d427b3ce46774b39e2",
+"size": 188384
+},
+{
+"path": "media/7cb02c6bc74fd27e.png",
+"sha256": "fe6e794601854703e1959308ca3522322f832ee312eac7592a5ca491f9bdea84",
+"size": 10512
+},
+{
+"path": "media/876ecd0dea2aa411.png",
+"sha256": "0606db51ba72b80c27c5fc0bfc46e4eb24e0026453154a0e735f2aae5cd62c3f",
+"size": 46642
+},
+{
+"path": "media/b4cbd9eb19913b26.jpg",
+"sha256": "8dc2733bab9c465d42ee5c89bd2833e3930e5c48da60dd8b2ece5592f230929c",
+"size": 83067
+},
+{
+"path": "media/bb4b9521691d5e0f.png",
+"sha256": "bc92d558581cfb3ed027761e2df2c0cf643ad916bc7628d004c90671920a4660",
+"size": 142087
+},
+{
+"path": "media/c15ceccad171c977.png",
+"sha256": "02006c0b5ac740740dcf540c190242a5e0419f64f9539531fed1ef20e4d1bafd",
+"size": 141025
+},
+{
+"path": "media/ea9387b1c9b6d0ae.jpg",
+"sha256": "197af0af374acfb8e0b220ba990152d6534b711cabce2cfa67b8ec1ed2746d73",
+"size": 139850
+},
+{
+"path": "media/f08afa4a1c2b4183.jpg",
+"sha256": "a31b25d232de70010544088d93365629bb47ccd0b865485dc7dd4fd86bf50a21",
+"size": 65988
+},
+{
 "path": "packs/dayshape.json",
 "sha256": "5a209e119d12db6e80177ed4403017f9e2b9be20928d9ebd25b0610085d50baf",
 "size": 12801
@@ -86,8 +166,8 @@
 },
 {
 "path": "packs/lexicon.json",
-"sha256": "03acf8ef8565d1cf48f897089848f7153c8187959fc629d24f612268aec89d92",
-"size": 17194
+"sha256": "4d33922d59d6c86f19bd76b8fbc004cf78b91c7d4f38fa06bde34a181afe4280",
+"size": 24838
 },
 {
 "path": "packs/navmath.json",
@@ -101,18 +181,18 @@
 },
 {
 "path": "packs/palace.json",
-"sha256": "4369ad55973fb698478ce4885ad95e2184914ae8b84362b4ba82dea0551a5bd3",
-"size": 3731
+"sha256": "2cb5010d7dc5fc958838fd0adee9db0052e79ca52c585bc033629c5f5042bb37",
+"size": 6663
 },
 {
 "path": "packs/precis.json",
-"sha256": "a0f18d303a4315ebded496bd9dec8878d7381aaa276803fe91393661ff411696",
-"size": 9033
+"sha256": "f4da4461b1692d90a23a0acb5e80f05afdd07e1dd031ad3e1f8bc4c439cb9768",
+"size": 15177
 },
 {
 "path": "packs/rapidfire.json",
-"sha256": "acf0fdc1255b7768dae4df645bd2e0c44ddcdaecde3fdc81ee31d7cfa1d19806",
-"size": 13441
+"sha256": "acf2b409afb7e92d8049e0fc712d0ebc09bb75566a69e8b8c18b646974952815",
+"size": 25379
 },
 {
 "path": "packs/spotter.json",
@@ -121,8 +201,8 @@
 },
 {
 "path": "packs/timeline.json",
-"sha256": "1d81156d5bb7fd37900880521e0844622389ddd83bd19f56d526db6f974d6d91",
-"size": 4395
+"sha256": "cdf14dc9c1c9456fbd35926aade3f2e9d3af9480d30870df77dd1c08304ef8be",
+"size": 6838
 },
 {
 "path": "packs/treaty.json",
@@ -132,30 +212,28 @@
 ],
 "changed": [
 "catalog.json",
-"colregs.json",
 "dictionary.json",
-"lessons/l001.json",
-"lessons/l002.json",
-"lessons/l003.json",
-"lessons/l004.json",
-"lessons/l005.json",
-"lessons/l006.json",
-"lessons/l007.json",
-"lessons/l008.json",
-"lessons/l009.json",
-"lessons/l010.json",
-"packs/dayshape.json",
-"packs/fallacy.json",
-"packs/hydromet.json",
+"lessons/ror-b001.json",
+"lessons/ror-b002.json",
+"lessons/ror-b004.json",
+"media/0ecc4c5e17fff683.jpg",
+"media/1ddab3284d4f1f05.jpg",
+"media/308dc2919221b959.jpg",
+"media/32c69688a4601e8b.jpg",
+"media/3b00c8d85459f35b.jpg",
+"media/6ea9246e33d82643.jpg",
+"media/7cb02c6bc74fd27e.png",
+"media/876ecd0dea2aa411.png",
+"media/b4cbd9eb19913b26.jpg",
+"media/bb4b9521691d5e0f.png",
+"media/c15ceccad171c977.png",
+"media/ea9387b1c9b6d0ae.jpg",
+"media/f08afa4a1c2b4183.jpg",
 "packs/lexicon.json",
-"packs/navmath.json",
-"packs/nightwatch.json",
 "packs/palace.json",
 "packs/precis.json",
 "packs/rapidfire.json",
-"packs/spotter.json",
-"packs/timeline.json",
-"packs/treaty.json"
+"packs/timeline.json"
 ],
 "removed": []
 }

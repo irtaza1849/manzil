@@ -165,6 +165,55 @@
 "data": {},
 "lesson": "l010",
 "source": ""
+},
+{
+"id": "mp-ror-b001",
+"level": 1,
+"prompt": "What Are the COLREGs?",
+"answer": "",
+"options": [],
+"order": [
+"The 72 COLREGS are the international \"rules of the road\" designed to prevent collisions between two or more vessels at sea.",
+"Developed by IMCO (renamed IMO in May 1982), the convention was adopted on 20 October 1972 and entered into force on 15 July 1977.",
+"They replaced the Collision Regulations of 1960, particularly to address Traffic Separation Schemes after the first TSS in the Strait of Dover in 1967.",
+"As of 2022, there are 41 Rules and four annexes in force, and demarcation lines separate outside COLREGS waters from inland rule waters."
+],
+"data": {},
+"lesson": "ror-b001",
+"source": ""
+},
+{
+"id": "mp-ror-b002",
+"level": 1,
+"prompt": "Where the Rules Apply",
+"answer": "",
+"options": [],
+"order": [
+"Rule 1(a) applies the COLREGs to all vessels on the high seas and in connected waters navigable by seagoing vessels.",
+"Rule 1(b) allows special local rules for roadsteads, harbors, rivers, lakes, or connected inland waterways, provided they conform as closely as possible to the international Rules.",
+"Rule 1(c) allows any State's Government to authorize additional station or signal lights, shapes, or whistle signals for ships of war and convoys, and additional lights or shapes for fishing vessels engaged in fishing as a fleet.",
+"So far as possible, Rule 1(c) special signals must not be mistaken for any light, shape, or signal authorized elsewhere under the Rules."
+],
+"data": {},
+"lesson": "ror-b002",
+"source": ""
+},
+{
+"id": "mp-ror-b004",
+"level": 2,
+"prompt": "Basic Vessel Definitions",
+"answer": "",
+"options": [],
+"order": [
+"Rule 3 sets general definitions used throughout the COLREGs, except where the context otherwise requires.",
+"A 'vessel' includes every description of water craft—including nondisplacement craft, WIG craft (in the International text), and seaplanes—used or capable of being used as a means of transportation on water (Rule 3(a)); a 'seaplane' is an aircraft designed to maneuver on the water (Rule 3(e)).",
+"A 'power-driven vessel' is propelled by machinery (Rule 3(b)), while a 'sailing vessel' is under sail provided propelling machinery, if fitted, is not being used (Rule 3(c)).",
+"A 'vessel engaged in fishing' uses nets, lines, trawls, or other fishing apparatus which restrict maneuverability, excluding trolling lines or other fishing apparatus which do not restrict maneuverability (Rule 3(d)).",
+"A 'vessel not under command' (Rule 3(f), due to an exceptional circumstance) and a 'vessel restricted in her ability to maneuver' (Rule 3(g), from the nature of her work) are unable to keep out of the way. Except where Rules 9, 10, and 13 otherwise require, Rule 18(a) directs a power-driven vessel underway to keep out of the way of both, plus a vessel engaged in fishing and a sailing vessel."
+],
+"data": {},
+"lesson": "ror-b004",
+"source": ""
 }
 ]
 }

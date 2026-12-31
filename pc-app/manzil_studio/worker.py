@@ -62,8 +62,21 @@ class Worker:
     def poke(self) -> None:
         self._wake.set()
 
+    def _sync_keys(self) -> None:
+        """Every 10 minutes: take keys added or removed on another PC."""
+        if time.time() - getattr(self, "_keys_checked", 0) < 600:
+            return
+        self._keys_checked = time.time()
+        try:
+            m = keys.sync_pull(self.s)
+            if m:
+                self.store.note(m)
+        except Exception as e:  # noqa: BLE001 - offline or not signed in: try again later
+            self.store.note(f"Keys not synced: {e}", "warn")
+
     def _loop(self) -> None:
         while not self._stop.is_set():
+            self._sync_keys()
             if self.s.paused:
                 self.set_status("Paused")
                 self._sleep(5)

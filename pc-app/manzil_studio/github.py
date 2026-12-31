@@ -233,6 +233,14 @@ class GitHub:
             raise GitHubProblem(f"GitHub did not save {name} ({r.status_code}).")
         return "GitHub model setting updated."
 
+    def get_variable(self, name: str) -> str | None:
+        r = self._call("GET", f"/repos/{self.slug}/actions/variables/{name}", allow404=True)
+        if r.status_code == 404:
+            return None
+        if r.status_code != 200:
+            raise GitHubProblem(f"GitHub did not give {name} ({r.status_code}).")
+        return r.json().get("value")
+
     def run_workflow(self, file: str, branch: str = "main") -> str:
         r = self._call("POST", f"/repos/{self.slug}/actions/workflows/{file}/dispatches", json={"ref": branch})
         if r.status_code != 204:

@@ -1,0 +1,287 @@
+{
+ "schema": 3,
+ "id": "ror-b005",
+ "subject": "ror",
+ "module": "ror-b-m01",
+ "level": "basic",
+ "title": "Special Status and Visibility Definitions",
+ "minutes": 6,
+ "goal": "Identify where COLREGs places Rule 3 general definitions, special-status vessel rules (NUC, RAM, CBD), length-based light visibility ranges (Rule 22), and visibility-related rules (Rules 4-6 and 35), while noting which full Rule 3 definitions are missing from these excerpts.",
+ "recall": [
+  {
+   "prompt": "Under Part A, Rule 1, where must all vessels comply with the COLREGs?",
+   "answer": "On the 'high seas'."
+  },
+  {
+   "prompt": "What does Rule 2 require all navigators to exercise when applying the rules, and when may a person in charge depart from the rules?",
+   "answer": "Good seamanship; they may depart from the rules to 'avoid immediate danger', provided there are special circumstances for doing so."
+  }
+ ],
+ "idea": "In the COLREGs, Part A contains Rule 3, called General Definitions. It sets out key definitions that apply across the rest of the rules, including power-driven vessels, sailing vessels, vessels not under command (NUC), and vessels restricted in their ability to manoeuvre (RAM).\n\nTwo other parts of the rules deal closely with these special-status vessels and visibility. Under Part C (Lights and Shapes), Rule 27 covers vessels NUC or RAM, and Rule 28 covers vessels constrained by their draught (CBD). Rule 22 sets minimum visible distances for navigational lights according to a vessel's length. For vessels greater than 50 metres in length, the required ranges are 6 miles for masthead lights, and 3 miles each for sidelights, the sternlight, towing lights, and an all-round light.\n\nUnder Part B, Section I (Rules 4 to 6) applies to all vessels in any condition of visibility, requiring a proper lookout by all available means and a safe speed. Under Part D, Rule 35 covers sound signals in restricted visibility.\n\nNote carefully: the source excerpts here only outline Rule 3 and related rules. They do not print the full wording of Rule 3 for NUC, RAM, CBD, length, breadth, in sight of one another, or restricted visibility.",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "colregs",
+    "caption": "Vessel Not Under Command (NUC): named under Rule 3 (General Definitions) and covered under Rule 27 (Part C).",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "nuc",
+     "aspect": "bow"
+    }
+   },
+   {
+    "kind": "dayshape",
+    "caption": "Dayshape figure for a vessel Not Under Command (Rule 27, Part C).",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "nuc"
+    }
+   },
+   {
+    "kind": "colregs",
+    "caption": "Vessel Restricted in Her Ability to Manoeuvre (RAM): named under Rule 3 and covered under Rule 27 (Part C).",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "ram",
+     "aspect": "bow"
+    }
+   },
+   {
+    "kind": "dayshape",
+    "caption": "Dayshape figure for a vessel Restricted in Her Ability to Manoeuvre (Rule 27, Part C).",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "ram"
+    }
+   },
+   {
+    "kind": "colregs",
+    "caption": "Vessel Constrained by Her Draught (CBD): covered under Rule 28 (Part C, Lights and Shapes).",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "cbd",
+     "aspect": "bow"
+    }
+   },
+   {
+    "kind": "dayshape",
+    "caption": "Dayshape figure for a vessel Constrained by Her Draught (Rule 28, Part C).",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "cbd"
+    }
+   },
+   {
+    "kind": "colregs",
+    "caption": "Power-driven vessel greater than 50 metres in length: Rule 22 sets minimum light visibility ranges for this length class.",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "power-over50",
+     "aspect": "bow"
+    }
+   },
+   {
+    "kind": "signal",
+    "caption": "Sound signals in restricted visibility are governed by Rule 35 under Part D (Sound and Light Signals).",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "signal": "restricted-group"
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "match",
+  "prompt": "Match each COLREGs rule to what the source excerpts say it covers.",
+  "items": [
+   "Rule 3 (Part A)",
+   "Rule 22 (Part C)",
+   "Rule 27 (Part C)",
+   "Rule 28 (Part C)",
+   "Rule 35 (Part D)"
+  ],
+  "pairs": [
+   "General Definitions, including 'not under command' and 'restricted in her ability to manoeuvre'",
+   "Visibility of Lights, varying according to vessel length",
+   "Vessels Not Under Command or Restricted in Their Ability to Manoeuvre",
+   "Vessels Constrained by Their Draught (Draft)",
+   "Sound Signals in Restricted Visibility"
+  ],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "Suppose a Pakistani merchant vessel greater than 50 metres in length is sailing on the high seas. Under Rule 1, it must comply with the COLREGs. Under Part B Section I (Rules 4 to 6), in any condition of visibility, its navigators must keep a proper lookout by all available means—audible, visual, and marine radar—and proceed at a safe speed for the prevailing conditions. Under Rule 22, its lights must meet minimum visibility distances of 6 miles for masthead lights and 3 miles each for sidelights, the sternlight, towing lights, and an all-round light. For cadets in Pakistan studying special-status vessels, the rule map is equally clear: check Rule 3 for general definitions, Rule 27 for NUC and RAM vessels, Rule 28 for CBD vessels, and Rule 35 for sound signals in restricted visibility—while remembering to consult the complete published Rule 3 text for the exact wording missing from these excerpts.",
+ "quiz": [
+  {
+   "q": "Which rule in Part A sets out general definitions such as 'not under command' and 'vessel restricted in her ability to manoeuvre'?",
+   "options": [
+    "Rule 1",
+    "Rule 2",
+    "Rule 3",
+    "Rule 4"
+   ],
+   "answer": 2,
+   "why": "Rule 3 – General Definitions sets out key definitions that apply to terms in the rest of the rules, including 'power-driven vessels', 'sailing vessels', 'not under command', and 'vessel restricted in her ability to manoeuvre'."
+  },
+  {
+   "q": "Under Rule 22, for a vessel greater than 50 metres in length, what are the minimum visibility ranges for masthead lights and sidelights?",
+   "options": [
+    "6 miles for masthead lights and 3 miles for sidelights",
+    "3 miles for masthead lights and 6 miles for sidelights",
+    "6 miles for both masthead lights and sidelights",
+    "3 miles for both masthead lights and sidelights"
+   ],
+   "answer": 0,
+   "why": "For vessels greater than 50 metres in length, Rule 22 specifies 6 miles for masthead lights and 3 miles for sidelights (as well as 3 miles each for the sternlight, towing lights, and an all-round light)."
+  },
+  {
+   "q": "Which rule in Part C (Lights and Shapes) specifically covers Vessels Constrained by Their Draught (Draft)?",
+   "options": [
+    "Rule 25",
+    "Rule 27",
+    "Rule 28",
+    "Rule 30"
+   ],
+   "answer": 2,
+   "why": "Rule 28 covers Vessels Constrained by Their Draught (spelled 'Draft' in the USCG handbook)."
+  },
+  {
+   "q": "According to Rule 5, what must be used to keep a proper lookout at sea?",
+   "options": [
+    "Visual means only during daylight hours",
+    "Marine radar only when visibility drops",
+    "All available means, including audible, visual, and marine radar means",
+    "Sound signals listed in Rule 35"
+   ],
+   "answer": 2,
+   "why": "Rule 5 states that keeping a proper lookout involves all available means, including audible means, visual means, and the use of marine radar."
+  },
+  {
+   "q": "Which rule in Part D covers Sound Signals in Restricted Visibility?",
+   "options": [
+    "Rule 32",
+    "Rule 33",
+    "Rule 34",
+    "Rule 35"
+   ],
+   "answer": 3,
+   "why": "Under Part D (Sound and Light Signals), Rule 35 is titled Sound Signals in Restricted Visibility."
+  }
+ ],
+ "summary": [
+  "Rule 3 (Part A) sets out general definitions for the rest of the rules, including power-driven vessels, sailing vessels, NUC, and RAM.",
+  "Rule 27 covers NUC and RAM vessels, Rule 28 covers CBD vessels, and Rule 35 covers sound signals in restricted visibility.",
+  "Under Rule 22, minimum light visibility ranges vary with vessel length; for vessels over 50 m, masthead lights are 6 miles and sidelights, sternlight, towing lights, and all-round lights are 3 miles.",
+  "Rules 4 to 6 apply in any condition of visibility, requiring a proper lookout by all available means and a safe speed.",
+  "These excerpts do not include the full verbatim Rule 3 wording for NUC, RAM, CBD, length, breadth, in sight of one another, or restricted visibility."
+ ],
+ "sources": [
+  {
+   "id": "wiki:beda5d2a0506#1",
+   "title": "Wikipedia: International Regulations for Preventing Collisions at Sea",
+   "url": "https://en.wikipedia.org/wiki/International_Regulations_for_Preventing_Collisions_at_Sea"
+  },
+  {
+   "id": "wiki:beda5d2a0506#7",
+   "title": "Wikipedia: International Regulations for Preventing Collisions at Sea",
+   "url": "https://en.wikipedia.org/wiki/International_Regulations_for_Preventing_Collisions_at_Sea"
+  },
+  {
+   "id": "web:b9752c05b869#0",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "web:b9752c05b869#2",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "web:b9752c05b869#3",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "web:b9752c05b869#213",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "web:b9752c05b869#214",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "web:b9752c05b869#112",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  }
+ ],
+ "deeper": "The name '72 COLREGS' refers to the International Regulations for Preventing Collisions at Sea, 1972, done at London on October 20, 1972, as rectified by the Proces-Verbal of December 1, 1973, as amended. Alongside those international rules, the USCG handbook notes the Inland Navigation Rules contained in the Inland Navigational Rules Act of 1980 (Pub. L. 96-591, December 24, 1980).\n\nDefinitions appear in more than one part of the COLREGs. Rule 3 holds General Definitions for Part A and the rest of the rules. Rule 21 holds definitions for Part C (Lights and Shapes), Rule 32 holds definitions for Part D (Sound and Light Signals), and Rule 39 holds definitions for Part F (Verification of Compliance with the Provisions of the Convention).\n\nMeasurement terms also appear in Annex I for the Inland Rules (33 CFR 84). There, 'height above the hull' means height above the uppermost continuous deck, measured vertically beneath the light. For vessels 20 metres or more in length, 'practical cut-off' means 12.5 percent of the minimum luminous intensity corresponding to the greatest range of visibility under Annex I.\n\nSpecial-purpose vessels can also face layout limits. Under alternative compliance rules (33 CFR Part 81 for International Rules; Part 89 for Inland Rules), a 'vessel of special construction or purpose' is designed or modified for a special function so its arrangement is relatively inflexible. 'Interference with the special function of the vessel' occurs when required lights, shapes, or sound-signaling appliances prevent or significantly hinder its usual operation.\n\nBecause these excerpts do not contain the full Rule 3 text for NUC, RAM, CBD, length, breadth, in sight of one another, or restricted visibility, always check the complete Rule 3 text before exams.",
+ "examQuestion": "A vessel greater than 50 metres in length is operating on the high seas. Using the COLREGs rules outlined in this lesson: (a) state the minimum visible distances required under Rule 22 for its masthead lights, sidelights, sternlight, towing lights, and an all-round light; (b) identify the rule numbers covering NUC/RAM vessels, CBD vessels, and sound signals in restricted visibility; and (c) explain what Rule 5 requires regarding a proper lookout in any condition of visibility.",
+ "glossary": [
+  {
+   "word": "manoeuvre",
+   "urdu": "جہاز کا رخ اور چال بدلنا",
+   "roman": "jahaaz ka rukh aur chaal badalna",
+   "meaning": "Controlling or changing a vessel's movement; referenced in Rule 3 and Rule 27 for vessels restricted in their ability to manoeuvre.",
+   "context": "Rule 27 covers vessels restricted in their ability to manoeuvre (RAM)."
+  },
+  {
+   "word": "draught",
+   "urdu": "پانی میں ڈوبا ہوا حصہ (ڈرافٹ)",
+   "roman": "paani mein dooba hua hissa (draft)",
+   "meaning": "The international COLREGs spelling for 'draft', referenced in Rule 28 for vessels constrained by their draught.",
+   "context": "Rule 28 deals with vessels constrained by their draught (CBD)."
+  },
+  {
+   "word": "look-out",
+   "urdu": "نگرانی / دیکھ بھال",
+   "roman": "nigraani / dekh bhaal",
+   "meaning": "Keeping watch at sea by all available means, including audible, visual, and marine radar means (Rule 5).",
+   "context": "Rule 5 requires a proper look-out in any condition of visibility."
+  },
+  {
+   "word": "seamanship",
+   "urdu": "بحری مہارت",
+   "roman": "bahri mahaarat",
+   "meaning": "Practical skill and good judgment at sea required of all navigators under Rule 2 when applying the COLREGs.",
+   "context": "Rule 2 requires navigators to exercise good seamanship."
+  },
+  {
+   "word": "compliance",
+   "urdu": "تعمیل / پابندی",
+   "roman": "taameel / paabandi",
+   "meaning": "Following the COLREGs or approved alternative compliance procedures (such as under 33 CFR Part 81 and Part 89).",
+   "context": "Alternative compliance covers vessels of special construction or purpose."
+  }
+ ],
+ "disclaimer": "For study only. Not for real navigation: always use official, current publications at sea.",
+ "updated": "2027-01-01"
+}

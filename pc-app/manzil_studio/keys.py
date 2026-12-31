@@ -178,3 +178,65 @@ def qr_png(model: str) -> bytes:
     buf = io.BytesIO()
     img.save(buf, format="PNG")
     return buf.getvalue()
+
+
+# ---------------------------------------------------------------- the same keys on every PC
+SYNC_VAR = "MANZIL_STUDIO_KEYS"   # a repository variable: readable only with access to the repo, not public
+
+
+def _remote(gh) -> dict | None:
+    import json
+    raw = gh.get_variable(SYNC_VAR)
+    if not raw:
+        return None
+    try:
+        d = json.loads(raw)
+        return d if isinstance(d.get("keys"), list) else None
+    except (ValueError, AttributeError):
+        return None
+
+
+def sync_push(settings, gh=None) -> str:
+    """After a change on this PC: this PC's key list becomes the list for every PC."""
+    import json
+    import time
+    from . import github
+    if gh is None:
+        if not github.has():
+            return ""
+        gh = github.GitHub()
+    stamp = time.time()
+    gh.set_variable(SYNC_VAR, json.dumps({"keys": all_keys(), "updated": stamp}))
+    settings.keys_synced = stamp
+    settings.save()
+    return "Keys synced to your other PCs."
+
+
+def sync_pull(settings, gh=None) -> str:
+    """Take newer keys from GitHub; if GitHub has none yet, give it this PC's keys."""
+    from . import github
+    if gh is None:
+        if not github.has():
+            return ""
+        gh = github.GitHub()
+    remote = _remote(gh)
+    if remote is None:
+        return sync_push(settings, gh) if all_keys() else ""
+    ks = [clean(k) for k in remote["keys"] if isinstance(k, str)][:MAX_KEYS]
+    if not settings.keys_synced:                 # this PC's first sync: keep its keys too (merge)
+        local = all_keys()
+        merged = (ks + [k for k in local if k not in ks])[:MAX_KEYS]
+        _write(merged)
+        if merged != ks:
+            sync_push(settings, gh)
+            return f"Keys merged with your other PCs ({len(merged)} keys)."
+        settings.keys_synced = float(remote.get("updated", 0))
+        settings.save()
+        return "Keys updated from your other PC." if merged != local else ""
+    if float(remote.get("updated", 0)) <= settings.keys_synced:
+        return ""
+    changed = ks != all_keys()
+    _write(ks)
+    settings.keys_synced = float(remote["updated"])
+    settings.save()
+    return f"Keys updated from your other PC ({len(ks)} key{'s' if len(ks) != 1 else ''})." if changed else ""

@@ -128,7 +128,8 @@ label{font-size:13px;color:var(--muted)}
   <div class="card"><h2>Gemini keys</h2>
     <table id="keyList"></table>
     <div class="row" style="margin-top:8px"><input id="keyInput" type="password" placeholder="Paste a key here" style="flex:1;min-width:280px" autocomplete="off">
-      <button class="btn" id="keySave">Add key</button></div>
+      <button class="btn" id="keySave">Add key</button><button class="btn ghost" id="keySync">Sync now</button></div>
+    <p class="muted">Keys are the same on every PC that is signed in to GitHub: adding or removing a key here changes it on your other PCs within 10 minutes (or press Sync now there). They are kept in a private setting of the manzil repository, which only you can read.</p>
     <p class="muted">You can add up to 6 keys. With two or more keys, key 1 is kept for your phone only (the QR code below gives it), so Studio never uses up the phone's limit. Studio works with the other keys: when one reaches its daily limit, new tasks go to the next key, and a task a key already started waits for that same key. The daily news job on GitHub uses key 2. Extra keys only help if each comes from a different Google Cloud project, because Google's free limits apply per project.</p>
     <p class="muted">Keys are kept in Windows Credential Manager, never in any file or build. Get a free key at aistudio.google.com/apikey.</p>
     <h2 style="margin-top:16px">Give the key to your phone</h2>
@@ -256,6 +257,7 @@ $('#ghSignin').onclick=async()=>{try{const d=await act('/api/github/signin',{});
 $('#ghCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#ghUserCode').textContent);toast('Code copied.');}catch(e){toast('Select the code and copy it.');}};
 $('#ghSave').onclick=async()=>{const k=$('#ghInput').value; $('#ghInput').value=''; try{await act('/api/github',{token:k});}catch(e){} refresh();};
 $('#ghForget').onclick=async()=>{if(confirm('Sign out of GitHub on this PC? Lessons will stop going to phones until you sign in again.')){await act('/api/github',null,'DELETE'); refresh();}};
+$('#keySync').onclick=async()=>{try{await act('/api/keys/sync',{});}catch(e){} refresh();};
 $('#keySave').onclick=async()=>{const k=$('#keyInput').value; $('#keyInput').value=''; try{await act('/api/key',{key:k});}catch(e){} refresh();};
 async function removeKey(i){if(confirm(`Remove key ${i+1} from this PC?`)){try{await act('/api/key/remove',{index:i});}catch(e){} refresh();}}
 $('#qrBtn').onclick=async()=>{const q=$('#qr'); if(q.style.display==='block'){q.style.display='none';URL.revokeObjectURL($('#qrImg').src);$('#qrBtn').textContent='Show code for my phone';return;}

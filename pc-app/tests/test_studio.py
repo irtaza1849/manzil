@@ -709,3 +709,42 @@ def test_sign_in_refused_or_expired_is_explained(home):
         with pytest.raises(github.GitHubProblem, match=words):
             github.device_poll("dev1", tr)
     assert not github.has()
+
+
+# ---------------------------------------------------------------- keys sync between PCs
+class FakeVars:
+    def __init__(self):
+        self.vars = {}
+
+    def get_variable(self, name):
+        return self.vars.get(name)
+
+    def set_variable(self, name, value):
+        self.vars[name] = value
+        return "ok"
+
+
+def test_keys_sync_between_two_pcs(home, monkeypatch):
+    import time as _t
+    from manzil_studio import keys
+    from manzil_studio.config import Settings
+    gh = FakeVars()
+    a, b, c = "FAKE_A" + "a" * 24, "FAKE_B" + "b" * 24, "FAKE_C" + "c" * 24
+    pc1, pc2 = Settings(), Settings()
+    store1, store2 = {}, {}
+
+    def on(pc_store):            # switch the in-memory key store between the two "PCs"
+        keyring.get_keyring().d = pc_store
+    import keyring
+    on(store1); keys.add(a); keys.add(b)
+    keys.sync_pull(pc1, gh)                                   # GitHub had nothing: PC 1 gives its keys
+    on(store2); keys.add(c)
+    assert "merged" in keys.sync_pull(pc2, gh)                # PC 2's first sync keeps its own key too
+    assert keys.all_keys() == [a, b, c]
+    on(store1); assert keys.sync_pull(pc1, gh)                # PC 1 receives key C
+    assert keys.all_keys() == [a, b, c]
+    _t.sleep(0.01)
+    keys.remove(1); keys.sync_push(pc1, gh)                   # removed on PC 1 ...
+    on(store2); keys.sync_pull(pc2, gh)
+    assert keys.all_keys() == [a, c]                          # ... and gone on PC 2
+    assert keys.sync_pull(pc2, gh) == ""                      # nothing new: nothing changes

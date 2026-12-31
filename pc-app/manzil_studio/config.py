@@ -10,7 +10,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 APP_NAME = "Manzil Studio"
-APP_VERSION = "2.0.4"
+APP_VERSION = "2.0.5"
 REPO_SLUG = "irtaza1849/manzil"
 DEFAULT_MODEL = "gemini-helium"
 NO_WINDOW = 0x08000000 if os.name == "nt" else 0   # no console windows flashing
@@ -66,6 +66,7 @@ class Settings:
     max_rewrites: int = 2
     lessons_per_day: int = 40    # Studio's own cap on new lessons a day
     port: int = 47615
+    keys_synced: float = 0       # time of the key list this PC last took from / gave to GitHub
     token: str = field(default_factory=lambda: _secrets.token_urlsafe(24))
 
     @staticmethod

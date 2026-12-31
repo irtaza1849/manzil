@@ -336,6 +336,12 @@ def create_app(worker: Worker) -> FastAPI:
     def _after_connect() -> list:
         from . import github
         msgs = [github.GitHub().check()]
+        try:
+            m = keys.sync_pull(s)
+            if m:
+                msgs.append(m)
+        except RuntimeError as e:
+            msgs.append(f"Keys not synced: {e}")
         if keys.has():                                  # the news job needs the Gemini key too
             try:
                 msgs.append(keys.push_to_github())
@@ -403,8 +409,24 @@ def create_app(worker: Worker) -> FastAPI:
         store.db.execute("UPDATE jobs SET not_before=0 WHERE state='queued' AND error LIKE '%limit%'")
         worker.poke()
 
+    def _sync(push: bool, msgs: list) -> None:
+        try:
+            m = keys.sync_push(s) if push else keys.sync_pull(s)
+            if m:
+                msgs.append(m)
+        except RuntimeError as e:
+            msgs.append(f"Keys not synced: {e}")
+
+    @app.post("/api/keys/sync")
+    def sync_keys():
+        msgs = []
+        _sync(False, msgs)
+        worker.poke()
+        return ok(" ".join(msgs) or "Keys are the same on every PC.", hint=keys.hint())
+
     @app.post("/api/key")
     def add_key(d: dict = Body(...)):
+        _sync(False, [])                          # take the other PCs' keys first, then add
         try:
             n = keys.add(str(d.get("key", "")))
         except ValueError as e:
@@ -414,6 +436,7 @@ def create_app(worker: Worker) -> FastAPI:
                 if n == 2 else f"Key {n} saved. Studio uses the next key when one reaches its daily limit."]
         if n <= 2:                               # the news job's key changes when key 1 or 2 arrives
             _first_key_to_github(msgs)
+        _sync(True, msgs)
         _wake_waiting_jobs()
         return ok(" ".join(msgs), hint=keys.hint())
 
@@ -424,15 +447,18 @@ def create_app(worker: Worker) -> FastAPI:
             keys.remove(i)
         except (ValueError, TypeError) as e:
             bad(str(e))
-        msgs = ["Key removed from this PC."]
+        msgs = ["Key removed."]
         if i <= 1:                               # the phone or news key may have changed
             _first_key_to_github(msgs)
+        _sync(True, msgs)
         return ok(" ".join(msgs), hint=keys.hint())
 
     @app.delete("/api/key")
     def forget_key():
         keys.forget()
-        return ok("All keys removed from this PC.")
+        msgs = ["All keys removed."]
+        _sync(True, msgs)
+        return ok(" ".join(msgs))
 
     @app.get("/api/key/qr")
     def key_qr():

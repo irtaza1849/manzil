@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import re
 import threading
+import time
 from pathlib import Path
 
 from fastapi import Body, FastAPI, HTTPException, Request
@@ -72,7 +73,7 @@ def create_app(worker: Worker) -> FastAPI:
         from . import github
         from .publisher import _load_pending
         pend = _load_pending()
-        snap["github"] = {"connected": github.has(), "viaGit": s.uses_project,
+        snap["github"] = {"connected": github.has(), "how": github.how(), "signin": dict(signin), "viaGit": s.uses_project,
                           "where": str(s.content_dir), "waiting": len(pend["changed"]) + len(pend["removed"]),
                           "newTokenUrl": github.NEW_TOKEN_URL}
         snap["settings"] = {k: getattr(s, k) for k in ("model", "rpm", "rpd", "auto_publish", "publish_every_min",
@@ -328,7 +329,13 @@ def create_app(worker: Worker) -> FastAPI:
         except (ValueError, RuntimeError) as e:
             bad(str(e))
         github.save(token)
-        msgs = [msg]
+        return ok(" ".join([msg] + _after_connect()[1:]))
+
+    signin: dict = {"state": "idle"}
+
+    def _after_connect() -> list:
+        from . import github
+        msgs = [github.GitHub().check()]
         if keys.has():                                  # the news job needs the Gemini key too
             try:
                 msgs.append(keys.push_to_github())
@@ -336,13 +343,52 @@ def create_app(worker: Worker) -> FastAPI:
                 msgs.append(f"Secret not updated: {e}")
         store.enqueue("pack_release", "release", {}, priority=0, replace_done=True)
         worker.poke()
-        return ok(" ".join(msgs))
+        return msgs
+
+    @app.post("/api/github/signin")
+    def github_signin():
+        from . import github
+        if signin.get("state") == "waiting":
+            return ok("Waiting for you on GitHub.", **{k: signin[k] for k in ("code", "url")})
+        try:
+            d = github.device_start()
+        except RuntimeError as e:
+            bad(str(e))
+        signin.clear()
+        signin.update(state="waiting", code=d["user_code"], url=d.get("verification_uri", "https://github.com/login/device"),
+                      message="Enter the code on GitHub and press Authorize.")
+        deadline = time.time() + float(d.get("expires_in", 900))
+
+        def wait():
+            interval = float(d.get("interval", 5))
+            while time.time() < deadline and signin.get("state") == "waiting":
+                time.sleep(interval)
+                try:
+                    r = github.device_poll(d["device_code"])
+                except RuntimeError as e:
+                    signin.update(state="error", message=str(e))
+                    return
+                if r == "slow_down":
+                    interval += 5
+                elif r == "done":
+                    try:
+                        msg = " ".join(_after_connect())
+                        signin.update(state="done", message=msg)
+                        store.note("Signed in to GitHub. " + msg)
+                    except RuntimeError as e:
+                        signin.update(state="error", message=f"Signed in, but: {e}")
+                    return
+            if signin.get("state") == "waiting":
+                signin.update(state="error", message="The code expired. Press Sign in with GitHub again.")
+        threading.Thread(target=wait, name="github-signin", daemon=True).start()
+        return ok("Enter the code on GitHub.", code=signin["code"], url=signin["url"])
 
     @app.delete("/api/github")
     def forget_github():
         from . import github
         github.forget()
-        return ok("GitHub token removed from this PC.")
+        signin.clear(); signin["state"] = "idle"
+        return ok("Signed out of GitHub on this PC.")
 
     # ---------------------------------------------------------------- key and settings
     def _first_key_to_github(msgs: list) -> None:

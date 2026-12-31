@@ -479,7 +479,7 @@ def test_github_token_problems_are_explained():
     with pytest.raises(ValueError):
         clean("not a token")
     gh = GitHub("github_pat_" + "y" * 30, transport=httpx.MockTransport(lambda r: httpx.Response(401)))
-    with pytest.raises(GitHubProblem, match="refused the token"):
+    with pytest.raises(GitHubProblem, match="refused the sign-in"):
         gh.check()
 
 
@@ -661,3 +661,51 @@ def test_every_panel_function(where, home, settings, store, monkeypatch):
     call("DELETE", "/api/github")
     call("DELETE", "/api/key")
     assert call("GET", "/api/state")["keyHints"] == []
+
+
+# ---------------------------------------------------------------- sign in with GitHub (device flow)
+def test_sign_in_with_github_saves_and_renews_the_login(home, monkeypatch):
+    import time as _t
+    import httpx
+    from manzil_studio import github
+    answers = []
+
+    def handler(req: httpx.Request):
+        form = dict(x.split("=", 1) for x in req.content.decode().split("&"))
+        assert form["client_id"] == github.CLIENT_ID and "client_secret" not in form   # no secret needed
+        if req.url.path == "/login/device/code":
+            return httpx.Response(200, json={"device_code": "dev1", "user_code": "ABCD-1234",
+                                             "verification_uri": "https://github.com/login/device", "interval": 5,
+                                             "expires_in": 900})
+        return httpx.Response(200, json=answers.pop(0))
+    tr = httpx.MockTransport(handler)
+    d = github.device_start(tr)
+    assert d["user_code"] == "ABCD-1234"
+    answers += [{"error": "authorization_pending"}, {"error": "slow_down"},
+                {"access_token": "ghu_" + "a" * 36, "refresh_token": "ghr_" + "r" * 70, "expires_in": 28800}]
+    assert github.device_poll("dev1", tr) == "pending"
+    assert github.device_poll("dev1", tr) == "slow_down"
+    assert github.device_poll("dev1", tr) == "done"
+    assert github.has() and github.how() == "signed in" and github.get(tr) == "ghu_" + "a" * 36
+    # 8 hours later the login renews itself with the refresh token
+    real = _t.time
+    monkeypatch.setattr(github.time, "time", lambda: real() + 28800)
+    answers.append({"access_token": "ghu_" + "b" * 36, "refresh_token": "ghr_" + "s" * 70, "expires_in": 28800})
+    assert github.get(tr) == "ghu_" + "b" * 36
+    assert github.get(tr) == "ghu_" + "b" * 36            # saved: no second renewal
+    # if the refresh is refused (6 months unused, or the app removed), Studio asks to sign in again
+    monkeypatch.setattr(github.time, "time", lambda: real() + 2 * 28800)
+    answers.append({"error": "bad_refresh_token"})
+    with pytest.raises(github.GitHubProblem, match="Sign in with GitHub again"):
+        github.get(tr)
+    assert not github.has()
+
+
+def test_sign_in_refused_or_expired_is_explained(home):
+    import httpx
+    from manzil_studio import github
+    for err, words in (("access_denied", "cancelled"), ("expired_token", "expired")):
+        tr = httpx.MockTransport(lambda r, e=err: httpx.Response(200, json={"error": e}))
+        with pytest.raises(github.GitHubProblem, match=words):
+            github.device_poll("dev1", tr)
+    assert not github.has()

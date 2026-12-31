@@ -137,16 +137,19 @@ label{font-size:13px;color:var(--muted)}
     <div id="qr"><img id="qrImg" alt="Key code for the Manzil app"><p class="muted">Anyone who sees this code can use your key.</p></div></div>
   <div class="card"><h2>Connect GitHub (sends lessons to phones)</h2>
     <p>Status: <b id="ghStatus">—</b></p>
-    <div id="ghSteps">
-    <ol class="muted">
-      <li>Open <a id="ghLink" href="#" target="_blank" rel="noopener">GitHub: new fine-grained token</a> (sign in to the account that owns the manzil repository).</li>
-      <li>Name: <b>Manzil Studio</b>. Expiration: the longest offered. Repository access: <b>Only select repositories</b> → <b>manzil</b>.</li>
-      <li>Repository permissions, each <b>Read and write</b>: <b>Contents</b>, <b>Secrets</b>, <b>Variables</b>, <b>Actions</b>.</li>
-      <li>Generate, copy the token (starts with github_pat_) and paste it here.</li>
-    </ol></div>
-    <div class="row"><input id="ghInput" type="password" placeholder="Paste the GitHub token here" style="flex:1;min-width:280px" autocomplete="off">
-      <button class="btn" id="ghSave">Connect</button><button class="btn danger" id="ghForget">Remove</button></div>
-    <p class="muted">Kept in Windows Credential Manager, never in a file. No Git or other program is needed. Content is kept in <span id="ghWhere">—</span>.</p></div>
+    <div id="ghConnect">
+      <button class="btn" id="ghSignin">Sign in with GitHub</button>
+      <div id="ghCode" style="display:none;margin-top:12px">
+        <p>1. Open <a id="ghUrl" href="https://github.com/login/device" target="_blank" rel="noopener">github.com/login/device</a> (signed in as the owner of the manzil repository).</p>
+        <p>2. Enter this code: <b id="ghUserCode" style="font-size:1.6em;letter-spacing:3px;font-family:monospace"></b> <button class="btn small ghost" id="ghCopy">Copy</button></p>
+        <p>3. Press <b>Continue</b>, then <b>Authorize</b>. This page updates by itself.</p></div>
+      <details style="margin-top:12px"><summary class="muted">Advanced: paste a GitHub token instead</summary>
+        <p class="muted">A fine-grained token for the manzil repository with Contents, Secrets, Variables and Actions set to Read and write. <a id="ghLink" href="#" target="_blank" rel="noopener">Make one</a>.</p>
+        <div class="row"><input id="ghInput" type="password" placeholder="Paste the GitHub token here" style="flex:1;min-width:280px" autocomplete="off">
+          <button class="btn ghost" id="ghSave">Use token</button></div></details>
+    </div>
+    <div class="row" style="margin-top:8px"><button class="btn danger small" id="ghForget">Sign out</button></div>
+    <p class="muted">Once per PC. The sign-in is kept in Windows Credential Manager and renews itself; no Git or other program is needed. Content is kept in <span id="ghWhere">—</span>.</p></div>
   <div class="card"><h2>Settings</h2>
     <div class="grid">
       <label>Model<br><input id="sModel"></label>
@@ -184,10 +187,17 @@ async function refresh(){ try{S=await api('/api/state');}catch(e){$('#statusText
     [S.callsToday+' / '+S.rpd,'AI requests today'],[S.key,'Key']].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${s}</span></div>`).join('');
   $('#log').innerHTML=S.log.map(l=>`<div class="${l.level}">${new Date(l.ts*1000).toLocaleString()}  ${esc(l.msg)}</div>`).join('')||'Nothing yet.';
   $('#jobs').innerHTML='<tr><th>Job</th><th>State</th><th>Tries</th><th>Note</th><th></th></tr>'+S.jobs.map(j=>`<tr><td>${esc(j.key)}</td><td><span class="pill ${j.state}">${STATE_WORDS[j.state]||j.state}</span></td><td>${j.attempts}</td><td class="muted">${esc(j.error).slice(0,160)}</td><td>${['failed','quarantined'].includes(j.state)?`<button class="btn small ghost" onclick="act('/api/jobs/retry',{key:'${esc(j.key)}'}).then(refresh)">Try again</button>`:''}</td></tr>`).join('');
-  const g=S.github||{}; $('#ghLink').href=g.newTokenUrl||'#'; $('#ghWhere').textContent=g.where||'';
-  $('#ghStatus').textContent=g.viaGit?'Uploads with Git from the project folder on this PC':g.connected?
-    ('Connected'+(g.waiting?` · ${g.waiting} files waiting to upload`:'')):('Not connected'+(g.waiting?` · ${g.waiting} files waiting to upload`:''));
-  $('#ghSteps').style.display=(g.connected||g.viaGit)?'none':'block';
+  const g=S.github||{}, si=g.signin||{}; $('#ghLink').href=g.newTokenUrl||'#'; $('#ghWhere').textContent=g.where||'';
+  $('#ghStatus').textContent=(g.viaGit?'Uploads with Git from the project folder on this PC':g.connected?
+    (g.how==='signed in'?'Signed in with GitHub':'Connected with a token'):'Not connected')+(g.waiting?` · ${g.waiting} files waiting to upload`:'');
+  $('#ghConnect').style.display=(g.connected||g.viaGit)?'none':'block';
+  $('#ghForget').style.display=g.connected?'inline-block':'none';
+  const waitingSignin=si.state==='waiting'; $('#ghCode').style.display=waitingSignin?'block':'none';
+  if(waitingSignin){$('#ghUserCode').textContent=si.code; $('#ghUrl').href=si.url;}
+  $('#ghSignin').textContent=waitingSignin?'Waiting for GitHub…':'Sign in with GitHub';
+  if(si.state&&si.state!==window._siLast&&(si.state==='done'||si.state==='error'))toast(si.message);
+  window._siLast=si.state;
+  clearTimeout(window._siPoll); if(waitingSignin)window._siPoll=setTimeout(refresh,3000);
   const kh=S.keyHints||[]; $('#keyList').innerHTML=kh.length?kh.map((h,i)=>`<tr><td>Key ${i+1} <span class="muted">${kh.length===1?'(phone, Studio and news)':i===0?'(kept for the phone only)':i===1?'(Studio and news)':'(Studio)'}</span></td><td><b>${esc(h)}</b></td><td><button class="btn small danger" onclick="removeKey(${i})">Remove</button></td></tr>`).join(''):'<tr><td class="muted">No key yet. Get a free key at aistudio.google.com/apikey.</td></tr>';
   const st=S.settings; $('#sModel').value=st.model; $('#sRpm').value=st.rpm; $('#sRpd').value=st.rpd; $('#sLpd').value=st.lessons_per_day;
   $('#sRew').value=st.max_rewrites; $('#sEvery').value=st.publish_every_min; $('#sAuto').checked=st.auto_publish; $('#sStart').checked=S.autostart; $('#repoPath').textContent='Project folder: '+st.repo;}
@@ -242,8 +252,10 @@ $('#edDelete').onclick=async()=>{if(confirm('Remove this lesson from phones? Lea
 // ---------------- held
 async function loadHeld(){const d=await api('/api/held'); $('#heldTable').innerHTML=d.held.length?'<tr><th>Lesson</th><th>Why</th><th></th></tr>'+d.held.map(h=>`<tr><td>${esc(h.title)}<div class="muted">${h.id}</div></td><td class="muted">${h.problems.map(esc).join('<br>')}</td><td class="row"><button class="btn small" onclick="act('/api/held/${h.id}/retry',{}).then(loadHeld)">Write again</button><button class="btn small ghost" onclick="$('#tabs [data-t=lessons]').click();setTimeout(()=>openLesson('${h.id}'),300)">Fix by hand</button></td></tr>`).join(''):'<tr><td class="muted">Nothing held back.</td></tr>';}
 // ---------------- key and settings
+$('#ghSignin').onclick=async()=>{try{const d=await act('/api/github/signin',{}); if(d.code){try{await navigator.clipboard.writeText(d.code);}catch(e){} window.open(d.url,'_blank','noopener');}}catch(e){} refresh();};
+$('#ghCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#ghUserCode').textContent);toast('Code copied.');}catch(e){toast('Select the code and copy it.');}};
 $('#ghSave').onclick=async()=>{const k=$('#ghInput').value; $('#ghInput').value=''; try{await act('/api/github',{token:k});}catch(e){} refresh();};
-$('#ghForget').onclick=async()=>{if(confirm('Remove the GitHub token from this PC? Lessons will stop going to phones.')){await act('/api/github',null,'DELETE'); refresh();}};
+$('#ghForget').onclick=async()=>{if(confirm('Sign out of GitHub on this PC? Lessons will stop going to phones until you sign in again.')){await act('/api/github',null,'DELETE'); refresh();}};
 $('#keySave').onclick=async()=>{const k=$('#keyInput').value; $('#keyInput').value=''; try{await act('/api/key',{key:k});}catch(e){} refresh();};
 async function removeKey(i){if(confirm(`Remove key ${i+1} from this PC?`)){try{await act('/api/key/remove',{index:i});}catch(e){} refresh();}}
 $('#qrBtn').onclick=async()=>{const q=$('#qr'); if(q.style.display==='block'){q.style.display='none';URL.revokeObjectURL($('#qrImg').src);$('#qrBtn').textContent='Show code for my phone';return;}

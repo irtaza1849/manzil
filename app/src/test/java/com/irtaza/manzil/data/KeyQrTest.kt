@@ -22,4 +22,16 @@ class KeyQrTest {
     }
 
     @Test fun badModelIsIgnoredNotUsed() = assertEquals("", KeyQr.parse("MANZILKEY1:$fake|<script>")!!.model)
+
+    @Test fun phoneCodeIsReadLikeTheStudioCode() {
+        val text = KeyQr.payload(fake, "gemini-helium")
+        val m = KeyQr.matrix(text, 400)
+        val px = IntArray(m.width * m.height) { i -> if (m[i % m.width, i / m.width]) 0 else 0xFFFFFF }
+        val src = com.google.zxing.RGBLuminanceSource(m.width, m.height, px)
+        val read = com.google.zxing.MultiFormatReader().decode(
+            com.google.zxing.BinaryBitmap(com.google.zxing.common.HybridBinarizer(src))).text
+        val p = KeyQr.parse(read)!!
+        assertEquals(fake, p.key); assertEquals("gemini-helium", p.model)
+        assertEquals(fake, KeyQr.parse(KeyQr.payload(fake, ""))!!.key)
+    }
 }

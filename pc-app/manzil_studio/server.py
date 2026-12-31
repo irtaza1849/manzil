@@ -364,8 +364,9 @@ def create_app(worker: Worker) -> FastAPI:
         except ValueError as e:
             bad(str(e))
         msgs = ["Key saved on this PC." if n == 1 else
-                f"Key {n} saved. Studio uses the next key when one reaches its daily limit."]
-        if n == 1:                               # the phone and the news job use the first key
+                "Key 2 saved. Key 1 is now kept for the phone only; Studio and the news job use key 2."
+                if n == 2 else f"Key {n} saved. Studio uses the next key when one reaches its daily limit."]
+        if n <= 2:                               # the news job's key changes when key 1 or 2 arrives
             _first_key_to_github(msgs)
         _wake_waiting_jobs()
         return ok(" ".join(msgs), hint=keys.hint())
@@ -378,7 +379,7 @@ def create_app(worker: Worker) -> FastAPI:
         except (ValueError, TypeError) as e:
             bad(str(e))
         msgs = ["Key removed from this PC."]
-        if i == 0:
+        if i <= 1:                               # the phone or news key may have changed
             _first_key_to_github(msgs)
         return ok(" ".join(msgs), hint=keys.hint())
 

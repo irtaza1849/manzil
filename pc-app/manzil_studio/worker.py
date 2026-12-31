@@ -23,7 +23,7 @@ class Worker:
     def __init__(self, settings: Settings | None = None, store: Store | None = None, gemini_factory=None):
         self.s = settings or Settings.load()
         self.store = store or Store(home_dir() / "studio.db")
-        self.gemini_factory = gemini_factory or (lambda: Gemini(keys.all_keys(), self.s.model, self.store,
+        self.gemini_factory = gemini_factory or (lambda: Gemini(keys.work_keys(), self.s.model, self.store,
                                                                 self.s.rpm, self.s.rpd))
         self.status, self.detail = "Idle", ""
         self.current: dict | None = None
@@ -119,7 +119,7 @@ class Worker:
         paused = self.s.paused and self.current is None
         return {"status": "Paused" if paused else self.status,
                 "detail": "Paused. Press Resume to continue." if paused else self.detail, "counts": self.store.counts(),
-                "callsToday": self.store.calls_since(86400), "rpd": self.s.rpd * max(1, len(keys.all_keys())),
+                "callsToday": self.store.calls_since(86400), "rpd": self.s.rpd * max(1, len(keys.work_keys())),
                 "keyHints": keys.hints(), "rpm": self.s.rpm,
                 "paused": self.s.paused, "key": keys.hint(), "model": self.s.model,
                 "time": time.time()}

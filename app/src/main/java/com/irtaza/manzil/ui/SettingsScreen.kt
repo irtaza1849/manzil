@@ -35,6 +35,13 @@ import androidx.compose.foundation.text.KeyboardOptions
 import com.irtaza.manzil.AppController
 import com.irtaza.manzil.Screen
 import com.irtaza.manzil.data.KeyQr
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.graphics.FilterQuality
+import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.delay
+import androidx.compose.runtime.LaunchedEffect
 import androidx.core.content.FileProvider
 import java.io.File
 import com.irtaza.manzil.ui.theme.LocalSpacing
@@ -84,6 +91,8 @@ fun SettingsScreen(app: AppController) {
     }
 
     var keyDialog by remember { mutableStateOf(false) }
+
+    var shareDialog by remember { mutableStateOf(false) }
     var qrFile by remember { mutableStateOf<File?>(null) }
 
     // "Get key from PC": the QR path needs no password (see KeyQr). The photo is deleted straight after reading.
@@ -99,7 +108,7 @@ fun SettingsScreen(app: AppController) {
                     s.saveApiKey(p.key)
                     if (p.model.isNotBlank()) s.model = p.model
                     CheckWorker.enqueue(context)
-                    "Key saved from the PC (${s.apiKeyHint})."
+                    "Key saved (${s.apiKeyHint})."
                 }
             }
             tick++
@@ -190,11 +199,19 @@ fun SettingsScreen(app: AppController) {
             OutlinedButton(onClick = { qrPick.launch("image/*") }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("QR from a picture") }
             TextButton(onClick = { keyDialog = true }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Type the key (needs password)") }
         }
-        Text("The key is kept encrypted on this phone only.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (s.hasApiKey) OutlinedButton(onClick = { shareDialog = true }, modifier = Modifier.fillMaxWidth().heightIn(min = sp.minTouch)) {
+            Text("Share key with another phone (needs password)")
+        }
+        Text("The key is kept encrypted on this phone only. To give it to another phone, show the code here and scan it there with \"Get key from PC (scan QR)\".",
+            style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
 
         TextButton(onClick = { app.open(Screen.About) }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("About Manzil") }
     }
 
+    if (shareDialog) ApiKeyDialog(app, share = true, onDone = { msg ->
+        shareDialog = false
+        if (msg.isNotBlank()) message = msg
+    })
     if (keyDialog) ApiKeyDialog(app, onDone = { msg ->
         keyDialog = false
         if (msg.isNotBlank()) message = msg
@@ -207,7 +224,7 @@ fun SettingsScreen(app: AppController) {
  * The first time, the app also asks for a new password, because "password" is written in the public code.
  */
 @Composable
-private fun ApiKeyDialog(app: AppController, onDone: (String) -> Unit) {
+private fun ApiKeyDialog(app: AppController, share: Boolean = false, onDone: (String) -> Unit) {
     val s = app.repo.settings
     val context = LocalContext.current
     var stage by remember { mutableIntStateOf(0) } // 0 password, 1 new password, 2 key
@@ -220,7 +237,7 @@ private fun ApiKeyDialog(app: AppController, onDone: (String) -> Unit) {
 
     AlertDialog(
         onDismissRequest = { onDone("") },
-        title = { Text(when (stage) { 0 -> "Settings password"; 1 -> "Choose a new password"; else -> "Gemini API key" }) },
+        title = { Text(when (stage) { 0 -> "Settings password"; 1 -> "Choose a new password"; else -> if (share) "Scan this on the other phone" else "Gemini API key" }) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(LocalSpacing.current.s)) {
                 when (stage) {
@@ -234,7 +251,16 @@ private fun ApiKeyDialog(app: AppController, onDone: (String) -> Unit) {
                         OutlinedTextField(newPw, { newPw = it }, label = { Text("New password") }, singleLine = true, visualTransformation = PasswordVisualTransformation())
                         OutlinedTextField(newPw2, { newPw2 = it }, label = { Text("Type it again") }, singleLine = true, visualTransformation = PasswordVisualTransformation())
                     }
-                    else -> {
+                    else -> if (share) {
+                        val code = remember { s.apiKey()?.let { runCatching { KeyQr.bitmap(KeyQr.payload(it, s.model)) }.getOrNull() } }
+                        LaunchedEffect(Unit) { delay(120_000); onDone("Code hidden.") }      // never left on screen
+                        if (code == null) Text("No key on this phone.") else {
+                            Text("On the other phone: Settings, \"Get key from PC (scan QR)\", then photograph this code. It hides itself after 2 minutes.")
+                            Image(code.asImageBitmap(), "Key code for another phone", filterQuality = FilterQuality.None,
+                                modifier = Modifier.size(260.dp).align(Alignment.CenterHorizontally))
+                            Text("Anyone who sees this code can use your key.", color = MaterialTheme.colorScheme.error)
+                        }
+                    } else {
                         Text("Paste your key. It is saved encrypted and used everywhere in the app at once. Pasting a new key later replaces the old one.")
                         OutlinedTextField(key, { key = it }, label = { Text("API key") }, singleLine = true, visualTransformation = PasswordVisualTransformation())
                         OutlinedTextField(model, { model = it }, label = { Text("Model") }, singleLine = true)
@@ -256,6 +282,7 @@ private fun ApiKeyDialog(app: AppController, onDone: (String) -> Unit) {
                         else -> { s.setPassword(newPw); stage = 2 }
                     }
                     else -> {
+                        if (share) { onDone(""); return@Button }
                         val k = key.trim()
                         if (k.isBlank() && model.trim() == s.model) { onDone(""); return@Button }
                         if (k.isNotBlank()) {
@@ -267,7 +294,7 @@ private fun ApiKeyDialog(app: AppController, onDone: (String) -> Unit) {
                         onDone(if (k.isNotBlank()) "Key saved. A new key can take a minute to start working." else "Model saved.")
                     }
                 }
-            }) { Text(if (stage == 2) "Save" else "Next") }
+            }) { Text(if (stage == 2) (if (share) "Done" else "Save") else "Next") }
         },
         dismissButton = { TextButton(onClick = { onDone("") }) { Text("Cancel") } },
     )

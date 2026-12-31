@@ -129,7 +129,7 @@ label{font-size:13px;color:var(--muted)}
     <table id="keyList"></table>
     <div class="row" style="margin-top:8px"><input id="keyInput" type="password" placeholder="Paste a key here" style="flex:1;min-width:280px" autocomplete="off">
       <button class="btn" id="keySave">Add key</button></div>
-    <p class="muted">You can add up to 6 keys. Studio uses key 1 first; when a key reaches its daily limit, new tasks go to the next key. A task that a key already started waits for that same key. Key 1 is also the one sent to GitHub and to your phone. Extra keys only help if each comes from a different Google Cloud project, because Google's free limits apply per project.</p>
+    <p class="muted">You can add up to 6 keys. With two or more keys, key 1 is kept for your phone only (the QR code below gives it), so Studio never uses up the phone's limit. Studio works with the other keys: when one reaches its daily limit, new tasks go to the next key, and a task a key already started waits for that same key. The daily news job on GitHub uses key 2. Extra keys only help if each comes from a different Google Cloud project, because Google's free limits apply per project.</p>
     <p class="muted">Keys are kept in Windows Credential Manager, never in any file or build. Get a free key at aistudio.google.com/apikey.</p>
     <h2 style="margin-top:16px">Give the key to your phone</h2>
     <p class="muted">On the phone: Settings, Get key from PC, then point the camera at this code. Hide it again when done.</p>
@@ -188,7 +188,7 @@ async function refresh(){ try{S=await api('/api/state');}catch(e){$('#statusText
   $('#ghStatus').textContent=g.viaGit?'Uploads with Git from the project folder on this PC':g.connected?
     ('Connected'+(g.waiting?` · ${g.waiting} files waiting to upload`:'')):('Not connected'+(g.waiting?` · ${g.waiting} files waiting to upload`:''));
   $('#ghSteps').style.display=(g.connected||g.viaGit)?'none':'block';
-  const kh=S.keyHints||[]; $('#keyList').innerHTML=kh.length?kh.map((h,i)=>`<tr><td>Key ${i+1}${i===0?' (phone and news)':''}</td><td><b>${esc(h)}</b></td><td><button class="btn small danger" onclick="removeKey(${i})">Remove</button></td></tr>`).join(''):'<tr><td class="muted">No key yet. Get a free key at aistudio.google.com/apikey.</td></tr>';
+  const kh=S.keyHints||[]; $('#keyList').innerHTML=kh.length?kh.map((h,i)=>`<tr><td>Key ${i+1} <span class="muted">${kh.length===1?'(phone, Studio and news)':i===0?'(kept for the phone only)':i===1?'(Studio and news)':'(Studio)'}</span></td><td><b>${esc(h)}</b></td><td><button class="btn small danger" onclick="removeKey(${i})">Remove</button></td></tr>`).join(''):'<tr><td class="muted">No key yet. Get a free key at aistudio.google.com/apikey.</td></tr>';
   const st=S.settings; $('#sModel').value=st.model; $('#sRpm').value=st.rpm; $('#sRpd').value=st.rpd; $('#sLpd').value=st.lessons_per_day;
   $('#sRew').value=st.max_rewrites; $('#sEvery').value=st.publish_every_min; $('#sAuto').checked=st.auto_publish; $('#sStart').checked=S.autostart; $('#repoPath').textContent='Project folder: '+st.repo;}
 $('#pauseBtn').onclick=()=>act('/api/pause',{paused:!S?.paused}).then(refresh);

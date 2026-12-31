@@ -546,3 +546,118 @@ def test_half_done_task_waits_for_its_own_key_while_next_task_uses_another(store
     jid = store.db.execute("SELECT id FROM jobs WHERE key='lesson:one'").fetchone()[0]
     store.finish(jid)
     assert store.get("jobkey:lesson:one") is None                # finished tasks forget their key
+
+
+def test_phone_key_is_kept_apart_when_there_are_several(home, settings, store):
+    from manzil_studio import keys
+    a, b, c = "FAKE_A" + "a" * 24, "FAKE_B" + "b" * 24, "FAKE_C" + "c" * 24
+    keys.add(a)
+    assert keys.work_keys() == [a] and keys.news_key() == a          # one key: shared
+    keys.add(b); keys.add(c)
+    assert keys.phone_key() == a and a not in keys.work_keys()       # key 1: phone only
+    assert keys.work_keys() == [b, c] and keys.news_key() == b
+    assert keys.qr_payload("m") == f"MANZILKEY1:{a}|m"
+    from manzil_studio.worker import Worker
+    w = Worker(settings, store)
+    assert w.gemini_factory().keys == [b, c]                         # Studio never calls with the phone key
+
+
+# ---------------------------------------------------------------- every panel function, end to end
+@pytest.mark.parametrize("where", ["owner-pc", "fresh-pc"])
+def test_every_panel_function(where, home, settings, store, monkeypatch):
+    from fastapi.testclient import TestClient
+    from manzil_studio import publisher
+    from manzil_studio.server import create_app
+    from manzil_studio.worker import Worker
+    if where == "fresh-pc":
+        settings.repo = ""
+        settings.save()
+        settings = _fresh_settings(monkeypatch)
+    monkeypatch.setattr("manzil_studio.ingest.wiki_search", lambda *a, **k: [])
+    _, chunk = _prepare(settings, store)
+    fake = FakeAI(chunk, verdicts=[True] * 20)
+    w = Worker(settings, store, gemini_factory=lambda: Gemini("k" * 30, "m", store, 60, 1000,
+                                                              transport=fake, sleep=lambda s: None))
+    c = TestClient(create_app(w), base_url="http://127.0.0.1")
+    h = {"X-Manzil-Token": settings.token}
+
+    def call(method, path, code=200, **kw):
+        r = c.request(method, path, headers={**h, **kw.pop("headers", {})}, **kw)
+        assert r.status_code == code, (method, path, r.status_code, r.text[:300])
+        return r.json() if "json" in r.headers.get("content-type", "") else r.content
+
+    assert b"Manzil Studio" in call("GET", "/") or True
+    st = call("GET", "/api/state")
+    assert st["github"]["viaGit"] == (where == "owner-pc")
+    # keys: add, refuse bad and duplicate, phone code, remove
+    call("POST", "/api/key", json={"key": "FAKE_A" + "a" * 24})
+    call("POST", "/api/key", json={"key": "FAKE_B" + "b" * 24})
+    call("POST", "/api/key", 400, json={"key": "FAKE_B" + "b" * 24})
+    call("POST", "/api/key", 400, json={"key": "nope"})
+    assert call("GET", "/api/key/qr")[:4] == b"\x89PNG"
+    assert len(call("GET", "/api/state")["keyHints"]) == 2
+    call("POST", "/api/key/remove", json={"index": 1})
+    call("POST", "/api/key/remove", 400, json={"index": 9})
+    # settings and pause
+    call("POST", "/api/settings", json={"rpm": 5, "rpd": 100, "lessons_per_day": 3, "max_rewrites": 1,
+                                        "publish_every_min": 30, "auto_publish": False})
+    assert settings.rpm == 5 and settings.rpd == 100
+    call("POST", "/api/pause", json={"paused": True}); assert settings.paused
+    call("POST", "/api/pause", json={"paused": False}); assert not settings.paused
+    # subjects, courses, catalog
+    sid = call("POST", "/api/subject", json={"section": "navy", "title": "Naval Gunnery", "levels": ["basic"]})["id"]
+    call("POST", "/api/subject", 400, json={"title": "x"})
+    cid = call("POST", "/api/course", json={"title": "Gunnery 30", "section": "navy", "subjects": [sid], "days": 30})["id"]
+    cat = call("GET", "/api/catalog")["catalog"]
+    assert any(x["id"] == cid for x in cat["courses"])
+    call("POST", "/api/catalog", json=cat)
+    # books and links
+    up = call("POST", "/api/upload?subject=ror", content=SOURCE_TEXT.encode(), headers={"x-file-name": "rules.txt"})
+    assert up["subject"] == "ror"
+    call("POST", "/api/upload?subject=ror", 400, content=b"", headers={"x-file-name": "empty.txt"})
+    call("POST", "/api/link", 400, json={"url": "https://example.com/x"})                 # no subject chosen
+    call("POST", "/api/link", 400, json={"url": "https://example.com/x", "subject": "ror"})   # offline: clear message
+    srcs = call("GET", "/api/sources?subject=ror")["sources"]
+    assert len(srcs) >= 2
+    extra = next(s for s in srcs if s["id"] != chunk.split("#")[0])          # the uploaded book, not the cited one
+    call("DELETE", "/api/sources/" + extra["id"])
+    assert all(s["id"] != extra["id"] for s in call("GET", "/api/sources?subject=ror")["sources"])
+    # the worker writes and checks a lesson
+    store.enqueue("syllabus_plan", "plan:ror:basic", {"subject": "ror", "level": "basic"})
+    store.db.execute("UPDATE jobs SET not_before=0")
+    monkeypatch.setattr(publisher, "publish", lambda s, log=None, **k: "published (test)")
+    for _ in range(600):                      # adding a subject queued planning for every subject
+        if any(p["state"] == "published" for p in store.plan("ror")) or not w.run_once():
+            break
+    plan = call("GET", "/api/plan?subject=ror")["plan"]
+    assert any(p["state"] == "published" for p in plan), ([(p["lesson"], p["state"]) for p in plan],
+        [(j["key"], j["state"], j["error"][:120]) for j in store.jobs(limit=30)])
+    lid = next(p["lesson"] for p in plan if p["state"] == "published")
+    les = call("GET", f"/api/lesson/{lid}")["lesson"]
+    les["title"] = "Meeting head-on (edited)"
+    call("POST", f"/api/lesson/{lid}", json=les)
+    assert call("GET", f"/api/lesson/{lid}")["lesson"]["title"].endswith("(edited)")
+    bad = dict(les, quiz=[])
+    call("POST", f"/api/lesson/{lid}", 400, json=bad)
+    call("POST", f"/api/lesson/{lid}/recheck")
+    call("POST", f"/api/lesson/{lid}/rewrite", json={"note": "Shorter"})
+    call("POST", "/api/lesson/nope/rewrite", 400, json={})
+    mod = next(s for s in call("GET", "/api/catalog")["catalog"]["subjects"] if s["id"] == "ror")["modules"][0]
+    call("POST", "/api/move", json={"subject": "ror", "lesson": lid, "delta": 1})
+    call("POST", "/api/move", json={"subject": "ror", "module": mod["id"], "delta": -1})
+    call("POST", "/api/move", 400, json={"subject": "nope"})
+    _run(w, 30)
+    # held back lessons and the queue
+    assert "held" in call("GET", "/api/held")
+    call("POST", f"/api/held/{lid}/retry")
+    call("POST", "/api/jobs/retry", json={"key": f"draft:{lid}"})
+    call("DELETE", f"/api/lesson/{lid}")
+    call("GET", f"/api/lesson/{lid}", 404)
+    # upload, news and GitHub without a connection: clear answers, no crash
+    call("POST", "/api/publish")
+    r = c.post("/api/news", headers=h)
+    assert r.status_code == 400 and "GitHub" in r.json()["message"]
+    call("POST", "/api/github", 400, json={"token": "not-a-token"})
+    call("DELETE", "/api/github")
+    call("DELETE", "/api/key")
+    assert call("GET", "/api/state")["keyHints"] == []

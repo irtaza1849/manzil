@@ -16,8 +16,8 @@ android {
         applicationId = "com.irtaza.manzil"
         minSdk = 26
         targetSdk = 37
-        versionCode = 3
-        versionName = "3.0.0"
+        versionCode = 4
+        versionName = "3.0.1"
     }
 
     // Same key as version 0.1.0 (the standard Android debug key), so updates install over it and keep progress.

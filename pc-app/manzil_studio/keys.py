@@ -54,8 +54,25 @@ def _write(keys: list[str]) -> None:
 
 
 def get() -> str:
-    """The first key: the one the phone QR code and the GitHub news job use."""
+    """Key 1. With two or more keys it is kept for the phone only (see phone_key)."""
     ks = all_keys()
+    return ks[0] if ks else ""
+
+
+def phone_key() -> str:
+    """The key the phone gets by QR. With 2+ keys, Studio and the news job never use it."""
+    return get()
+
+
+def work_keys() -> list[str]:
+    """Keys Studio's own work may use: all but the phone key, or the only key if there is one."""
+    ks = all_keys()
+    return ks[1:] if len(ks) > 1 else ks
+
+
+def news_key() -> str:
+    """The key sent to GitHub for the daily news job: a Studio key, never the phone's when there are 2+."""
+    ks = work_keys()
     return ks[0] if ks else ""
 
 
@@ -106,7 +123,7 @@ def forget() -> None:
 
 def push_to_github(key: str | None = None) -> str:
     """Updates the repository secret used by the daily news job (GitHub token, else GitHub CLI)."""
-    k = key or get()
+    k = key or news_key()
     if not k:
         raise RuntimeError("No key saved yet.")
     from . import github
@@ -148,7 +165,7 @@ def start_news() -> str:
 
 
 def qr_payload(model: str) -> str:
-    k = get()
+    k = phone_key()
     if not k:
         raise RuntimeError("No key saved yet.")
     return f"{QR_PREFIX}{k}|{model}"

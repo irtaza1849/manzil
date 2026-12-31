@@ -1,0 +1,415 @@
+{
+"schema": 3,
+"game": "treaty",
+"section": "all",
+"title": "Treaty and Clause Matcher",
+"maxLevel": 10,
+"items": [
+{
+"id": "tr-0",
+"level": 2,
+"prompt": "UNCLOS Article 3",
+"answer": "Territorial sea: breadth up to 12 nautical miles from the baselines",
+"options": [
+"Contiguous zone: may not extend beyond 24 nautical miles from the baselines",
+"Territorial sea: breadth up to 12 nautical miles from the baselines",
+"Definition of the continental shelf",
+"Freedom of the high seas"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "UNCLOS 1982 (United Nations)"
+},
+{
+"id": "tr-1",
+"level": 3,
+"prompt": "UNCLOS Article 17",
+"answer": "Right of innocent passage through the territorial sea",
+"options": [
+"Right of transit passage through straits used for international navigation",
+"Definition of piracy",
+"Territorial sea: breadth up to 12 nautical miles from the baselines",
+"Right of innocent passage through the territorial sea"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "UNCLOS 1982 (United Nations)"
+},
+{
+"id": "tr-2",
+"level": 4,
+"prompt": "UNCLOS Article 33",
+"answer": "Contiguous zone: may not extend beyond 24 nautical miles from the baselines",
+"options": [
+"Territorial sea: breadth up to 12 nautical miles from the baselines",
+"Freedom of the high seas",
+"Contiguous zone: may not extend beyond 24 nautical miles from the baselines",
+"Definition of piracy"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "UNCLOS 1982 (United Nations)"
+},
+{
+"id": "tr-3",
+"level": 5,
+"prompt": "UNCLOS Article 38",
+"answer": "Right of transit passage through straits used for international navigation",
+"options": [
+"Right of transit passage through straits used for international navigation",
+"Definition of the continental shelf",
+"Freedom of the high seas",
+"Definition of piracy"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "UNCLOS 1982 (United Nations)"
+},
+{
+"id": "tr-4",
+"level": 6,
+"prompt": "UNCLOS Article 57",
+"answer": "Exclusive economic zone: not beyond 200 nautical miles from the baselines",
+"options": [
+"Freedom of the high seas",
+"Exclusive economic zone: not beyond 200 nautical miles from the baselines",
+"Definition of the continental shelf",
+"Right of transit passage through straits used for international navigation"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "UNCLOS 1982 (United Nations)"
+},
+{
+"id": "tr-5",
+"level": 7,
+"prompt": "UNCLOS Article 76",
+"answer": "Definition of the continental shelf",
+"options": [
+"Definition of the continental shelf",
+"Territorial sea: breadth up to 12 nautical miles from the baselines",
+"Right of transit passage through straits used for international navigation",
+"Definition of piracy"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "UNCLOS 1982 (United Nations)"
+},
+{
+"id": "tr-6",
+"level": 2,
+"prompt": "UNCLOS Article 87",
+"answer": "Freedom of the high seas",
+"options": [
+"Contiguous zone: may not extend beyond 24 nautical miles from the baselines",
+"Definition of piracy",
+"Freedom of the high seas",
+"Definition of the continental shelf"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "UNCLOS 1982 (United Nations)"
+},
+{
+"id": "tr-7",
+"level": 3,
+"prompt": "UNCLOS Article 101",
+"answer": "Definition of piracy",
+"options": [
+"Definition of piracy",
+"Exclusive economic zone: not beyond 200 nautical miles from the baselines",
+"Right of innocent passage through the territorial sea",
+"Right of transit passage through straits used for international navigation"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "UNCLOS 1982 (United Nations)"
+},
+{
+"id": "trq-l001-0",
+"level": 1,
+"prompt": "Where was the Lahore Resolution adopted?",
+"answer": "Lahore",
+"options": [
+"Karachi",
+"Lahore",
+"Delhi",
+"Dhaka"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Lahore Resolution, 1940",
+"section": "css"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "trq-l001-1",
+"level": 2,
+"prompt": "Who presented the resolution?",
+"answer": "A. K. Fazlul Huq",
+"options": [
+"Liaquat Ali Khan",
+"Allama Iqbal",
+"A. K. Fazlul Huq",
+"Choudhary Rahmat Ali"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Lahore Resolution, 1940",
+"section": "css"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "trq-l001-2",
+"level": 3,
+"prompt": "What did the resolution ask for?",
+"answer": "Muslim-majority areas in the North-West and East grouped into independent states",
+"options": [
+"One united India with a strong centre",
+"Muslim-majority areas in the North-West and East grouped into independent states",
+"Separate electorates only",
+"Dominion status for all of India"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Lahore Resolution, 1940",
+"section": "css"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "trq-l001-3",
+"level": 4,
+"prompt": "Did the text of the Lahore Resolution use the word \"Pakistan\"?",
+"answer": "No",
+"options": [
+"Yes",
+"No"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Lahore Resolution, 1940",
+"section": "css"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "trq-l001-4",
+"level": 1,
+"prompt": "Pakistan Day (23 March) remembers the Lahore Resolution and which other event?",
+"answer": "Republic Day in 1956",
+"options": [
+"Independence in 1947",
+"Republic Day in 1956",
+"The 1973 Constitution",
+"The founding of the Muslim League"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Lahore Resolution, 1940",
+"section": "css"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "trq-l002-0",
+"level": 1,
+"prompt": "Where did Allama Iqbal give the address?",
+"answer": "Allahabad",
+"options": [
+"Lahore",
+"Allahabad",
+"Aligarh",
+"Delhi"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Allama Iqbal's Allahabad Address, 1930",
+"section": "css"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "trq-l002-1",
+"level": 2,
+"prompt": "At whose session did he speak?",
+"answer": "All-India Muslim League",
+"options": [
+"Indian National Congress",
+"All-India Muslim League",
+"Khilafat Committee",
+"Unionist Party"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Allama Iqbal's Allahabad Address, 1930",
+"section": "css"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "trq-l002-2",
+"level": 3,
+"prompt": "Which of these was NOT one of the areas he named?",
+"answer": "Bengal",
+"options": [
+"Punjab",
+"Sindh",
+"Bengal",
+"Baluchistan"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Allama Iqbal's Allahabad Address, 1930",
+"section": "css"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "trq-l002-3",
+"level": 4,
+"prompt": "In which year was the address given?",
+"answer": "1930",
+"options": [
+"1930",
+"1933",
+"1940",
+"1947"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Allama Iqbal's Allahabad Address, 1930",
+"section": "css"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "trq-l009-0",
+"level": 1,
+"prompt": "When was the 1956 Constitution enforced?",
+"answer": "23 March 1956",
+"options": [
+"14 August 1956",
+"23 March 1956",
+"29 February 1956",
+"7 October 1958"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Constitution of 1956",
+"section": "css"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "trq-l009-1",
+"level": 2,
+"prompt": "What form of government did it set up?",
+"answer": "Parliamentary",
+"options": [
+"Presidential",
+"Parliamentary",
+"Military",
+"Monarchy"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Constitution of 1956",
+"section": "css"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "trq-l009-2",
+"level": 3,
+"prompt": "How many houses did parliament have?",
+"answer": "One",
+"options": [
+"One",
+"Two",
+"Three",
+"None"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Constitution of 1956",
+"section": "css"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "trq-l009-3",
+"level": 4,
+"prompt": "Who abrogated it in 1958?",
+"answer": "Iskander Mirza",
+"options": [
+"Ayub Khan",
+"Iskander Mirza",
+"Liaquat Ali Khan",
+"Ghulam Muhammad"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Constitution of 1956",
+"section": "css"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "trq-l009-4",
+"level": 1,
+"prompt": "What principle linked East and West Pakistan?",
+"answer": "Parity",
+"options": [
+"Parity",
+"Majority",
+"Monarchy",
+"Separation"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Constitution of 1956",
+"section": "css"
+},
+"lesson": "l009",
+"source": ""
+}
+]
+}

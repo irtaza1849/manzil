@@ -1,3 +1,6 @@
-from manzil_studio.app import main
+"""Starts Manzil Studio (used by PyInstaller)."""
+import sys
 
-main()
+from manzil_studio.__main__ import cli
+
+sys.exit(cli(sys.argv[1:]))

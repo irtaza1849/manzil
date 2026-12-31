@@ -1,0 +1,171 @@
+{
+ "schema": 3,
+ "id": "l002",
+ "subject": "pakistan-affairs",
+ "module": "pakistan-affairs-basics",
+ "level": "basic",
+ "title": "Allama Iqbal's Allahabad Address, 1930",
+ "minutes": 7,
+ "goal": "You will be able to say where and when Allama Iqbal gave his Allahabad Address, which areas he named, and why the address matters.",
+ "recall": [
+  {
+   "prompt": "From yesterday: what did the Lahore Resolution of 1940 ask for?",
+   "answer": "That Muslim-majority areas in the North-Western and Eastern zones of India be grouped into \"Independent States\"."
+  }
+ ],
+ "idea": "In December 1930, Allama Muhammad Iqbal gave his presidential address at the 21st annual session of the All-India Muslim League, held at Allahabad in the United Provinces.\n\nHe said he would like to see the Punjab, the North-West Frontier Province, Sindh and Baluchistan amalgamated into a single state. He called it a consolidated North-West Indian Muslim State.\n\nThis was ten years before the Lahore Resolution. It is often described as one of the first clear statements of the ideas later called the Two-Nation Theory.",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "timeline",
+    "caption": "See it on a timeline",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "items": [
+      {
+       "date": "1930",
+       "text": "Iqbal's Allahabad Address names the north-western Muslim-majority provinces."
+      },
+      {
+       "date": "1933",
+       "text": "Choudhary Rahmat Ali proposes the name \"Pakistan\"."
+      },
+      {
+       "date": "1940",
+       "text": "The Lahore Resolution is adopted."
+      }
+     ]
+    }
+   },
+   {
+    "kind": "table",
+    "caption": "Key points",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "rows": [
+      [
+       "Allahabad, December 1930: Iqbal's presidential address to the Muslim League."
+      ],
+      [
+       "He proposed joining the Punjab, NWFP, Sindh and Baluchistan into one state."
+      ],
+      [
+       "It came ten years before the Lahore Resolution."
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "order",
+  "prompt": "Tap the events from earliest to latest.",
+  "items": [
+   "The Allahabad Address",
+   "The name \"Pakistan\" is proposed",
+   "The Lahore Resolution"
+  ],
+  "pairs": [],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "Look at a map of Pakistan's provinces today: Punjab, Khyber Pakhtunkhwa (the old North-West Frontier Province), Sindh and Balochistan. These are the same four areas Iqbal named in 1930.",
+ "quiz": [
+  {
+   "q": "Where did Allama Iqbal give the address?",
+   "options": [
+    "Lahore",
+    "Allahabad",
+    "Aligarh",
+    "Delhi"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "At whose session did he speak?",
+   "options": [
+    "Indian National Congress",
+    "All-India Muslim League",
+    "Khilafat Committee",
+    "Unionist Party"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Which of these was NOT one of the areas he named?",
+   "options": [
+    "Punjab",
+    "Sindh",
+    "Bengal",
+    "Baluchistan"
+   ],
+   "answer": 2,
+   "why": ""
+  },
+  {
+   "q": "In which year was the address given?",
+   "options": [
+    "1930",
+    "1933",
+    "1940",
+    "1947"
+   ],
+   "answer": 0,
+   "why": ""
+  }
+ ],
+ "summary": [
+  "Allahabad, December 1930: Iqbal's presidential address to the Muslim League.",
+  "He proposed joining the Punjab, NWFP, Sindh and Baluchistan into one state.",
+  "It came ten years before the Lahore Resolution."
+ ],
+ "sources": [
+  {
+   "id": "old:l002:0",
+   "title": "Allahabad Address (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Allahabad_Address"
+  },
+  {
+   "id": "old:l002:1",
+   "title": "Needs review: exact date",
+   "url": ""
+  }
+ ],
+ "deeper": "Compare the two documents: Iqbal (1930) spoke of one north-western Muslim state; the Lahore Resolution (1940) spoke of \"Independent States\" in both the North-Western and the Eastern zones. Notice how the idea grew to include the east.",
+ "examQuestion": "Trace the development of the demand for a separate Muslim homeland from 1930 to 1940. (CSS-style practice question, not a past paper.)",
+ "glossary": [
+  {
+   "word": "address",
+   "urdu": "خطبہ",
+   "roman": "",
+   "meaning": "A formal speech.",
+   "context": ""
+  },
+  {
+   "word": "consolidated",
+   "urdu": "متحد",
+   "roman": "",
+   "meaning": "Joined together into one.",
+   "context": ""
+  },
+  {
+   "word": "amalgamated",
+   "urdu": "ضم",
+   "roman": "",
+   "meaning": "Merged or combined.",
+   "context": ""
+  }
+ ],
+ "disclaimer": "",
+ "updated": ""
+}

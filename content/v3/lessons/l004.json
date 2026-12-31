@@ -1,0 +1,178 @@
+{
+ "schema": 3,
+ "id": "l004",
+ "subject": "general-science",
+ "module": "general-science-basics",
+ "level": "basic",
+ "title": "The cell: the unit of life",
+ "minutes": 7,
+ "goal": "You will know what a cell is, the two main types of cells, and what the nucleus and mitochondria do.",
+ "recall": [
+  {
+   "prompt": "Name one thing all living things have in common.",
+   "answer": "All living things are made of one or more cells."
+  }
+ ],
+ "idea": "The cell is the basic unit of structure and function of all living things.\n\nThere are two main types. Prokaryotes are single-celled and include bacteria. Eukaryotes have a nucleus; they include plants and animals, and some single-celled life.\n\nInside a eukaryotic cell, the nucleus houses the chromosomes (the DNA). Mitochondria produce the cell's energy through respiration.\n\nCells were discovered by Robert Hooke in 1665. Cell theory says: all organisms are made of cells; the cell is the basic unit of structure and function; and all cells come from earlier cells.",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "timeline",
+    "caption": "See it on a timeline",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "items": [
+      {
+       "date": "1665",
+       "text": "Robert Hooke discovers and names cells."
+      },
+      {
+       "date": "1838-1839",
+       "text": "Schleiden and Schwann develop cell theory."
+      }
+     ]
+    }
+   },
+   {
+    "kind": "table",
+    "caption": "Key points",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "rows": [
+      [
+       "The cell is the basic unit of life."
+      ],
+      [
+       "Prokaryotes (e.g. bacteria) and eukaryotes (e.g. plants, animals)."
+      ],
+      [
+       "Nucleus: chromosomes. Mitochondria: energy."
+      ],
+      [
+       "Hooke, 1665. Cell theory: Schleiden and Schwann."
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "order",
+  "prompt": "Tap from the smallest to the largest.",
+  "items": [
+   "Chromosome",
+   "Nucleus",
+   "Cell",
+   "Plant"
+  ],
+  "pairs": [],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "When yoghurt (dahi) is made at home, bacteria turn milk into dahi. Each of those bacteria is a single prokaryotic cell. The milk itself came from a cow, made of trillions of eukaryotic cells.",
+ "quiz": [
+  {
+   "q": "Who discovered cells in 1665?",
+   "options": [
+    "Louis Pasteur",
+    "Robert Hooke",
+    "Charles Darwin",
+    "Isaac Newton"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Bacteria are…",
+   "options": [
+    "Eukaryotes",
+    "Prokaryotes",
+    "Viruses",
+    "Plants"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "What does the nucleus house?",
+   "options": [
+    "Chromosomes",
+    "Water only",
+    "Mitochondria",
+    "The cell wall"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "What do mitochondria do?",
+   "options": [
+    "Store water",
+    "Produce energy",
+    "Make the cell wall",
+    "Copy chromosomes"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Which is part of cell theory?",
+   "options": [
+    "All cells come from earlier cells",
+    "Cells appear from nothing",
+    "Only animals have cells",
+    "Cells were found in 1947"
+   ],
+   "answer": 0,
+   "why": ""
+  }
+ ],
+ "summary": [
+  "The cell is the basic unit of life.",
+  "Prokaryotes (e.g. bacteria) and eukaryotes (e.g. plants, animals).",
+  "Nucleus: chromosomes. Mitochondria: energy.",
+  "Hooke, 1665. Cell theory: Schleiden and Schwann."
+ ],
+ "sources": [
+  {
+   "id": "old:l004:0",
+   "title": "Cell (biology) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cell_(biology)"
+  }
+ ],
+ "deeper": "Make a two-column table: prokaryote vs eukaryote. Rows: nucleus, size, examples, single or many cells.",
+ "examQuestion": "Differentiate between prokaryotic and eukaryotic cells with examples. (CSS-style practice question.)",
+ "glossary": [
+  {
+   "word": "cell",
+   "urdu": "خلیہ",
+   "roman": "",
+   "meaning": "The smallest unit of a living thing.",
+   "context": ""
+  },
+  {
+   "word": "nucleus",
+   "urdu": "مرکزہ",
+   "roman": "",
+   "meaning": "The part of a cell that holds its chromosomes.",
+   "context": ""
+  },
+  {
+   "word": "organism",
+   "urdu": "جاندار",
+   "roman": "",
+   "meaning": "A living thing.",
+   "context": ""
+  }
+ ],
+ "disclaimer": "",
+ "updated": ""
+}

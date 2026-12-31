@@ -1,0 +1,155 @@
+{
+ "schema": 3,
+ "id": "l005",
+ "subject": "islamic-studies",
+ "module": "islamic-studies-basics",
+ "level": "basic",
+ "title": "The first revelation",
+ "minutes": 7,
+ "goal": "You will know when and where the first revelation came to the Prophet Muhammad (peace be upon him), through which angel, and which verses were revealed first.",
+ "recall": [
+  {
+   "prompt": "In which city was the Prophet (peace be upon him) born?",
+   "answer": "Makkah (Mecca)."
+  }
+ ],
+ "idea": "Muslims generally believe the first revelation came in 610 CE. The Prophet Muhammad (peace be upon him) was on a retreat in the Cave of Hira, on Jabal al-Nour near Makkah.\n\nThe angel Jibreel (Gabriel) came to him and said, \"Read.\" He replied that he could not read. Then the first lines of chapter 96 of the Quran, Surah Al-Alaq, were revealed: verses 1 to 5.",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "table",
+    "caption": "Key points",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "rows": [
+      [
+       "610 CE, Cave of Hira, Jabal al-Nour near Makkah."
+      ],
+      [
+       "Brought by the angel Jibreel (Gabriel)."
+      ],
+      [
+       "Surah Al-Alaq (96), verses 1 to 5."
+      ],
+      [
+       "First word: \"Read\" (Iqra)."
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "order",
+  "prompt": "Tap from the largest place to the smallest.",
+  "items": [
+   "Makkah",
+   "Jabal al-Nour",
+   "Cave of Hira"
+  ],
+  "pairs": [],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "Many Pakistani pilgrims on Umrah or Hajj climb Jabal al-Nour to see the Cave of Hira. The first word revealed, \"Read\" (Iqra), is why so many schools and libraries in Pakistan carry the name Iqra.",
+ "quiz": [
+  {
+   "q": "Where did the first revelation come?",
+   "options": [
+    "Cave of Thawr",
+    "Cave of Hira",
+    "Masjid al-Haram",
+    "Madinah"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Which angel brought it?",
+   "options": [
+    "Mikail",
+    "Israfil",
+    "Jibreel (Gabriel)",
+    "Izrail"
+   ],
+   "answer": 2,
+   "why": ""
+  },
+  {
+   "q": "Which surah's first verses came first?",
+   "options": [
+    "Al-Fatiha",
+    "Al-Baqarah",
+    "Al-Alaq (96)",
+    "Al-Ikhlas"
+   ],
+   "answer": 2,
+   "why": ""
+  },
+  {
+   "q": "What was the first word?",
+   "options": [
+    "Pray",
+    "Read",
+    "Believe",
+    "Write"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "In which year (CE) do Muslims generally date it?",
+   "options": [
+    "570",
+    "610",
+    "622",
+    "632"
+   ],
+   "answer": 1,
+   "why": ""
+  }
+ ],
+ "summary": [
+  "610 CE, Cave of Hira, Jabal al-Nour near Makkah.",
+  "Brought by the angel Jibreel (Gabriel).",
+  "Surah Al-Alaq (96), verses 1 to 5.",
+  "First word: \"Read\" (Iqra)."
+ ],
+ "sources": [
+  {
+   "id": "old:l005:0",
+   "title": "Muhammad's first revelation (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Muhammad%27s_first_revelation"
+  },
+  {
+   "id": "old:l005:1",
+   "title": "Quran 96:1-5",
+   "url": "https://quran.com/96"
+  }
+ ],
+ "deeper": "Read Surah Al-Alaq verses 1-5 with a translation and note what they say about knowledge and the pen.",
+ "examQuestion": "Discuss the importance of knowledge in Islam in the light of the first revelation. (CSS-style practice question.)",
+ "glossary": [
+  {
+   "word": "revelation",
+   "urdu": "وحی",
+   "roman": "",
+   "meaning": "A message from God to a prophet.",
+   "context": ""
+  },
+  {
+   "word": "cave",
+   "urdu": "غار",
+   "roman": "",
+   "meaning": "A hollow place in a hill or mountain.",
+   "context": ""
+  }
+ ],
+ "disclaimer": "",
+ "updated": ""
+}

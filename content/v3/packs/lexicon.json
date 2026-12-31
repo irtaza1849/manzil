@@ -1,0 +1,981 @@
+{
+"schema": 3,
+"game": "lexicon",
+"section": "all",
+"title": "Word and Lexicon Builder",
+"maxLevel": 10,
+"items": [
+{
+"id": "lx-4abc4ea0d4",
+"level": 1,
+"prompt": "ABATE",
+"answer": "To become less strong",
+"options": [
+"To reduce or limit",
+"To slow down or block",
+"To become less strong",
+"Very serious"
+],
+"order": [],
+"data": {
+"urdu": "کم ہونا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-a6c81d086d",
+"level": 2,
+"prompt": "abrogated",
+"answer": "Officially cancelled.",
+"options": [
+"To leave the main subject",
+"To bring together as one",
+"Officially cancelled.",
+"To make less severe"
+],
+"order": [],
+"data": {
+"urdu": "منسوخ"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "lx-de515d54b7",
+"level": 2,
+"prompt": "ACUMEN",
+"answer": "Skill in making good judgements",
+"options": [
+"Skill in making good judgements",
+"To remove completely",
+"Very serious",
+"To slow down or block"
+],
+"order": [],
+"data": {
+"urdu": "فہم"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-c662180230",
+"level": 1,
+"prompt": "address",
+"answer": "A formal speech.",
+"options": [
+"Leaning unfairly to one side.",
+"Clear and easy to understand",
+"Showing good judgement",
+"A formal speech."
+],
+"order": [],
+"data": {
+"urdu": "خطبہ"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "lx-ec143777f7",
+"level": 3,
+"prompt": "amalgamated",
+"answer": "Merged or combined.",
+"options": [
+"Merged or combined.",
+"Water turning into vapour (gas).",
+"The basic law of a country.",
+"A hollow place in a hill or mountain."
+],
+"order": [],
+"data": {
+"urdu": "ضم"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "lx-7065f3d722",
+"level": 2,
+"prompt": "BENIGN",
+"answer": "Gentle and kind; not harmful",
+"options": [
+"Showing good judgement",
+"Gentle and kind; not harmful",
+"One person or thing.",
+"To reduce or limit"
+],
+"order": [],
+"data": {
+"urdu": "بے ضرر"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-e1e8289afa",
+"level": 2,
+"prompt": "bias",
+"answer": "Leaning unfairly to one side.",
+"options": [
+"A message from God to a prophet.",
+"A number out of 100.",
+"A hollow place in a hill or mountain.",
+"Leaning unfairly to one side."
+],
+"order": [],
+"data": {
+"urdu": "جانبداری"
+},
+"lesson": "l006",
+"source": ""
+},
+{
+"id": "lx-68023c950f",
+"level": 3,
+"prompt": "BOLSTER",
+"answer": "To support or strengthen",
+"options": [
+"Showing good judgement",
+"Long and boring",
+"Leaning unfairly to one side.",
+"To support or strengthen"
+],
+"order": [],
+"data": {
+"urdu": "تقویت دینا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-9db184cc3f",
+"level": 2,
+"prompt": "CANDID",
+"answer": "Honest and direct",
+"options": [
+"A message from God to a prophet.",
+"Officially cancelled.",
+"Honest and direct",
+"To make less severe"
+],
+"order": [],
+"data": {
+"urdu": "صاف گو"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-9dba6a05bc",
+"level": 2,
+"prompt": "cave",
+"answer": "A hollow place in a hill or mountain.",
+"options": [
+"Very serious",
+"Honest and direct",
+"A shortage of something",
+"A hollow place in a hill or mountain."
+],
+"order": [],
+"data": {
+"urdu": "غار"
+},
+"lesson": "l005",
+"source": ""
+},
+{
+"id": "lx-5f435eb302",
+"level": 1,
+"prompt": "cell",
+"answer": "The smallest unit of a living thing.",
+"options": [
+"Leaning unfairly to one side.",
+"The smallest unit of a living thing.",
+"Showing good judgement",
+"To put right; correct"
+],
+"order": [],
+"data": {
+"urdu": "خلیہ"
+},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "lx-f6059ac264",
+"level": 2,
+"prompt": "concise",
+"answer": "Short and clear, without extra words.",
+"options": [
+"Skill in making good judgements",
+"Short and clear, without extra words.",
+"Gentle and kind; not harmful",
+"Having only one house of parliament."
+],
+"order": [],
+"data": {
+"urdu": "مختصر"
+},
+"lesson": "l003",
+"source": ""
+},
+{
+"id": "lx-6e7fc5009a",
+"level": 2,
+"prompt": "condensation",
+"answer": "Vapour turning back into liquid drops.",
+"options": [
+"To slow down or block",
+"Fully independent, ruling itself.",
+"Vapour turning back into liquid drops.",
+"To become smaller or weaker"
+],
+"order": [],
+"data": {
+"urdu": "تکثیف"
+},
+"lesson": "l010",
+"source": ""
+},
+{
+"id": "lx-6788057fc8",
+"level": 2,
+"prompt": "consolidated",
+"answer": "Joined together into one.",
+"options": [
+"A hollow place in a hill or mountain.",
+"To bring together as one",
+"Joined together into one.",
+"Leaning unfairly to one side."
+],
+"order": [],
+"data": {
+"urdu": "متحد"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "lx-ef7573952f",
+"level": 1,
+"prompt": "constitution",
+"answer": "The basic law of a country.",
+"options": [
+"No longer used; out of date",
+"Skill in making good judgements",
+"The basic law of a country.",
+"Joined together into one."
+],
+"order": [],
+"data": {
+"urdu": "آئین"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "lx-9fffc7bd35",
+"level": 3,
+"prompt": "CURTAIL",
+"answer": "To reduce or limit",
+"options": [
+"To reduce or limit",
+"Water turning into vapour (gas).",
+"A message from God to a prophet.",
+"A formal speech."
+],
+"order": [],
+"data": {
+"urdu": "کم کرنا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-623a1c7169",
+"level": 2,
+"prompt": "DEARTH",
+"answer": "A shortage of something",
+"options": [
+"A shortage of something",
+"To make less severe",
+"The smallest unit of a living thing.",
+"Not enough; hard to find"
+],
+"order": [],
+"data": {
+"urdu": "قلت"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-d556bec86d",
+"level": 3,
+"prompt": "DIGRESS",
+"answer": "To leave the main subject",
+"options": [
+"A short summary that keeps the main ideas of a passage.",
+"To leave the main subject",
+"To make less severe",
+"A number out of 100."
+],
+"order": [],
+"data": {
+"urdu": "موضوع سے ہٹنا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-980a8caf94",
+"level": 1,
+"prompt": "editorial",
+"answer": "A newspaper's own opinion article.",
+"options": [
+"A shortage of something",
+"A newspaper's own opinion article.",
+"Leaning unfairly to one side.",
+"To become smaller or weaker"
+],
+"order": [],
+"data": {
+"urdu": "اداریہ"
+},
+"lesson": "l006",
+"source": ""
+},
+{
+"id": "lx-b1fd9e1245",
+"level": 3,
+"prompt": "EMINENT",
+"answer": "Famous and respected",
+"options": [
+"To become less strong",
+"Great energy for a cause",
+"Famous and respected",
+"Joined together into one."
+],
+"order": [],
+"data": {
+"urdu": "ممتاز"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-94ecd16995",
+"level": 5,
+"prompt": "ERADICATE",
+"answer": "To remove completely",
+"options": [
+"Unfriendly; showing opposition",
+"A formal speech.",
+"To remove completely",
+"Vapour turning back into liquid drops."
+],
+"order": [],
+"data": {
+"urdu": "جڑ سے ختم کرنا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-a9837e959c",
+"level": 1,
+"prompt": "evaporation",
+"answer": "Water turning into vapour (gas).",
+"options": [
+"Showing strong feeling",
+"Water turning into vapour (gas).",
+"A living thing.",
+"To reduce or limit"
+],
+"order": [],
+"data": {
+"urdu": "تبخیر"
+},
+"lesson": "l010",
+"source": ""
+},
+{
+"id": "lx-626ca2dcf5",
+"level": 3,
+"prompt": "FERVENT",
+"answer": "Showing strong feeling",
+"options": [
+"Showing strong feeling",
+"Fully independent, ruling itself.",
+"The part of a cell that holds its chromosomes.",
+"A formal speech."
+],
+"order": [],
+"data": {
+"urdu": "پرجوش"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-b10a0030f2",
+"level": 2,
+"prompt": "FRUGAL",
+"answer": "Careful not to waste money",
+"options": [
+"A newspaper's own opinion article.",
+"Careful not to waste money",
+"Famous and respected",
+"The part of a cell that holds its chromosomes."
+],
+"order": [],
+"data": {
+"urdu": "کفایت شعار"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-83d8fafd6d",
+"level": 1,
+"prompt": "GRAVE",
+"answer": "Very serious",
+"options": [
+"Water turning into vapour (gas).",
+"Very serious",
+"The larger part of a group.",
+"Acceptable; legally or logically sound"
+],
+"order": [],
+"data": {
+"urdu": "سنگین"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-5275478c01",
+"level": 3,
+"prompt": "HOSTILE",
+"answer": "Unfriendly; showing opposition",
+"options": [
+"A newspaper's own opinion article.",
+"Very serious",
+"Unfriendly; showing opposition",
+"Leaning unfairly to one side."
+],
+"order": [],
+"data": {
+"urdu": "دشمنانہ"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-39ab2ff2cb",
+"level": 2,
+"prompt": "IMPEDE",
+"answer": "To slow down or block",
+"options": [
+"To slow down or block",
+"Acceptable; legally or logically sound",
+"Vapour turning back into liquid drops.",
+"To make less severe"
+],
+"order": [],
+"data": {
+"urdu": "رکاوٹ ڈالنا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-d4a136bcfb",
+"level": 5,
+"prompt": "JUDICIOUS",
+"answer": "Showing good judgement",
+"options": [
+"Showing good judgement",
+"The larger part of a group.",
+"A beginner",
+"A number out of 100."
+],
+"order": [],
+"data": {
+"urdu": "دانشمندانہ"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-3a7e896bef",
+"level": 1,
+"prompt": "LUCID",
+"answer": "Clear and easy to understand",
+"options": [
+"Merged or combined.",
+"Clear and easy to understand",
+"To bring together as one",
+"Officially cancelled."
+],
+"order": [],
+"data": {
+"urdu": "واضح"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-ec436f3e94",
+"level": 3,
+"prompt": "majority",
+"answer": "The larger part of a group.",
+"options": [
+"Water falling from clouds as rain, snow or hail.",
+"No longer used; out of date",
+"The larger part of a group.",
+"Leaning unfairly to one side."
+],
+"order": [],
+"data": {
+"urdu": "اکثریت"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "lx-ffc3f191ea",
+"level": 1,
+"prompt": "MERIT",
+"answer": "The quality of deserving praise",
+"options": [
+"One person or thing.",
+"Long and boring",
+"A formal decision agreed at a meeting.",
+"The quality of deserving praise"
+],
+"order": [],
+"data": {
+"urdu": "خوبی"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-e65790677f",
+"level": 4,
+"prompt": "MITIGATE",
+"answer": "To make less severe",
+"options": [
+"A message from God to a prophet.",
+"To make less severe",
+"A formal decision agreed at a meeting.",
+"More than one."
+],
+"order": [],
+"data": {
+"urdu": "کم کرنا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-01f9383c70",
+"level": 2,
+"prompt": "NOVICE",
+"answer": "A beginner",
+"options": [
+"Gentle and kind; not harmful",
+"A shortage of something",
+"Practical and realistic",
+"A beginner"
+],
+"order": [],
+"data": {
+"urdu": "نو آموز"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-1b6eb81186",
+"level": 2,
+"prompt": "nucleus",
+"answer": "The part of a cell that holds its chromosomes.",
+"options": [
+"One person or thing.",
+"Leaning unfairly to one side.",
+"The part of a cell that holds its chromosomes.",
+"A message from God to a prophet."
+],
+"order": [],
+"data": {
+"urdu": "مرکزہ"
+},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "lx-dc6960bc26",
+"level": 4,
+"prompt": "OBSOLETE",
+"answer": "No longer used; out of date",
+"options": [
+"Short and clear, without extra words.",
+"No longer used; out of date",
+"Great energy for a cause",
+"The part of a cell that holds its chromosomes."
+],
+"order": [],
+"data": {
+"urdu": "متروک"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-454a46df2e",
+"level": 3,
+"prompt": "organism",
+"answer": "A living thing.",
+"options": [
+"A living thing.",
+"A hollow place in a hill or mountain.",
+"Practical and realistic",
+"The basic law of a country."
+],
+"order": [],
+"data": {
+"urdu": "جاندار"
+},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "lx-5138292fdb",
+"level": 1,
+"prompt": "percentage",
+"answer": "A number out of 100.",
+"options": [
+"Officially cancelled.",
+"A number out of 100.",
+"To reduce or limit",
+"To make less severe"
+],
+"order": [],
+"data": {
+"urdu": "فیصد"
+},
+"lesson": "l008",
+"source": ""
+},
+{
+"id": "lx-db5b401500",
+"level": 2,
+"prompt": "plural",
+"answer": "More than one.",
+"options": [
+"More than one.",
+"Vapour turning back into liquid drops.",
+"Leaning unfairly to one side.",
+"A shortage of something"
+],
+"order": [],
+"data": {
+"urdu": "جمع"
+},
+"lesson": "l007",
+"source": ""
+},
+{
+"id": "lx-ba0e1d1dc7",
+"level": 5,
+"prompt": "PRAGMATIC",
+"answer": "Practical and realistic",
+"options": [
+"Acceptable; legally or logically sound",
+"A number out of 100.",
+"Showing good judgement",
+"Practical and realistic"
+],
+"order": [],
+"data": {
+"urdu": "عملی"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-3cceb67f7e",
+"level": 3,
+"prompt": "precipitation",
+"answer": "Water falling from clouds as rain, snow or hail.",
+"options": [
+"Careful not to waste money",
+"To put right; correct",
+"Honest and direct",
+"Water falling from clouds as rain, snow or hail."
+],
+"order": [],
+"data": {
+"urdu": "بارش"
+},
+"lesson": "l010",
+"source": ""
+},
+{
+"id": "lx-211639bbbb",
+"level": 3,
+"prompt": "PRUDENT",
+"answer": "Wise and careful about the future",
+"options": [
+"Great energy for a cause",
+"To become smaller or weaker",
+"Wise and careful about the future",
+"Fully independent, ruling itself."
+],
+"order": [],
+"data": {
+"urdu": "محتاط"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-cef1ae2317",
+"level": 1,
+"prompt": "précis",
+"answer": "A short summary that keeps the main ideas of a passage.",
+"options": [
+"A short summary that keeps the main ideas of a passage.",
+"To become less strong",
+"Having only one house of parliament.",
+"Officially cancelled."
+],
+"order": [],
+"data": {
+"urdu": "خلاصہ"
+},
+"lesson": "l003",
+"source": ""
+},
+{
+"id": "lx-c81c7ba481",
+"level": 3,
+"prompt": "RECTIFY",
+"answer": "To put right; correct",
+"options": [
+"Practical and realistic",
+"Famous and respected",
+"To put right; correct",
+"Water falling from clouds as rain, snow or hail."
+],
+"order": [],
+"data": {
+"urdu": "درست کرنا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-4680cad3c1",
+"level": 1,
+"prompt": "resolution",
+"answer": "A formal decision agreed at a meeting.",
+"options": [
+"To put right; correct",
+"A short summary that keeps the main ideas of a passage.",
+"A formal decision agreed at a meeting.",
+"The larger part of a group."
+],
+"order": [],
+"data": {
+"urdu": "قرارداد"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "lx-f6c564eb71",
+"level": 1,
+"prompt": "revelation",
+"answer": "A message from God to a prophet.",
+"options": [
+"Having only one house of parliament.",
+"A message from God to a prophet.",
+"Practical and realistic",
+"A living thing."
+],
+"order": [],
+"data": {
+"urdu": "وحی"
+},
+"lesson": "l005",
+"source": ""
+},
+{
+"id": "lx-d1d5bc146a",
+"level": 2,
+"prompt": "SCARCE",
+"answer": "Not enough; hard to find",
+"options": [
+"Water falling from clouds as rain, snow or hail.",
+"Merged or combined.",
+"Not enough; hard to find",
+"Clear and easy to understand"
+],
+"order": [],
+"data": {
+"urdu": "نایاب"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-0aca995b93",
+"level": 1,
+"prompt": "singular",
+"answer": "One person or thing.",
+"options": [
+"One person or thing.",
+"A formal speech.",
+"Having only one house of parliament.",
+"A shortage of something"
+],
+"order": [],
+"data": {
+"urdu": "واحد"
+},
+"lesson": "l007",
+"source": ""
+},
+{
+"id": "lx-1698a5fd24",
+"level": 2,
+"prompt": "sovereign",
+"answer": "Fully independent, ruling itself.",
+"options": [
+"Unfriendly; showing opposition",
+"Long and boring",
+"To leave the main subject",
+"Fully independent, ruling itself."
+],
+"order": [],
+"data": {
+"urdu": "خودمختار"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "lx-54c4f31b22",
+"level": 3,
+"prompt": "TEDIOUS",
+"answer": "Long and boring",
+"options": [
+"To reduce or limit",
+"The larger part of a group.",
+"Long and boring",
+"Very serious"
+],
+"order": [],
+"data": {
+"urdu": "اکتا دینے والا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-802226b9b8",
+"level": 3,
+"prompt": "unicameral",
+"answer": "Having only one house of parliament.",
+"options": [
+"Famous and respected",
+"Acceptable; legally or logically sound",
+"Fully independent, ruling itself.",
+"Having only one house of parliament."
+],
+"order": [],
+"data": {
+"urdu": "یک ایوانی"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "lx-3b6c457b1d",
+"level": 1,
+"prompt": "UNIFY",
+"answer": "To bring together as one",
+"options": [
+"More than one.",
+"To put right; correct",
+"To bring together as one",
+"A formal decision agreed at a meeting."
+],
+"order": [],
+"data": {
+"urdu": "متحد کرنا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-bec262808f",
+"level": 1,
+"prompt": "VALID",
+"answer": "Acceptable; legally or logically sound",
+"options": [
+"To support or strengthen",
+"Leaning unfairly to one side.",
+"Acceptable; legally or logically sound",
+"Long and boring"
+],
+"order": [],
+"data": {
+"urdu": "درست"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-956deb22d1",
+"level": 5,
+"prompt": "WANE",
+"answer": "To become smaller or weaker",
+"options": [
+"To put right; correct",
+"To become smaller or weaker",
+"Gentle and kind; not harmful",
+"Joined together into one."
+],
+"order": [],
+"data": {
+"urdu": "گھٹنا"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "lx-f6bcb597b7",
+"level": 5,
+"prompt": "ZEAL",
+"answer": "Great energy for a cause",
+"options": [
+"Leaning unfairly to one side.",
+"Water falling from clouds as rain, snow or hail.",
+"To support or strengthen",
+"Great energy for a cause"
+],
+"order": [],
+"data": {
+"urdu": "جوش"
+},
+"lesson": "",
+"source": ""
+}
+]
+}

@@ -1,0 +1,1386 @@
+{
+ "schema": 3,
+ "sections": [
+  {
+   "id": "css",
+   "title": "CSS",
+   "urdu": "سی ایس ایس",
+   "summary": "FPSC Central Superior Services exam preparation.",
+   "order": 1,
+   "accent": "#144D36"
+  },
+  {
+   "id": "navy",
+   "title": "Navy",
+   "urdu": "بحریہ",
+   "summary": "Professional and navigation subjects for naval study.",
+   "order": 2,
+   "accent": "#1B3A5C"
+  }
+ ],
+ "levels": [
+  {
+   "id": "basic",
+   "title": "Basic",
+   "order": 1
+  },
+  {
+   "id": "intermediate",
+   "title": "Intermediate",
+   "order": 2
+  },
+  {
+   "id": "advanced",
+   "title": "Advanced",
+   "order": 3
+  }
+ ],
+ "subjects": [
+  {
+   "id": "english-essay",
+   "section": "css",
+   "title": "English Essay",
+   "urdu": "انگریزی مضمون",
+   "summary": "",
+   "group": "Compulsory",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 3,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "precis",
+   "section": "css",
+   "title": "English Precis and Composition",
+   "urdu": "انگریزی خلاصہ نویسی و انشا",
+   "summary": "",
+   "group": "Compulsory",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 3,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": [
+    {
+     "id": "precis-basics",
+     "title": "Foundations",
+     "level": "basic",
+     "lessons": [
+      "l003",
+      "l007"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "general-science",
+   "section": "css",
+   "title": "General Science and Ability",
+   "urdu": "جنرل سائنس اور ذہنی صلاحیت",
+   "summary": "",
+   "group": "Compulsory",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 3,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": [
+    {
+     "id": "general-science-basics",
+     "title": "Foundations",
+     "level": "basic",
+     "lessons": [
+      "l004",
+      "l008",
+      "l010"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "current-affairs",
+   "section": "css",
+   "title": "Current Affairs",
+   "urdu": "حالاتِ حاضرہ",
+   "summary": "",
+   "group": "Compulsory",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 3,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": [
+    {
+     "id": "current-affairs-basics",
+     "title": "Foundations",
+     "level": "basic",
+     "lessons": [
+      "l006"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pakistan-affairs",
+   "section": "css",
+   "title": "Pakistan Affairs",
+   "urdu": "مطالعہ پاکستان",
+   "summary": "",
+   "group": "Compulsory",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 3,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": [
+    {
+     "id": "pakistan-affairs-basics",
+     "title": "Foundations",
+     "level": "basic",
+     "lessons": [
+      "l001",
+      "l002",
+      "l009"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "islamic-studies",
+   "section": "css",
+   "title": "Islamic Studies",
+   "urdu": "اسلامیات",
+   "summary": "",
+   "group": "Compulsory",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 3,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": [
+    {
+     "id": "islamic-studies-basics",
+     "title": "Foundations",
+     "level": "basic",
+     "lessons": [
+      "l005"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comparative-religions",
+   "section": "css",
+   "title": "Comparative Study of Major Religions",
+   "urdu": "تقابلِ ادیان",
+   "summary": "",
+   "group": "Compulsory",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 3,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-accountancy-and-auditing",
+   "section": "css",
+   "title": "Accountancy and Auditing",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group I",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-economics",
+   "section": "css",
+   "title": "Economics",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group I",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-computer-science",
+   "section": "css",
+   "title": "Computer Science",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group I",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-political-science",
+   "section": "css",
+   "title": "Political Science",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group I",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-international-relations",
+   "section": "css",
+   "title": "International Relations",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group I",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-physics",
+   "section": "css",
+   "title": "Physics",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group II",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-chemistry",
+   "section": "css",
+   "title": "Chemistry",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group II",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-applied-mathematics",
+   "section": "css",
+   "title": "Applied Mathematics",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group II",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-pure-mathematics",
+   "section": "css",
+   "title": "Pure Mathematics",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group II",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-statistics",
+   "section": "css",
+   "title": "Statistics",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group II",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-geology",
+   "section": "css",
+   "title": "Geology",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group II",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-business-administration",
+   "section": "css",
+   "title": "Business Administration",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group III",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-public-administration",
+   "section": "css",
+   "title": "Public Administration",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group III",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-governance-and-public-policies",
+   "section": "css",
+   "title": "Governance and Public Policies",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group III",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-town-planning-and-urban-management",
+   "section": "css",
+   "title": "Town Planning and Urban Management",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group III",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-history-of-pakistan-and-india",
+   "section": "css",
+   "title": "History of Pakistan and India",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group IV",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-islamic-history-and-culture",
+   "section": "css",
+   "title": "Islamic History and Culture",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group IV",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-british-history",
+   "section": "css",
+   "title": "British History",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group IV",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-european-history",
+   "section": "css",
+   "title": "European History",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group IV",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-history-of-usa",
+   "section": "css",
+   "title": "History of USA",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group IV",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-gender-studies",
+   "section": "css",
+   "title": "Gender Studies",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group V",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-environmental-sciences",
+   "section": "css",
+   "title": "Environmental Sciences",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group V",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-agriculture-and-forestry",
+   "section": "css",
+   "title": "Agriculture and Forestry",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group V",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-botany",
+   "section": "css",
+   "title": "Botany",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group V",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-zoology",
+   "section": "css",
+   "title": "Zoology",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group V",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-english-literature",
+   "section": "css",
+   "title": "English Literature",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group V",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-urdu-literature",
+   "section": "css",
+   "title": "Urdu Literature",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group V",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-law",
+   "section": "css",
+   "title": "Law",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VI",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-constitutional-law",
+   "section": "css",
+   "title": "Constitutional Law",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VI",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-international-law",
+   "section": "css",
+   "title": "International Law",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VI",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-muslim-law-and-jurisprudence",
+   "section": "css",
+   "title": "Muslim Law and Jurisprudence",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VI",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-mercantile-law",
+   "section": "css",
+   "title": "Mercantile Law",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VI",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-criminology",
+   "section": "css",
+   "title": "Criminology",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VI",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-philosophy",
+   "section": "css",
+   "title": "Philosophy",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VI",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-journalism-and-mass-communication",
+   "section": "css",
+   "title": "Journalism and Mass Communication",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-psychology",
+   "section": "css",
+   "title": "Psychology",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-geography",
+   "section": "css",
+   "title": "Geography",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-sociology",
+   "section": "css",
+   "title": "Sociology",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-anthropology",
+   "section": "css",
+   "title": "Anthropology",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-punjabi",
+   "section": "css",
+   "title": "Punjabi",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-sindhi",
+   "section": "css",
+   "title": "Sindhi",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-pashto",
+   "section": "css",
+   "title": "Pashto",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-balochi",
+   "section": "css",
+   "title": "Balochi",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-persian",
+   "section": "css",
+   "title": "Persian",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "opt-arabic",
+   "section": "css",
+   "title": "Arabic",
+   "urdu": "",
+   "summary": "",
+   "group": "Optional: Group VII",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 6,
+   "enabled": false,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "ror",
+   "section": "navy",
+   "title": "Rules of the Road (COLREGs)",
+   "urdu": "سمندری راستے کے قواعد",
+   "summary": "Steering and sailing rules, lights, shapes and sound signals, from first principles to full advanced use.",
+   "group": "",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 1,
+   "enabled": true,
+   "disclaimer": "For study only. Not for real navigation: always use official, current publications at sea.",
+   "modules": []
+  },
+  {
+   "id": "indian-orbit",
+   "section": "navy",
+   "title": "Indian Orbit",
+   "urdu": "بھارتی بحریہ کا جائزہ",
+   "summary": "Indian Navy fleet, ships, bases, commands, units, weapons and sensors, from open sources.",
+   "group": "",
+   "levels": [
+    "basic",
+    "intermediate",
+    "advanced"
+   ],
+   "priority": 2,
+   "enabled": true,
+   "disclaimer": "Open sources only. Each fact is dated; navies change, so check the date.",
+   "modules": []
+  },
+  {
+   "id": "celestial-nav",
+   "section": "navy",
+   "title": "Celestial Navigation",
+   "urdu": "فلکی جہاز رانی",
+   "summary": "Sextant, almanac, time and sight reduction to find a position from the sky.",
+   "group": "",
+   "levels": [
+    "basic",
+    "intermediate"
+   ],
+   "priority": 3,
+   "enabled": true,
+   "disclaimer": "For study only. Not for real navigation: always use official, current publications at sea.",
+   "modules": []
+  },
+  {
+   "id": "communications",
+   "section": "navy",
+   "title": "Communications",
+   "urdu": "مواصلات",
+   "summary": "Signal flags, phonetic alphabet, Morse, radio procedure and distress traffic.",
+   "group": "",
+   "levels": [
+    "basic",
+    "intermediate"
+   ],
+   "priority": 4,
+   "enabled": true,
+   "disclaimer": "For study only. Not for real navigation: always use official, current publications at sea.",
+   "modules": []
+  },
+  {
+   "id": "meteorology",
+   "section": "navy",
+   "title": "Meteorology",
+   "urdu": "موسمیات",
+   "summary": "Pressure, winds, fronts, monsoon and tropical cyclones for the seafarer.",
+   "group": "",
+   "levels": [
+    "basic",
+    "intermediate"
+   ],
+   "priority": 5,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "oceanography",
+   "section": "navy",
+   "title": "Oceanography",
+   "urdu": "سمندری علوم",
+   "summary": "Currents, tides, waves, layers of the sea and the Arabian Sea.",
+   "group": "",
+   "levels": [
+    "basic",
+    "intermediate"
+   ],
+   "priority": 5,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "maritime-law",
+   "section": "navy",
+   "title": "Maritime Laws",
+   "urdu": "بحری قوانین",
+   "summary": "UNCLOS zones and rights, the San Remo Manual and Pakistan's maritime law.",
+   "group": "",
+   "levels": [
+    "basic",
+    "intermediate"
+   ],
+   "priority": 5,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "naval-history",
+   "section": "navy",
+   "title": "Naval and PN History",
+   "urdu": "بحری اور پاک بحریہ کی تاریخ",
+   "summary": "Great naval battles and the history of the Pakistan Navy.",
+   "group": "",
+   "levels": [
+    "basic",
+    "intermediate"
+   ],
+   "priority": 6,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "maritime-strategy",
+   "section": "navy",
+   "title": "Maritime Strategy",
+   "urdu": "بحری حکمت عملی",
+   "summary": "Mahan, Corbett, sea control, sea denial and the Indian Ocean today.",
+   "group": "",
+   "levels": [
+    "basic",
+    "intermediate"
+   ],
+   "priority": 6,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "ship-construction",
+   "section": "navy",
+   "title": "Ship Construction and Stability",
+   "urdu": "جہاز سازی اور توازن",
+   "summary": "Hull parts, buoyancy, centre of gravity, metacentre and stability.",
+   "group": "",
+   "levels": [
+    "basic"
+   ],
+   "priority": 7,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  },
+  {
+   "id": "marine-engineering",
+   "section": "navy",
+   "title": "Marine Engineering Basics",
+   "urdu": "بحری انجینئرنگ کی بنیادیں",
+   "summary": "Diesel, gas turbine and steam plants, propellers and ship systems.",
+   "group": "",
+   "levels": [
+    "basic"
+   ],
+   "priority": 7,
+   "enabled": true,
+   "disclaimer": "",
+   "modules": []
+  }
+ ],
+ "courses": [
+  {
+   "id": "c150",
+   "section": "css",
+   "title": "150 days",
+   "subtitle": "1 hour a day",
+   "kind": "fixed",
+   "subjects": [
+    "english-essay",
+    "precis",
+    "general-science",
+    "current-affairs",
+    "pakistan-affairs",
+    "islamic-studies"
+   ],
+   "levels": [],
+   "days": 150,
+   "lessonsPerDay": 5,
+   "plan": {
+    "lessons": 35,
+    "revision": 10,
+    "games": 10,
+    "news": 5
+   },
+   "writingEvery": 7,
+   "order": 1
+  },
+  {
+   "id": "c100",
+   "section": "css",
+   "title": "100 days",
+   "subtitle": "2 hours a day",
+   "kind": "fixed",
+   "subjects": [
+    "english-essay",
+    "precis",
+    "general-science",
+    "current-affairs",
+    "pakistan-affairs",
+    "islamic-studies"
+   ],
+   "levels": [],
+   "days": 100,
+   "lessonsPerDay": 10,
+   "plan": {
+    "lessons": 70,
+    "revision": 20,
+    "games": 20,
+    "news": 10
+   },
+   "writingEvery": 4,
+   "order": 2
+  },
+  {
+   "id": "c365",
+   "section": "css",
+   "title": "365 days",
+   "subtitle": "20-30 minutes a day",
+   "kind": "fixed",
+   "subjects": [
+    "english-essay",
+    "precis",
+    "general-science",
+    "current-affairs",
+    "pakistan-affairs",
+    "islamic-studies"
+   ],
+   "levels": [],
+   "days": 365,
+   "lessonsPerDay": 2,
+   "plan": {
+    "lessons": 15,
+    "revision": 5,
+    "games": 3,
+    "news": 2
+   },
+   "writingEvery": 7,
+   "order": 3
+  },
+  {
+   "id": "navy-ladder",
+   "section": "navy",
+   "title": "Basic to Advanced",
+   "subtitle": "Every Navy subject, level by level",
+   "kind": "ladder",
+   "subjects": [],
+   "levels": [],
+   "days": 120,
+   "lessonsPerDay": 3,
+   "plan": {
+    "lessons": 25,
+    "revision": 10,
+    "games": 10,
+    "news": 0
+   },
+   "writingEvery": 0,
+   "order": 1
+  },
+  {
+   "id": "navy-ror",
+   "section": "navy",
+   "title": "ROR: Basic to Full Advanced",
+   "subtitle": "Lights, shapes, sounds and rules",
+   "kind": "ladder",
+   "subjects": [
+    "ror"
+   ],
+   "levels": [],
+   "days": 60,
+   "lessonsPerDay": 2,
+   "plan": {
+    "lessons": 15,
+    "revision": 5,
+    "games": 10,
+    "news": 0
+   },
+   "writingEvery": 0,
+   "order": 2
+  },
+  {
+   "id": "navy-orbit",
+   "section": "navy",
+   "title": "Indian Orbit: Basic to Full Advanced",
+   "subtitle": "Fleet, bases, weapons and sensors",
+   "kind": "ladder",
+   "subjects": [
+    "indian-orbit"
+   ],
+   "levels": [],
+   "days": 60,
+   "lessonsPerDay": 2,
+   "plan": {
+    "lessons": 15,
+    "revision": 5,
+    "games": 10,
+    "news": 0
+   },
+   "writingEvery": 0,
+   "order": 3
+  },
+  {
+   "id": "navy-indepth",
+   "section": "navy",
+   "title": "In-Depth",
+   "subtitle": "Every lesson with Go deeper, 1 hour a day",
+   "kind": "fixed",
+   "subjects": [],
+   "levels": [],
+   "days": 180,
+   "lessonsPerDay": 4,
+   "plan": {
+    "lessons": 40,
+    "revision": 10,
+    "games": 10,
+    "news": 0
+   },
+   "writingEvery": 0,
+   "order": 4
+  },
+  {
+   "id": "navy-daily",
+   "section": "navy",
+   "title": "Daily Revision",
+   "subtitle": "15 minutes of what is due",
+   "kind": "revision",
+   "subjects": [],
+   "levels": [],
+   "days": 365,
+   "lessonsPerDay": 0,
+   "plan": {
+    "lessons": 0,
+    "revision": 10,
+    "games": 5,
+    "news": 0
+   },
+   "writingEvery": 0,
+   "order": 5
+  },
+  {
+   "id": "navy-pretest",
+   "section": "navy",
+   "title": "Revision Before a Test",
+   "subtitle": "7 days: mixed recall and mocks",
+   "kind": "revision",
+   "subjects": [],
+   "levels": [],
+   "days": 7,
+   "lessonsPerDay": 0,
+   "plan": {
+    "lessons": 0,
+    "revision": 30,
+    "games": 15,
+    "news": 0
+   },
+   "writingEvery": 0,
+   "order": 6
+  },
+  {
+   "id": "navy-weekly",
+   "section": "navy",
+   "title": "Weekly Course",
+   "subtitle": "One subject a day, test on day 7",
+   "kind": "cycle",
+   "subjects": [],
+   "levels": [],
+   "days": 7,
+   "lessonsPerDay": 2,
+   "plan": {
+    "lessons": 15,
+    "revision": 10,
+    "games": 5,
+    "news": 0
+   },
+   "writingEvery": 0,
+   "order": 7
+  },
+  {
+   "id": "navy-monthly",
+   "section": "navy",
+   "title": "Monthly Course",
+   "subtitle": "30 days across every subject",
+   "kind": "cycle",
+   "subjects": [],
+   "levels": [],
+   "days": 30,
+   "lessonsPerDay": 2,
+   "plan": {
+    "lessons": 15,
+    "revision": 10,
+    "games": 5,
+    "news": 0
+   },
+   "writingEvery": 0,
+   "order": 8
+  }
+ ]
+}

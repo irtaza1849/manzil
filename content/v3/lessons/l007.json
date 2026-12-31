@@ -1,0 +1,140 @@
+{
+ "schema": 3,
+ "id": "l007",
+ "subject": "precis",
+ "module": "precis-basics",
+ "level": "basic",
+ "title": "Subject-verb agreement",
+ "minutes": 7,
+ "goal": "You will make the verb agree with its subject, including the tricky cases examiners like.",
+ "recall": [
+  {
+   "prompt": "Which is correct: \"She go\" or \"She goes\"?",
+   "answer": "\"She goes.\" A singular subject takes a singular verb."
+  }
+ ],
+ "idea": "A singular subject takes a singular verb; a plural subject takes a plural verb.\n\nTricky cases:\n• Words between subject and verb do not change it: \"The box of books is heavy.\"\n• \"Each\", \"every\", \"everyone\", \"either\", \"neither\" are singular: \"Each of the students has a book.\"\n• With \"either…or\" and \"neither…nor\", the verb agrees with the nearer subject: \"Neither the teacher nor the students were late.\"\n• Two subjects joined by \"and\" are usually plural: \"Ali and Sara are friends.\"",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "table",
+    "caption": "Key points",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "rows": [
+      [
+       "Singular subject, singular verb; plural subject, plural verb."
+      ],
+      [
+       "Ignore words between the subject and the verb."
+      ],
+      [
+       "Each, every, everyone: singular."
+      ],
+      [
+       "Either/or, neither/nor: the nearer subject decides."
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "order",
+  "prompt": "Tap the words to build: \"Each of the students has a book.\"",
+  "items": [
+   "Each",
+   "of the students",
+   "has",
+   "a book."
+  ],
+  "pairs": [],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "Wrong: \"The team of Pakistani players are arriving today.\"\nRight: \"The team of Pakistani players is arriving today.\" (The subject is \"team\", which is singular.)",
+ "quiz": [
+  {
+   "q": "Choose the correct verb: \"The list of items ___ on the desk.\"",
+   "options": [
+    "are",
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "\"Everyone ___ ready.\"",
+   "options": [
+    "are",
+    "were",
+    "is",
+    "be"
+   ],
+   "answer": 2,
+   "why": ""
+  },
+  {
+   "q": "\"Neither the manager nor the workers ___ present.\"",
+   "options": [
+    "was",
+    "were",
+    "is",
+    "has"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "\"Ali and Sara ___ cousins.\"",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "has"
+   ],
+   "answer": 1,
+   "why": ""
+  }
+ ],
+ "summary": [
+  "Singular subject, singular verb; plural subject, plural verb.",
+  "Ignore words between the subject and the verb.",
+  "Each, every, everyone: singular.",
+  "Either/or, neither/nor: the nearer subject decides."
+ ],
+ "sources": [
+  {
+   "id": "old:l007:0",
+   "title": "Skills lesson",
+   "url": ""
+  }
+ ],
+ "deeper": "",
+ "examQuestion": "",
+ "glossary": [
+  {
+   "word": "singular",
+   "urdu": "واحد",
+   "roman": "",
+   "meaning": "One person or thing.",
+   "context": ""
+  },
+  {
+   "word": "plural",
+   "urdu": "جمع",
+   "roman": "",
+   "meaning": "More than one.",
+   "context": ""
+  }
+ ],
+ "disclaimer": "",
+ "updated": ""
+}

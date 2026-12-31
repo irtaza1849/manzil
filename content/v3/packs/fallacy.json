@@ -1,0 +1,601 @@
+{
+"schema": 3,
+"game": "fallacy",
+"section": "css",
+"title": "Argument and Fallacy Surgeon",
+"maxLevel": 10,
+"items": [
+{
+"id": "fa-0",
+"level": 1,
+"prompt": "Which flaw is this? \"His plan for water storage is wrong because he failed his own exams.\"",
+"answer": "Ad hominem",
+"options": [
+"Hasty generalisation",
+"Composition",
+"Ad hominem",
+"Appeal to emotion"
+],
+"order": [],
+"data": {
+"explain": "Attacking the person instead of the argument."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-0",
+"level": 5,
+"prompt": "Which flaw matches: Attacking the person instead of the argument.",
+"answer": "Ad hominem",
+"options": [
+"Ad hominem",
+"Cherry-picking",
+"Appeal to emotion",
+"Bandwagon",
+"Tu quoque"
+],
+"order": [],
+"data": {
+"example": "His plan for water storage is wrong because he failed his own exams."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-1",
+"level": 2,
+"prompt": "Which flaw is this? \"They want better tax collection, so they want to tax every poor family into ruin.\"",
+"answer": "Straw man",
+"options": [
+"Slippery slope",
+"False dilemma",
+"Straw man",
+"Post hoc"
+],
+"order": [],
+"data": {
+"explain": "Twisting the other side's view into a weaker one, then attacking that."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-1",
+"level": 6,
+"prompt": "Which flaw matches: Twisting the other side's view into a weaker one, then attacking that.",
+"answer": "Straw man",
+"options": [
+"Post hoc",
+"Cherry-picking",
+"False dilemma",
+"Equivocation",
+"Straw man"
+],
+"order": [],
+"data": {
+"example": "They want better tax collection, so they want to tax every poor family into ruin."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-2",
+"level": 3,
+"prompt": "Which flaw is this? \"Either we build this dam now or Pakistan will have no water at all.\"",
+"answer": "False dilemma",
+"options": [
+"Appeal to authority",
+"Red herring",
+"Appeal to emotion",
+"False dilemma"
+],
+"order": [],
+"data": {
+"explain": "Offering only two choices when more exist."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-2",
+"level": 7,
+"prompt": "Which flaw matches: Offering only two choices when more exist.",
+"answer": "False dilemma",
+"options": [
+"Bandwagon",
+"Circular reasoning",
+"Equivocation",
+"False dilemma",
+"Appeal to emotion"
+],
+"order": [],
+"data": {
+"example": "Either we build this dam now or Pakistan will have no water at all."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-3",
+"level": 4,
+"prompt": "Which flaw is this? \"Two of my friends failed the exam after using that book, so the book makes everyone fail.\"",
+"answer": "Hasty generalisation",
+"options": [
+"Ad hominem",
+"Post hoc",
+"Tu quoque",
+"Hasty generalisation"
+],
+"order": [],
+"data": {
+"explain": "A broad conclusion from too few cases."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-3",
+"level": 8,
+"prompt": "Which flaw matches: A broad conclusion from too few cases.",
+"answer": "Hasty generalisation",
+"options": [
+"Red herring",
+"Circular reasoning",
+"Hasty generalisation",
+"Cherry-picking",
+"Appeal to emotion"
+],
+"order": [],
+"data": {
+"example": "Two of my friends failed the exam after using that book, so the book makes everyone fail."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-4",
+"level": 1,
+"prompt": "Which flaw is this? \"If we allow one more holiday, soon nobody will ever come to work.\"",
+"answer": "Slippery slope",
+"options": [
+"Slippery slope",
+"Composition",
+"Cherry-picking",
+"Straw man"
+],
+"order": [],
+"data": {
+"explain": "Claiming one step must lead to a chain of extreme results without showing why."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-4",
+"level": 9,
+"prompt": "Which flaw matches: Claiming one step must lead to a chain of extreme results without showing why.",
+"answer": "Slippery slope",
+"options": [
+"Composition",
+"Unstated assumption",
+"Post hoc",
+"Slippery slope",
+"Cherry-picking"
+],
+"order": [],
+"data": {
+"example": "If we allow one more holiday, soon nobody will ever come to work."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-5",
+"level": 2,
+"prompt": "Which flaw is this? \"A famous cricketer says this medicine works, so it must work.\"",
+"answer": "Appeal to authority",
+"options": [
+"Composition",
+"Post hoc",
+"Hasty generalisation",
+"Appeal to authority"
+],
+"order": [],
+"data": {
+"explain": "Treating a claim as true only because a famous person said it, outside their field."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-5",
+"level": 10,
+"prompt": "Which flaw matches: Treating a claim as true only because a famous person said it, outside their field.",
+"answer": "Appeal to authority",
+"options": [
+"Hasty generalisation",
+"Circular reasoning",
+"Unstated assumption",
+"Appeal to authority",
+"Post hoc"
+],
+"order": [],
+"data": {
+"example": "A famous cricketer says this medicine works, so it must work."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-6",
+"level": 3,
+"prompt": "Which flaw is this? \"Exports rose after the new logo was adopted, so the logo raised exports.\"",
+"answer": "Post hoc",
+"options": [
+"Hasty generalisation",
+"Equivocation",
+"Bandwagon",
+"Post hoc"
+],
+"order": [],
+"data": {
+"explain": "Assuming that because B followed A, A caused B."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-6",
+"level": 5,
+"prompt": "Which flaw matches: Assuming that because B followed A, A caused B.",
+"answer": "Post hoc",
+"options": [
+"Bandwagon",
+"Red herring",
+"Cherry-picking",
+"Post hoc",
+"Slippery slope"
+],
+"order": [],
+"data": {
+"example": "Exports rose after the new logo was adopted, so the logo raised exports."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-7",
+"level": 4,
+"prompt": "Which flaw is this? \"This newspaper is reliable because it says it is reliable.\"",
+"answer": "Circular reasoning",
+"options": [
+"Straw man",
+"Circular reasoning",
+"Slippery slope",
+"Post hoc"
+],
+"order": [],
+"data": {
+"explain": "The conclusion is used as its own proof."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-7",
+"level": 6,
+"prompt": "Which flaw matches: The conclusion is used as its own proof.",
+"answer": "Circular reasoning",
+"options": [
+"Tu quoque",
+"Slippery slope",
+"Post hoc",
+"Equivocation",
+"Circular reasoning"
+],
+"order": [],
+"data": {
+"example": "This newspaper is reliable because it says it is reliable."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-8",
+"level": 1,
+"prompt": "Which flaw is this? \"Everyone is buying this phone, so it must be the best one.\"",
+"answer": "Bandwagon",
+"options": [
+"Composition",
+"Post hoc",
+"Bandwagon",
+"Straw man"
+],
+"order": [],
+"data": {
+"explain": "Something is true or good because many people believe or do it."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-8",
+"level": 7,
+"prompt": "Which flaw matches: Something is true or good because many people believe or do it.",
+"answer": "Bandwagon",
+"options": [
+"Straw man",
+"Bandwagon",
+"Appeal to authority",
+"Circular reasoning",
+"Hasty generalisation"
+],
+"order": [],
+"data": {
+"example": "Everyone is buying this phone, so it must be the best one."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-9",
+"level": 2,
+"prompt": "Which flaw is this? \"Why discuss school dropout rates when the cricket team lost again?\"",
+"answer": "Red herring",
+"options": [
+"Bandwagon",
+"Red herring",
+"Ad hominem",
+"Cherry-picking"
+],
+"order": [],
+"data": {
+"explain": "Changing the subject to distract from the real issue."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-9",
+"level": 8,
+"prompt": "Which flaw matches: Changing the subject to distract from the real issue.",
+"answer": "Red herring",
+"options": [
+"Red herring",
+"Composition",
+"Post hoc",
+"Slippery slope",
+"Appeal to authority"
+],
+"order": [],
+"data": {
+"example": "Why discuss school dropout rates when the cricket team lost again?"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-10",
+"level": 3,
+"prompt": "Which flaw is this? \"Think of the crying children: you must agree with my budget figures.\"",
+"answer": "Appeal to emotion",
+"options": [
+"Red herring",
+"Appeal to authority",
+"Appeal to emotion",
+"Equivocation"
+],
+"order": [],
+"data": {
+"explain": "Using feelings instead of evidence to win the point."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-10",
+"level": 9,
+"prompt": "Which flaw matches: Using feelings instead of evidence to win the point.",
+"answer": "Appeal to emotion",
+"options": [
+"Post hoc",
+"Equivocation",
+"Appeal to emotion",
+"Appeal to authority",
+"Unstated assumption"
+],
+"order": [],
+"data": {
+"example": "Think of the crying children: you must agree with my budget figures."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-11",
+"level": 4,
+"prompt": "Which flaw is this? \"You say I waste electricity, but your fan was on all night.\"",
+"answer": "Tu quoque",
+"options": [
+"Tu quoque",
+"Red herring",
+"Appeal to authority",
+"Composition"
+],
+"order": [],
+"data": {
+"explain": "Rejecting criticism because the critic does the same thing."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-11",
+"level": 10,
+"prompt": "Which flaw matches: Rejecting criticism because the critic does the same thing.",
+"answer": "Tu quoque",
+"options": [
+"Equivocation",
+"Hasty generalisation",
+"Unstated assumption",
+"Appeal to emotion",
+"Tu quoque"
+],
+"order": [],
+"data": {
+"example": "You say I waste electricity, but your fan was on all night."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-12",
+"level": 1,
+"prompt": "Which flaw is this? \"A feather is light; what is light cannot be dark; so a feather cannot be dark.\"",
+"answer": "Equivocation",
+"options": [
+"Circular reasoning",
+"Equivocation",
+"Straw man",
+"Appeal to authority"
+],
+"order": [],
+"data": {
+"explain": "Using one word in two different senses in the same argument."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-12",
+"level": 5,
+"prompt": "Which flaw matches: Using one word in two different senses in the same argument.",
+"answer": "Equivocation",
+"options": [
+"Equivocation",
+"Hasty generalisation",
+"Cherry-picking",
+"Red herring",
+"Composition"
+],
+"order": [],
+"data": {
+"example": "A feather is light; what is light cannot be dark; so a feather cannot be dark."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-13",
+"level": 2,
+"prompt": "Which flaw is this? \"Each player is excellent, so the team must be excellent.\"",
+"answer": "Composition",
+"options": [
+"Hasty generalisation",
+"Equivocation",
+"Straw man",
+"Composition"
+],
+"order": [],
+"data": {
+"explain": "Assuming what is true of the parts is true of the whole."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-13",
+"level": 6,
+"prompt": "Which flaw matches: Assuming what is true of the parts is true of the whole.",
+"answer": "Composition",
+"options": [
+"Unstated assumption",
+"Composition",
+"Bandwagon",
+"Straw man",
+"False dilemma"
+],
+"order": [],
+"data": {
+"example": "Each player is excellent, so the team must be excellent."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-14",
+"level": 3,
+"prompt": "Which flaw is this? \"Our city has more police, so crime will fall. (Assumes more police always means less crime.)\"",
+"answer": "Unstated assumption",
+"options": [
+"Unstated assumption",
+"Tu quoque",
+"Red herring",
+"Composition"
+],
+"order": [],
+"data": {
+"explain": "The argument depends on a premise it never states or proves."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-14",
+"level": 7,
+"prompt": "Which flaw matches: The argument depends on a premise it never states or proves.",
+"answer": "Unstated assumption",
+"options": [
+"Circular reasoning",
+"Cherry-picking",
+"Tu quoque",
+"Straw man",
+"Unstated assumption"
+],
+"order": [],
+"data": {
+"example": "Our city has more police, so crime will fall. (Assumes more police always means less crime.)"
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fa-15",
+"level": 4,
+"prompt": "Which flaw is this? \"The policy works: look at these three districts (ignoring the twelve where it failed).\"",
+"answer": "Cherry-picking",
+"options": [
+"Appeal to emotion",
+"Circular reasoning",
+"Bandwagon",
+"Cherry-picking"
+],
+"order": [],
+"data": {
+"explain": "Choosing only the evidence that supports the claim."
+},
+"lesson": "",
+"source": ""
+},
+{
+"id": "fd-15",
+"level": 8,
+"prompt": "Which flaw matches: Choosing only the evidence that supports the claim.",
+"answer": "Cherry-picking",
+"options": [
+"False dilemma",
+"Cherry-picking",
+"Circular reasoning",
+"Appeal to authority",
+"Bandwagon"
+],
+"order": [],
+"data": {
+"example": "The policy works: look at these three districts (ignoring the twelve where it failed)."
+},
+"lesson": "",
+"source": ""
+}
+]
+}

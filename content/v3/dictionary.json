@@ -1,0 +1,383 @@
+{
+"schema": 3,
+"words": [
+{
+"word": "ABATE",
+"urdu": "کم ہونا",
+"roman": "",
+"meaning": "To become less strong",
+"context": ""
+},
+{
+"word": "abrogated",
+"urdu": "منسوخ",
+"roman": "",
+"meaning": "Officially cancelled.",
+"context": ""
+},
+{
+"word": "ACUMEN",
+"urdu": "فہم",
+"roman": "",
+"meaning": "Skill in making good judgements",
+"context": ""
+},
+{
+"word": "address",
+"urdu": "خطبہ",
+"roman": "",
+"meaning": "A formal speech.",
+"context": ""
+},
+{
+"word": "amalgamated",
+"urdu": "ضم",
+"roman": "",
+"meaning": "Merged or combined.",
+"context": ""
+},
+{
+"word": "BENIGN",
+"urdu": "بے ضرر",
+"roman": "",
+"meaning": "Gentle and kind; not harmful",
+"context": ""
+},
+{
+"word": "bias",
+"urdu": "جانبداری",
+"roman": "",
+"meaning": "Leaning unfairly to one side.",
+"context": ""
+},
+{
+"word": "BOLSTER",
+"urdu": "تقویت دینا",
+"roman": "",
+"meaning": "To support or strengthen",
+"context": ""
+},
+{
+"word": "CANDID",
+"urdu": "صاف گو",
+"roman": "",
+"meaning": "Honest and direct",
+"context": ""
+},
+{
+"word": "cave",
+"urdu": "غار",
+"roman": "",
+"meaning": "A hollow place in a hill or mountain.",
+"context": ""
+},
+{
+"word": "cell",
+"urdu": "خلیہ",
+"roman": "",
+"meaning": "The smallest unit of a living thing.",
+"context": ""
+},
+{
+"word": "concise",
+"urdu": "مختصر",
+"roman": "",
+"meaning": "Short and clear, without extra words.",
+"context": ""
+},
+{
+"word": "condensation",
+"urdu": "تکثیف",
+"roman": "",
+"meaning": "Vapour turning back into liquid drops.",
+"context": ""
+},
+{
+"word": "consolidated",
+"urdu": "متحد",
+"roman": "",
+"meaning": "Joined together into one.",
+"context": ""
+},
+{
+"word": "constitution",
+"urdu": "آئین",
+"roman": "",
+"meaning": "The basic law of a country.",
+"context": ""
+},
+{
+"word": "CURTAIL",
+"urdu": "کم کرنا",
+"roman": "",
+"meaning": "To reduce or limit",
+"context": ""
+},
+{
+"word": "DEARTH",
+"urdu": "قلت",
+"roman": "",
+"meaning": "A shortage of something",
+"context": ""
+},
+{
+"word": "DIGRESS",
+"urdu": "موضوع سے ہٹنا",
+"roman": "",
+"meaning": "To leave the main subject",
+"context": ""
+},
+{
+"word": "editorial",
+"urdu": "اداریہ",
+"roman": "",
+"meaning": "A newspaper's own opinion article.",
+"context": ""
+},
+{
+"word": "EMINENT",
+"urdu": "ممتاز",
+"roman": "",
+"meaning": "Famous and respected",
+"context": ""
+},
+{
+"word": "ERADICATE",
+"urdu": "جڑ سے ختم کرنا",
+"roman": "",
+"meaning": "To remove completely",
+"context": ""
+},
+{
+"word": "evaporation",
+"urdu": "تبخیر",
+"roman": "",
+"meaning": "Water turning into vapour (gas).",
+"context": ""
+},
+{
+"word": "FERVENT",
+"urdu": "پرجوش",
+"roman": "",
+"meaning": "Showing strong feeling",
+"context": ""
+},
+{
+"word": "FRUGAL",
+"urdu": "کفایت شعار",
+"roman": "",
+"meaning": "Careful not to waste money",
+"context": ""
+},
+{
+"word": "GRAVE",
+"urdu": "سنگین",
+"roman": "",
+"meaning": "Very serious",
+"context": ""
+},
+{
+"word": "HOSTILE",
+"urdu": "دشمنانہ",
+"roman": "",
+"meaning": "Unfriendly; showing opposition",
+"context": ""
+},
+{
+"word": "IMPEDE",
+"urdu": "رکاوٹ ڈالنا",
+"roman": "",
+"meaning": "To slow down or block",
+"context": ""
+},
+{
+"word": "JUDICIOUS",
+"urdu": "دانشمندانہ",
+"roman": "",
+"meaning": "Showing good judgement",
+"context": ""
+},
+{
+"word": "LUCID",
+"urdu": "واضح",
+"roman": "",
+"meaning": "Clear and easy to understand",
+"context": ""
+},
+{
+"word": "majority",
+"urdu": "اکثریت",
+"roman": "",
+"meaning": "The larger part of a group.",
+"context": ""
+},
+{
+"word": "MERIT",
+"urdu": "خوبی",
+"roman": "",
+"meaning": "The quality of deserving praise",
+"context": ""
+},
+{
+"word": "MITIGATE",
+"urdu": "کم کرنا",
+"roman": "",
+"meaning": "To make less severe",
+"context": ""
+},
+{
+"word": "NOVICE",
+"urdu": "نو آموز",
+"roman": "",
+"meaning": "A beginner",
+"context": ""
+},
+{
+"word": "nucleus",
+"urdu": "مرکزہ",
+"roman": "",
+"meaning": "The part of a cell that holds its chromosomes.",
+"context": ""
+},
+{
+"word": "OBSOLETE",
+"urdu": "متروک",
+"roman": "",
+"meaning": "No longer used; out of date",
+"context": ""
+},
+{
+"word": "organism",
+"urdu": "جاندار",
+"roman": "",
+"meaning": "A living thing.",
+"context": ""
+},
+{
+"word": "percentage",
+"urdu": "فیصد",
+"roman": "",
+"meaning": "A number out of 100.",
+"context": ""
+},
+{
+"word": "plural",
+"urdu": "جمع",
+"roman": "",
+"meaning": "More than one.",
+"context": ""
+},
+{
+"word": "PRAGMATIC",
+"urdu": "عملی",
+"roman": "",
+"meaning": "Practical and realistic",
+"context": ""
+},
+{
+"word": "precipitation",
+"urdu": "بارش",
+"roman": "",
+"meaning": "Water falling from clouds as rain, snow or hail.",
+"context": ""
+},
+{
+"word": "PRUDENT",
+"urdu": "محتاط",
+"roman": "",
+"meaning": "Wise and careful about the future",
+"context": ""
+},
+{
+"word": "précis",
+"urdu": "خلاصہ",
+"roman": "",
+"meaning": "A short summary that keeps the main ideas of a passage.",
+"context": ""
+},
+{
+"word": "RECTIFY",
+"urdu": "درست کرنا",
+"roman": "",
+"meaning": "To put right; correct",
+"context": ""
+},
+{
+"word": "resolution",
+"urdu": "قرارداد",
+"roman": "",
+"meaning": "A formal decision agreed at a meeting.",
+"context": ""
+},
+{
+"word": "revelation",
+"urdu": "وحی",
+"roman": "",
+"meaning": "A message from God to a prophet.",
+"context": ""
+},
+{
+"word": "SCARCE",
+"urdu": "نایاب",
+"roman": "",
+"meaning": "Not enough; hard to find",
+"context": ""
+},
+{
+"word": "singular",
+"urdu": "واحد",
+"roman": "",
+"meaning": "One person or thing.",
+"context": ""
+},
+{
+"word": "sovereign",
+"urdu": "خودمختار",
+"roman": "",
+"meaning": "Fully independent, ruling itself.",
+"context": ""
+},
+{
+"word": "TEDIOUS",
+"urdu": "اکتا دینے والا",
+"roman": "",
+"meaning": "Long and boring",
+"context": ""
+},
+{
+"word": "unicameral",
+"urdu": "یک ایوانی",
+"roman": "",
+"meaning": "Having only one house of parliament.",
+"context": ""
+},
+{
+"word": "UNIFY",
+"urdu": "متحد کرنا",
+"roman": "",
+"meaning": "To bring together as one",
+"context": ""
+},
+{
+"word": "VALID",
+"urdu": "درست",
+"roman": "",
+"meaning": "Acceptable; legally or logically sound",
+"context": ""
+},
+{
+"word": "WANE",
+"urdu": "گھٹنا",
+"roman": "",
+"meaning": "To become smaller or weaker",
+"context": ""
+},
+{
+"word": "ZEAL",
+"urdu": "جوش",
+"roman": "",
+"meaning": "Great energy for a cause",
+"context": ""
+}
+]
+}

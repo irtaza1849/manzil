@@ -1,0 +1,233 @@
+{
+"schema": 3,
+"game": "hydromet",
+"section": "navy",
+"title": "Hydro-Met and Chart Triage",
+"maxLevel": 10,
+"items": [
+{
+"id": "bf-0",
+"level": 1,
+"prompt": "Beaufort force 0: mean wind less than 1 knots. Its name?",
+"answer": "Calm",
+"options": [
+"Light air",
+"Strong gale",
+"Calm",
+"Gentle breeze"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-1",
+"level": 2,
+"prompt": "Beaufort force 1: mean wind 1-3 knots. Its name?",
+"answer": "Light air",
+"options": [
+"Fresh breeze",
+"Hurricane force",
+"Violent storm",
+"Light air"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-2",
+"level": 3,
+"prompt": "Beaufort force 2: mean wind 4-6 knots. Its name?",
+"answer": "Light breeze",
+"options": [
+"Light breeze",
+"Moderate breeze",
+"Fresh breeze",
+"Gale"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-3",
+"level": 4,
+"prompt": "Beaufort force 3: mean wind 7-10 knots. Its name?",
+"answer": "Gentle breeze",
+"options": [
+"Near gale",
+"Gentle breeze",
+"Gale",
+"Light breeze"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-4",
+"level": 5,
+"prompt": "Beaufort force 4: mean wind 11-16 knots. Its name?",
+"answer": "Moderate breeze",
+"options": [
+"Strong gale",
+"Near gale",
+"Moderate breeze",
+"Light air"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-5",
+"level": 6,
+"prompt": "Beaufort force 5: mean wind 17-21 knots. Its name?",
+"answer": "Fresh breeze",
+"options": [
+"Storm",
+"Strong breeze",
+"Fresh breeze",
+"Violent storm"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-6",
+"level": 1,
+"prompt": "Beaufort force 6: mean wind 22-27 knots. Its name?",
+"answer": "Strong breeze",
+"options": [
+"Light breeze",
+"Gale",
+"Strong breeze",
+"Storm"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-7",
+"level": 2,
+"prompt": "Beaufort force 7: mean wind 28-33 knots. Its name?",
+"answer": "Near gale",
+"options": [
+"Strong breeze",
+"Near gale",
+"Light breeze",
+"Light air"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-8",
+"level": 3,
+"prompt": "Beaufort force 8: mean wind 34-40 knots. Its name?",
+"answer": "Gale",
+"options": [
+"Calm",
+"Strong breeze",
+"Gale",
+"Strong gale"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-9",
+"level": 4,
+"prompt": "Beaufort force 9: mean wind 41-47 knots. Its name?",
+"answer": "Strong gale",
+"options": [
+"Near gale",
+"Moderate breeze",
+"Hurricane force",
+"Strong gale"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-10",
+"level": 5,
+"prompt": "Beaufort force 10: mean wind 48-55 knots. Its name?",
+"answer": "Storm",
+"options": [
+"Light breeze",
+"Violent storm",
+"Storm",
+"Strong breeze"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-11",
+"level": 6,
+"prompt": "Beaufort force 11: mean wind 56-63 knots. Its name?",
+"answer": "Violent storm",
+"options": [
+"Near gale",
+"Hurricane force",
+"Storm",
+"Violent storm"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bf-12",
+"level": 1,
+"prompt": "Beaufort force 12: mean wind 64 or more knots. Its name?",
+"answer": "Hurricane force",
+"options": [
+"Fresh breeze",
+"Hurricane force",
+"Moderate breeze",
+"Near gale"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "WMO Beaufort scale"
+},
+{
+"id": "bb-law",
+"level": 3,
+"prompt": "Northern Hemisphere: you stand with your back to the wind. Where is low pressure?",
+"answer": "On your left",
+"options": [
+"On your left",
+"On your right",
+"Straight ahead",
+"Behind you"
+],
+"order": [],
+"data": {},
+"lesson": "",
+"source": "Buys Ballot's law"
+}
+]
+}

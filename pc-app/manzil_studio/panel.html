@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manzil Studio</title>
+<style>
+:root{--green:#144D36;--green2:#1E6B4C;--paper:#F6F4EE;--card:#FFFFFF;--ink:#1D2420;--muted:#5F6B64;--line:#E2DED3;--gold:#D9B253;--red:#B3261E;--navy:#1B3A5C}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 "Segoe UI",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+header{background:var(--green);color:#fff;padding:14px 24px;display:flex;align-items:center;gap:16px}
+header h1{font-size:19px;margin:0;font-weight:600}
+header .ver{opacity:.7;font-size:12px}
+#status{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:14px}
+.dot{width:10px;height:10px;border-radius:50%;background:#9BC5AE}
+.dot.Generating,.dot.Verifying,.dot.Publishing{background:var(--gold);animation:p 1.4s ease-in-out infinite}
+.dot.Error{background:#FF8A80}.dot.Rate-Limited{background:#FFCC80}.dot.Paused{background:#BDBDBD}
+@keyframes p{50%{opacity:.35}}
+nav{display:flex;gap:4px;padding:0 24px;background:#fff;border-bottom:1px solid var(--line)}
+nav button{border:0;background:none;padding:12px 14px;font:inherit;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent}
+nav button.on{color:var(--green);border-color:var(--green);font-weight:600}
+main{max-width:1080px;margin:0 auto;padding:20px 24px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+.card h2{font-size:16px;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stat{background:var(--paper);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:24px;color:var(--green);font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--muted)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+input,select,textarea{font:inherit;padding:8px 10px;border:1px solid #CFC9BA;border-radius:8px;background:#fff;color:var(--ink)}
+textarea{width:100%;min-height:340px;font:13px/1.45 Consolas,monospace}
+button.btn{font:inherit;border:0;border-radius:8px;padding:8px 14px;cursor:pointer;background:var(--green);color:#fff}
+button.btn:hover{background:var(--green2)}
+button.ghost{background:#fff;color:var(--green);border:1px solid var(--green)}
+button.ghost:hover{background:#EEF4F0}
+button.small{padding:4px 9px;font-size:13px}
+button.danger{background:#fff;color:var(--red);border:1px solid var(--red)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:13px}
+.muted{color:var(--muted);font-size:13px}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;background:var(--paper);color:var(--muted)}
+.pill.navy{background:#E3EBF4;color:var(--navy)}.pill.css{background:#E5F0EA;color:var(--green)}
+.pill.published{background:#E5F0EA;color:var(--green)}.pill.quarantined,.pill.failed{background:#FBE9E7;color:var(--red)}
+.log{font:12.5px/1.5 Consolas,monospace;max-height:280px;overflow:auto;white-space:pre-wrap}
+.log .warn{color:#8D5B00}.log .error{color:var(--red)}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:10px;opacity:0;transition:.2s;max-width:80vw}
+#toast.show{opacity:1;transform:translateX(-50%)}
+#qr{display:none;text-align:center}#qr img{width:280px;height:280px;image-rendering:pixelated;border:8px solid #fff}
+.hidden{display:none}
+label{font-size:13px;color:var(--muted)}
+.drop{border:2px dashed #CFC9BA;border-radius:12px;padding:26px;text-align:center;color:var(--muted)}
+.drop.over{border-color:var(--green);background:#EEF4F0}
+</style>
+</head>
+<body>
+<header>
+  <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="44" width="44" height="8" rx="2" fill="#F6F4EE"/><rect x="16" y="34" width="32" height="8" rx="2" fill="#F6F4EE" opacity=".85"/><rect x="22" y="24" width="20" height="8" rx="2" fill="#F6F4EE" opacity=".7"/><path d="M32 6c5 7 6 11 0 16-6-5-5-9 0-16z" fill="#D9B253"/></svg>
+  <div><h1>Manzil Studio</h1><div class="ver">Version {{VERSION}}</div></div>
+  <div id="status"><span class="dot" id="dot"></span><span id="statusText">Starting…</span>
+    <button class="btn ghost small" id="pauseBtn" style="background:transparent;color:#fff;border-color:#fff">Pause</button></div>
+</header>
+<nav id="tabs">
+  <button data-t="overview" class="on">Overview</button><button data-t="subjects">Subjects and courses</button>
+  <button data-t="add">Add books and links</button><button data-t="lessons">Lessons</button>
+  <button data-t="held">Held back</button><button data-t="settings">Key and settings</button>
+</nav>
+<main>
+<section id="overview">
+  <div class="card"><h2>Right now</h2><p id="detail" class="muted">—</p>
+    <div class="grid" id="stats"></div></div>
+  <div class="card"><div class="row"><h2 style="margin:0">Activity</h2><span style="flex:1"></span>
+    <button class="btn small" id="publishBtn">Upload to phones now</button><button class="btn ghost small" id="newsBtn">Make today's news now</button></div>
+    <div class="log" id="log" style="margin-top:10px"></div></div>
+  <div class="card"><h2>Queue</h2><table id="jobs"></table></div>
+</section>
+
+<section id="subjects" class="hidden">
+  <div class="card"><h2>Add a subject</h2>
+    <div class="row"><select id="nsSection"></select><input id="nsTitle" placeholder="Subject name" style="flex:1;min-width:220px">
+      <label><input type="checkbox" class="nsL" value="basic" checked> Basic</label>
+      <label><input type="checkbox" class="nsL" value="intermediate" checked> Intermediate</label>
+      <label><input type="checkbox" class="nsL" value="advanced"> Advanced</label>
+      <select id="nsPrio"><option value="1">Top priority</option><option value="3">High</option><option value="5" selected>Normal</option><option value="7">Low</option></select>
+      <button class="btn" id="nsAdd">Add and start</button></div>
+    <input id="nsSummary" placeholder="What it covers (helps the planner)" style="width:100%;margin-top:8px">
+    <p class="muted">The Studio collects sources, plans the syllabus and writes every lesson by itself.</p></div>
+  <div class="card"><h2>Subjects</h2><div class="row"><select id="subFilter"></select></div><table id="subTable"></table></div>
+  <div class="card"><h2>Courses</h2><table id="courseTable"></table>
+    <h2 style="margin-top:16px">Add a course</h2>
+    <div class="row"><select id="ncSection"></select><input id="ncTitle" placeholder="Course name">
+      <select id="ncKind"><option value="fixed">Lessons in order</option><option value="ladder">Basic to advanced</option>
+        <option value="cycle">One subject a day</option><option value="revision">Revision only</option></select>
+      <label>Days <input id="ncDays" type="number" value="30" style="width:80px"></label>
+      <label>Lessons a day <input id="ncPer" type="number" value="2" style="width:70px"></label>
+      <button class="btn" id="ncAdd">Add course</button></div>
+    <p class="muted">Leave subjects empty to cover the whole section. Edit details any time below.</p></div>
+  <div class="card"><h2>Edit catalog directly</h2><p class="muted">For full control. It is checked before saving.</p>
+    <textarea id="catText" style="min-height:200px"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="catSave">Check and save</button><button class="btn ghost" id="catLoad">Reload</button></div></div>
+</section>
+
+<section id="add" class="hidden">
+  <div class="card"><h2>Add a book or file from this PC</h2>
+    <div class="row"><label><input type="radio" name="bm" value="existing" checked> Use for subject</label><select id="bookSubject"></select>
+      <label><input type="radio" name="bm" value="new"> Make it a new subject in</label><select id="bookSection"></select></div>
+    <div class="drop" id="drop" style="margin-top:12px">Drop a PDF, Word (.docx) or text file here, or <button class="btn small" id="pick">choose a file</button>
+      <input type="file" id="file" accept=".pdf,.docx,.txt,.md,.html,.htm" class="hidden"></div></div>
+  <div class="card"><h2>Add an online link</h2>
+    <div class="row"><input id="linkUrl" placeholder="https://…" style="flex:1;min-width:300px"><select id="linkSubject"></select>
+      <label><input type="checkbox" id="linkNew"> New subject</label><button class="btn" id="linkAdd">Add link</button></div></div>
+  <div class="card"><h2>Sources on this PC</h2><table id="srcTable"></table></div>
+</section>
+
+<section id="lessons" class="hidden">
+  <div class="card"><div class="row"><select id="lesSubject"></select><span class="muted" id="lesCount"></span></div>
+    <table id="planTable" style="margin-top:10px"></table></div>
+  <div class="card hidden" id="editor"><div class="row"><h2 style="margin:0" id="edTitle">Lesson</h2><span style="flex:1"></span>
+    <button class="btn" id="edSave">Check and save</button><button class="btn ghost" id="edRewrite">Write again</button>
+    <button class="btn ghost" id="edRecheck">Check facts again</button><button class="btn danger" id="edDelete">Remove</button></div>
+    <p class="muted">Edit the lesson as JSON. It is checked before it is saved.</p><textarea id="edText"></textarea></div>
+</section>
+
+<section id="held" class="hidden">
+  <div class="card"><h2>Held back</h2><p class="muted">Lessons the checker could not match to their sources, even after rewriting. They were not sent to phones. Write again, or open and fix one by hand in Lessons.</p><table id="heldTable"></table></div>
+</section>
+
+<section id="settings" class="hidden">
+  <div class="card"><h2>Gemini key</h2>
+    <p>Current: <b id="keyHint">—</b></p>
+    <div class="row"><input id="keyInput" type="password" placeholder="Paste your key here" style="flex:1;min-width:280px" autocomplete="off">
+      <button class="btn" id="keySave">Save key</button><button class="btn danger" id="keyForget">Remove</button></div>
+    <p class="muted">Paste once. It is kept in Windows Credential Manager and sent to GitHub for the daily news. It is never put in any file or build. Get a free key at aistudio.google.com/apikey.</p>
+    <h2 style="margin-top:16px">Give the key to your phone</h2>
+    <p class="muted">On the phone: Settings, Get key from PC, then point the camera at this code. Hide it again when done.</p>
+    <button class="btn ghost" id="qrBtn">Show code for my phone</button>
+    <div id="qr"><img id="qrImg" alt="Key code for the Manzil app"><p class="muted">Anyone who sees this code can use your key.</p></div></div>
+  <div class="card"><h2>Settings</h2>
+    <div class="grid">
+      <label>Model<br><input id="sModel"></label>
+      <label>Requests a minute<br><input id="sRpm" type="number"></label>
+      <label>Requests a day<br><input id="sRpd" type="number"></label>
+      <label>New lessons a day<br><input id="sLpd" type="number"></label>
+      <label>Rewrites before holding back<br><input id="sRew" type="number"></label>
+      <label>Upload every (minutes)<br><input id="sEvery" type="number"></label>
+    </div>
+    <div class="row" style="margin-top:10px"><label><input type="checkbox" id="sAuto"> Upload to phones by itself</label>
+      <label><input type="checkbox" id="sStart"> Start with Windows</label><span style="flex:1"></span><button class="btn" id="sSave">Save settings</button></div>
+    <p class="muted" id="repoPath"></p></div>
+</section>
+</main>
+<div id="toast"></div>
+<script>
+const T = (()=>{const m=location.hash.match(/t=([\w-]+)/); if(m){sessionStorage.t=m[1]; history.replaceState(null,'','/');} return sessionStorage.t||'';})();
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function api(path,opt={}){const h={'X-Manzil-Token':T,...(opt.headers||{})};
+  if(opt.json!==undefined){h['Content-Type']='application/json';opt.body=JSON.stringify(opt.json);}
+  const r=await fetch(path,{...opt,headers:h}); const ct=r.headers.get('content-type')||'';
+  const d=ct.includes('json')?await r.json():await r.blob(); if(!r.ok){toast(d.message||d.error||'Something went wrong');throw d;} return d;}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),4200);}
+async function act(p,json,method='POST'){const d=await api(p,{method,json});toast(d.message);return d;}
+let CAT=null, S=null;
+$$('#tabs button').forEach(b=>b.onclick=()=>{ $$('#tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  $$('main>section').forEach(s=>s.classList.toggle('hidden',s.id!==b.dataset.t)); load(b.dataset.t);});
+function load(t){({overview:refresh,subjects:loadCatalog,add:loadSources,lessons:loadCatalog,held:loadHeld,settings:refresh}[t]||(()=>{}))();}
+const STATE_WORDS={queued:'Waiting',running:'Working',failed:'Stopped',quarantined:'Held back',done:'Done'};
+async function refresh(){ try{S=await api('/api/state');}catch(e){$('#statusText').textContent='Open the panel from the tray icon';return;}
+  $('#dot').className='dot '+S.status; $('#statusText').textContent=S.status; $('#detail').textContent=S.detail||'Working through the queue by itself.';
+  $('#pauseBtn').textContent=S.paused?'Resume':'Pause';
+  const c=S.counts; $('#stats').innerHTML=[[c.queued||0,'Jobs waiting'],[c.done||0,'Jobs done'],[(c.failed||0)+(c.quarantined||0),'Stopped or held'],
+    [S.callsToday+' / '+S.rpd,'AI requests today'],[S.key,'Key']].map(([b,s])=>`<div class="stat"><b>${esc(b)}</b><span>${s}</span></div>`).join('');
+  $('#log').innerHTML=S.log.map(l=>`<div class="${l.level}">${new Date(l.ts*1000).toLocaleString()}  ${esc(l.msg)}</div>`).join('')||'Nothing yet.';
+  $('#jobs').innerHTML='<tr><th>Job</th><th>State</th><th>Tries</th><th>Note</th><th></th></tr>'+S.jobs.map(j=>`<tr><td>${esc(j.key)}</td><td><span class="pill ${j.state}">${STATE_WORDS[j.state]||j.state}</span></td><td>${j.attempts}</td><td class="muted">${esc(j.error).slice(0,160)}</td><td>${['failed','quarantined'].includes(j.state)?`<button class="btn small ghost" onclick="act('/api/jobs/retry',{key:'${esc(j.key)}'}).then(refresh)">Try again</button>`:''}</td></tr>`).join('');
+  const st=S.settings; $('#keyHint').textContent=S.key; $('#sModel').value=st.model; $('#sRpm').value=st.rpm; $('#sRpd').value=st.rpd; $('#sLpd').value=st.lessons_per_day;
+  $('#sRew').value=st.max_rewrites; $('#sEvery').value=st.publish_every_min; $('#sAuto').checked=st.auto_publish; $('#sStart').checked=S.autostart; $('#repoPath').textContent='Project folder: '+st.repo;}
+$('#pauseBtn').onclick=()=>act('/api/pause',{paused:!S?.paused}).then(refresh);
+$('#publishBtn').onclick=()=>act('/api/publish',{}).then(refresh);
+$('#newsBtn').onclick=()=>act('/api/news',{});
+// ---------------- catalog
+function opts(sel,items,val){$(sel).innerHTML=items.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join(''); if(val)$(sel).value=val;}
+async function loadCatalog(){const d=await api('/api/catalog'); CAT=d.catalog; const pc=d.planCounts;
+  const secs=CAT.sections.map(s=>[s.id,s.title]); ['#nsSection','#ncSection','#bookSection'].forEach(s=>opts(s,secs,$(s).value||'navy'));
+  const subs=CAT.subjects.filter(s=>s.enabled).map(s=>[s.id,`${s.title} (${s.section.toUpperCase()})`]);
+  ['#bookSubject','#linkSubject'].forEach(s=>opts(s,subs,$(s).value)); opts('#lesSubject',CAT.subjects.map(s=>[s.id,`${s.title} (${s.section.toUpperCase()})`]),$('#lesSubject').value||'ror');
+  opts('#subFilter',[['all','All sections'],...secs],$('#subFilter').value||'all');
+  const f=$('#subFilter').value; $('#subTable').innerHTML='<tr><th>Subject</th><th>Section</th><th>Levels</th><th>Priority</th><th>Lessons</th><th>On</th></tr>'+
+   CAT.subjects.filter(s=>f==='all'||s.section===f).sort((a,b)=>a.priority-b.priority).map(s=>{const n=(s.modules||[]).reduce((a,m)=>a+m.lessons.length,0),p=pc[s.id]||{};
+    return `<tr><td><b>${esc(s.title)}</b><div class="muted">${esc(s.group||s.summary||'')}</div></td><td><span class="pill ${s.section}">${esc(s.section)}</span></td><td>${s.levels.join(', ')}</td>
+    <td><input type="number" value="${s.priority}" style="width:60px" onchange="setSub('${s.id}','priority',+this.value)"></td>
+    <td>${n} ready<div class="muted">${Object.entries(p).map(([k,v])=>`${v} ${k}`).join(', ')}</div></td>
+    <td><input type="checkbox" ${s.enabled?'checked':''} onchange="setSub('${s.id}','enabled',this.checked)"></td></tr>`}).join('');
+  $('#courseTable').innerHTML='<tr><th>Course</th><th>Section</th><th>Kind</th><th>Days</th><th>Lessons a day</th></tr>'+CAT.courses.map(c=>`<tr><td><b>${esc(c.title)}</b><div class="muted">${esc(c.subtitle)}</div></td><td><span class="pill ${c.section}">${c.section}</span></td><td>${c.kind}</td><td>${c.days}</td><td>${c.lessonsPerDay}</td></tr>`).join('');
+  $('#catText').value=JSON.stringify(CAT,null,1); if(!$('#lessons').classList.contains('hidden'))loadPlan();}
+$('#subFilter').onchange=loadCatalog;
+window.setSub=async(id,k,v)=>{const s=CAT.subjects.find(x=>x.id===id); s[k]=v; await act('/api/catalog',CAT); loadCatalog();};
+$('#nsAdd').onclick=async()=>{await act('/api/subject',{section:$('#nsSection').value,title:$('#nsTitle').value,summary:$('#nsSummary').value,
+  priority:+$('#nsPrio').value,levels:$$('.nsL').filter(x=>x.checked).map(x=>x.value)}); $('#nsTitle').value='';$('#nsSummary').value=''; loadCatalog();};
+$('#ncAdd').onclick=async()=>{await act('/api/course',{section:$('#ncSection').value,title:$('#ncTitle').value,kind:$('#ncKind').value,days:+$('#ncDays').value,lessonsPerDay:+$('#ncPer').value}); loadCatalog();};
+$('#catSave').onclick=async()=>{let c; try{c=JSON.parse($('#catText').value);}catch(e){return toast('That is not valid JSON: '+e.message);} await act('/api/catalog',c); loadCatalog();};
+$('#catLoad').onclick=loadCatalog;
+// ---------------- books and links
+async function sendFile(f){ if(!f)return; toast('Reading '+f.name+'…'); const mode=$$('input[name=bm]').find(x=>x.checked).value;
+  const q=new URLSearchParams({subject:$('#bookSubject').value,newSubject:mode==='new'?1:0,section:$('#bookSection').value});
+  const d=await api('/api/upload?'+q,{method:'POST',body:f,headers:{'X-File-Name':encodeURIComponent(f.name).replace(/%20/g,' ')}}); toast(d.message); loadSources(); loadCatalog();}
+$('#pick').onclick=()=>$('#file').click(); $('#file').onchange=e=>sendFile(e.target.files[0]);
+const dr=$('#drop'); dr.ondragover=e=>{e.preventDefault();dr.classList.add('over');}; dr.ondragleave=()=>dr.classList.remove('over');
+dr.ondrop=e=>{e.preventDefault();dr.classList.remove('over');sendFile(e.dataTransfer.files[0]);};
+$('#linkAdd').onclick=async()=>{toast('Reading the link…'); await act('/api/link',{url:$('#linkUrl').value,subject:$('#linkSubject').value,newSubject:$('#linkNew').checked,section:$('#bookSection').value}); $('#linkUrl').value=''; loadSources();};
+async function loadSources(){ if(!CAT) await loadCatalog(); const d=await api('/api/sources');
+  $('#srcTable').innerHTML='<tr><th>Source</th><th>Subject</th><th>Kind</th><th>Pieces</th><th></th></tr>'+d.sources.map(s=>`<tr><td>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}</td><td>${esc(s.subject)}</td><td>${s.kind}</td><td>${s.n}</td><td><button class="btn small danger" onclick="if(confirm('Remove this source?'))act('/api/sources/${encodeURIComponent(s.id)}',undefined,'DELETE').then(loadSources)">Remove</button></td></tr>`).join('');}
+// ---------------- lessons
+$('#lesSubject').onchange=loadPlan;
+async function loadPlan(){ const sid=$('#lesSubject').value; const d=await api('/api/plan?subject='+encodeURIComponent(sid)); const sub=CAT.subjects.find(s=>s.id===sid);
+  const ready=new Set((sub.modules||[]).flatMap(m=>m.lessons)); const rows=d.plan.length?d.plan:[...ready].map(l=>({lesson:l,title:l,level:'',module_title:'',state:'published'}));
+  $('#lesCount').textContent=`${ready.size} ready, ${d.plan.length} planned`;
+  $('#planTable').innerHTML='<tr><th>Lesson</th><th>Module</th><th>Level</th><th>State</th><th></th></tr>'+rows.map(r=>`<tr><td>${esc(r.title)}<div class="muted">${r.lesson}</div></td><td>${esc(r.module_title)}</td><td>${r.level}</td><td><span class="pill ${r.state}">${r.state}</span></td>
+   <td class="row">${(ready.has(r.lesson)||r.state==='quarantined')?`<button class="btn small ghost" onclick="openLesson('${r.lesson}')">Open</button>`:''}${ready.has(r.lesson)?`<button class="btn small ghost" onclick="moveL('${sid}','${r.lesson}',-1)">Up</button><button class="btn small ghost" onclick="moveL('${sid}','${r.lesson}',1)">Down</button>`:''}</td></tr>`).join('');}
+window.moveL=(s,l,dl)=>act('/api/move',{subject:s,lesson:l,delta:dl}).then(loadCatalog);
+let ED=null; window.openLesson=async id=>{const d=await api('/api/lesson/'+id); ED=id; $('#editor').classList.remove('hidden'); $('#edTitle').textContent=(d.held?'Held back: ':'')+d.lesson.title; $('#edText').value=JSON.stringify(d.lesson,null,1); $('#editor').scrollIntoView({behavior:'smooth'});};
+$('#edSave').onclick=async()=>{let l; try{l=JSON.parse($('#edText').value);}catch(e){return toast('That is not valid JSON: '+e.message);} await act('/api/lesson/'+ED,l); loadCatalog();};
+$('#edRewrite').onclick=()=>{const n=prompt('What should change? (optional)')??''; act('/api/lesson/'+ED+'/rewrite',{note:n});};
+$('#edRecheck').onclick=()=>act('/api/lesson/'+ED+'/recheck',{});
+$('#edDelete').onclick=async()=>{if(confirm('Remove this lesson from phones? Learners keep their notes and progress.')){await act('/api/lesson/'+ED,undefined,'DELETE'); $('#editor').classList.add('hidden'); loadCatalog();}};
+// ---------------- held
+async function loadHeld(){const d=await api('/api/held'); $('#heldTable').innerHTML=d.held.length?'<tr><th>Lesson</th><th>Why</th><th></th></tr>'+d.held.map(h=>`<tr><td>${esc(h.title)}<div class="muted">${h.id}</div></td><td class="muted">${h.problems.map(esc).join('<br>')}</td><td class="row"><button class="btn small" onclick="act('/api/held/${h.id}/retry',{}).then(loadHeld)">Write again</button><button class="btn small ghost" onclick="$('#tabs [data-t=lessons]').click();setTimeout(()=>openLesson('${h.id}'),300)">Fix by hand</button></td></tr>`).join(''):'<tr><td class="muted">Nothing held back.</td></tr>';}
+// ---------------- key and settings
+$('#keySave').onclick=async()=>{const k=$('#keyInput').value; $('#keyInput').value=''; await act('/api/key',{key:k}); refresh();};
+$('#keyForget').onclick=async()=>{if(confirm('Remove the key from this PC?')){await act('/api/key',undefined,'DELETE'); refresh();}};
+$('#qrBtn').onclick=async()=>{const q=$('#qr'); if(q.style.display==='block'){q.style.display='none';URL.revokeObjectURL($('#qrImg').src);$('#qrBtn').textContent='Show code for my phone';return;}
+  const b=await api('/api/key/qr'); $('#qrImg').src=URL.createObjectURL(b); q.style.display='block'; $('#qrBtn').textContent='Hide code';
+  setTimeout(()=>{if(q.style.display==='block')$('#qrBtn').click();},120000);};
+$('#sSave').onclick=()=>act('/api/settings',{model:$('#sModel').value.trim(),rpm:+$('#sRpm').value,rpd:+$('#sRpd').value,lessons_per_day:+$('#sLpd').value,
+  max_rewrites:+$('#sRew').value,publish_every_min:+$('#sEvery').value,auto_publish:$('#sAuto').checked,autostart:$('#sStart').checked}).then(refresh);
+refresh(); setInterval(()=>{if(!document.hidden&&!$('#overview').classList.contains('hidden'))refresh();},4000);
+</script>
+</body>
+</html>

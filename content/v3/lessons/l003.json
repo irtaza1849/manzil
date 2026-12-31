@@ -1,0 +1,141 @@
+{
+ "schema": 3,
+ "id": "l003",
+ "subject": "precis",
+ "module": "precis-basics",
+ "level": "basic",
+ "title": "What is a précis?",
+ "minutes": 7,
+ "goal": "You will know what a précis is, how it differs from a paraphrase, and the five steps to write one.",
+ "recall": [
+  {
+   "prompt": "Think of the last article you read. Can you say its main point in one sentence?",
+   "answer": "If you can, you already have the core skill of précis writing: finding the main idea."
+  }
+ ],
+ "idea": "A précis is a short, clear summary of a passage in your own words. It keeps the main ideas and the author's tone, and drops examples, repetition and decoration.\n\nA paraphrase says the same thing in different words and is about as long as the original. A précis is much shorter, often about one third of the original length.\n\nFive steps: 1) Read the passage twice. 2) Find the main idea and the supporting points. 3) Write a rough draft in your own words. 4) Cut extra words and check the length. 5) Give it a short title.",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "table",
+    "caption": "Key points",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "rows": [
+      [
+       "A précis is a short summary in your own words."
+      ],
+      [
+       "Keep main ideas and tone; drop examples and repetition."
+      ],
+      [
+       "Often about one third of the original length."
+      ],
+      [
+       "Read, find the idea, draft, cut, title."
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "order",
+  "prompt": "Tap the steps of writing a précis in the right order.",
+  "items": [
+   "Read the passage twice",
+   "Find the main idea and key points",
+   "Write a rough draft in your own words",
+   "Cut extra words and check the length",
+   "Add a short title"
+  ],
+  "pairs": [],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "Original: \"Lahore, the capital of Punjab, is famous for its Mughal buildings, its food streets and its love of poetry, and every year thousands of visitors come from across Pakistan to see the Badshahi Mosque and the Lahore Fort.\"\n\nPrécis: \"Lahore attracts many visitors with its Mughal heritage, food and culture.\"",
+ "quiz": [
+  {
+   "q": "What does a précis keep?",
+   "options": [
+    "Every example",
+    "The main ideas and tone",
+    "The author's exact sentences",
+    "Only the title"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "How is a précis different from a paraphrase?",
+   "options": [
+    "It is longer",
+    "It is much shorter",
+    "It copies the original",
+    "There is no difference"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Which should you usually remove in a précis?",
+   "options": [
+    "The main idea",
+    "Repetition and examples",
+    "The author's point of view",
+    "The conclusion"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "What is the last step?",
+   "options": [
+    "Read the passage",
+    "Write a short title",
+    "Copy key sentences",
+    "Add new ideas"
+   ],
+   "answer": 1,
+   "why": ""
+  }
+ ],
+ "summary": [
+  "A précis is a short summary in your own words.",
+  "Keep main ideas and tone; drop examples and repetition.",
+  "Often about one third of the original length.",
+  "Read, find the idea, draft, cut, title."
+ ],
+ "sources": [
+  {
+   "id": "old:l003:0",
+   "title": "Skills lesson",
+   "url": ""
+  }
+ ],
+ "deeper": "Practise daily: take one newspaper editorial paragraph and reduce it to one third. Count the words before and after.",
+ "examQuestion": "Make a précis of a 300-word passage of your choice and suggest a suitable title. (Practice task.)",
+ "glossary": [
+  {
+   "word": "précis",
+   "urdu": "خلاصہ",
+   "roman": "",
+   "meaning": "A short summary that keeps the main ideas of a passage.",
+   "context": ""
+  },
+  {
+   "word": "concise",
+   "urdu": "مختصر",
+   "roman": "",
+   "meaning": "Short and clear, without extra words.",
+   "context": ""
+  }
+ ],
+ "disclaimer": "",
+ "updated": ""
+}

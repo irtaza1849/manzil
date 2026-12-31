@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "id": "l006",
+ "subject": "current-affairs",
+ "module": "current-affairs-basics",
+ "level": "basic",
+ "title": "How to follow the news for CSS",
+ "minutes": 6,
+ "goal": "You will have a simple daily method to follow the news and turn it into CSS notes.",
+ "recall": [
+  {
+   "prompt": "Where do you usually get your news?",
+   "answer": "Whatever it is, check it against a trusted newspaper and note the date and source."
+  }
+ ],
+ "idea": "For CSS you do not need every story. You need the important ones, understood well.\n\nA daily 15-minute method:\n1) Read the front page of one national newspaper and one international source.\n2) Pick at most three stories.\n3) For each, write: what happened, why it matters for Pakistan, two key terms, and one possible exam question.\n4) Always write the date and the source.\n5) Read one editorial a day and note the writer's argument and any bias.",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "table",
+    "caption": "Key points",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "rows": [
+      [
+       "15 minutes a day, at most three stories."
+      ],
+      [
+       "What happened, why it matters, key terms, one question."
+      ],
+      [
+       "Always note the date and source."
+      ],
+      [
+       "One editorial a day; watch for bias."
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "order",
+  "prompt": "Tap the steps in order.",
+  "items": [
+   "Read one national and one international source",
+   "Pick at most three stories",
+   "Write what happened and why it matters",
+   "Note the date and source"
+  ],
+  "pairs": [],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "Open the News section of this app. Each story there already follows this pattern: a short summary, why it matters, key terms and one question. Use it as a model for your own notes.",
+ "quiz": [
+  {
+   "q": "How many stories should you pick each day?",
+   "options": [
+    "Every story",
+    "At most three",
+    "None",
+    "Twenty"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "What must every news note include?",
+   "options": [
+    "The date and source",
+    "A photo",
+    "Your opinion only",
+    "Nothing"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "Why read an editorial?",
+   "options": [
+    "To copy it into the exam",
+    "To learn an argument and spot bias",
+    "To find sports scores",
+    "It is not useful"
+   ],
+   "answer": 1,
+   "why": ""
+  }
+ ],
+ "summary": [
+  "15 minutes a day, at most three stories.",
+  "What happened, why it matters, key terms, one question.",
+  "Always note the date and source.",
+  "One editorial a day; watch for bias."
+ ],
+ "sources": [
+  {
+   "id": "old:l006:0",
+   "title": "Skills lesson",
+   "url": ""
+  }
+ ],
+ "deeper": "",
+ "examQuestion": "",
+ "glossary": [
+  {
+   "word": "editorial",
+   "urdu": "اداریہ",
+   "roman": "",
+   "meaning": "A newspaper's own opinion article.",
+   "context": ""
+  },
+  {
+   "word": "bias",
+   "urdu": "جانبداری",
+   "roman": "",
+   "meaning": "Leaning unfairly to one side.",
+   "context": ""
+  }
+ ],
+ "disclaimer": "",
+ "updated": ""
+}

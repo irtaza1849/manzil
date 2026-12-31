@@ -1,0 +1,1114 @@
+{
+"arcs": {
+"masthead": [
+247.5,
+112.5
+],
+"starboard": [
+0.0,
+112.5
+],
+"port": [
+247.5,
+360.0
+],
+"stern": [
+112.5,
+247.5
+],
+"towing": [
+112.5,
+247.5
+],
+"all": [
+0.0,
+360.0
+]
+},
+"colours": {
+"white": "#FFFFFF",
+"red": "#FF3B30",
+"green": "#34C759",
+"yellow": "#FFCC00"
+},
+"ranges": {
+"50m+": {
+"masthead": 6,
+"side": 3,
+"stern": 3,
+"towing": 3,
+"all": 3
+},
+"12-50m": {
+"masthead": 5,
+"side": 2,
+"stern": 2,
+"towing": 2,
+"all": 2,
+"note": "Masthead 3 miles if under 20 m."
+},
+"under12m": {
+"masthead": 2,
+"side": 1,
+"stern": 2,
+"towing": 2,
+"all": 2
+}
+},
+"vessels": [
+{
+"id": "power-under50",
+"name": "Power-driven vessel under 50 m, underway",
+"rule": "23(a)",
+"lights": [
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.75,
+"x": 0.4
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [],
+"sound": "power-way",
+"category": "power"
+},
+{
+"id": "power-over50",
+"name": "Power-driven vessel 50 m or more, underway",
+"rule": "23(a)",
+"lights": [
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.65,
+"x": 0.6
+},
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.85,
+"x": -0.3
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [],
+"sound": "power-way",
+"category": "power"
+},
+{
+"id": "power-under12",
+"name": "Power-driven vessel under 12 m (may show)",
+"rule": "23(d)(i)",
+"lights": [
+{
+"arc": "all",
+"colour": "white",
+"y": 0.7,
+"x": 0.0
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+}
+],
+"shapes": [],
+"sound": "power-way",
+"category": "power"
+},
+{
+"id": "air-cushion",
+"name": "Air-cushion vessel in non-displacement mode",
+"rule": "23(b)",
+"lights": [
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.7,
+"x": 0.4
+},
+{
+"arc": "all",
+"colour": "yellow",
+"y": 0.9,
+"x": 0.0,
+"flash": true
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [],
+"sound": "power-way",
+"category": "power"
+},
+{
+"id": "sailing",
+"name": "Sailing vessel underway",
+"rule": "25(a)",
+"lights": [
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [],
+"sound": "restricted-group",
+"category": "sailing"
+},
+{
+"id": "sailing-optional",
+"name": "Sailing vessel with optional red over green",
+"rule": "25(c)",
+"lights": [
+{
+"arc": "all",
+"colour": "red",
+"y": 0.95,
+"x": 0.3
+},
+{
+"arc": "all",
+"colour": "green",
+"y": 0.85,
+"x": 0.3
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [],
+"sound": "restricted-group",
+"category": "sailing"
+},
+{
+"id": "sailing-tricolour",
+"name": "Sailing vessel under 20 m with tricolour lantern",
+"rule": "25(b)",
+"lights": [
+{
+"arc": "port",
+"colour": "red",
+"y": 0.95,
+"x": 0.0
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.95,
+"x": 0.0
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.95,
+"x": 0.0
+}
+],
+"shapes": [],
+"sound": "restricted-group",
+"category": "sailing"
+},
+{
+"id": "motorsailing",
+"name": "Sailing vessel also using engine (by day)",
+"rule": "25(e)",
+"lights": [
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.75,
+"x": 0.4
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [
+"cone-down"
+],
+"sound": "power-way",
+"category": "power"
+},
+{
+"id": "towing-under200",
+"name": "Power-driven vessel towing, tow 200 m or less",
+"rule": "24(a)",
+"lights": [
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.6,
+"x": 0.5
+},
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.75,
+"x": 0.5
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+},
+{
+"arc": "towing",
+"colour": "yellow",
+"y": 0.4,
+"x": -1.0
+}
+],
+"shapes": [],
+"sound": "restricted-group",
+"category": "towing"
+},
+{
+"id": "towing-over200",
+"name": "Power-driven vessel towing, tow over 200 m",
+"rule": "24(a)",
+"lights": [
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.55,
+"x": 0.5
+},
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.7,
+"x": 0.5
+},
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.85,
+"x": 0.5
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+},
+{
+"arc": "towing",
+"colour": "yellow",
+"y": 0.4,
+"x": -1.0
+}
+],
+"shapes": [
+"diamond"
+],
+"sound": "restricted-group",
+"category": "towing"
+},
+{
+"id": "nuc",
+"name": "Vessel not under command, making way",
+"rule": "27(a)",
+"lights": [
+{
+"arc": "all",
+"colour": "red",
+"y": 0.9,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.75,
+"x": 0.0
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [
+"ball",
+"ball"
+],
+"sound": "restricted-group",
+"category": "nuc"
+},
+{
+"id": "nuc-stopped",
+"name": "Vessel not under command, not making way",
+"rule": "27(a)",
+"lights": [
+{
+"arc": "all",
+"colour": "red",
+"y": 0.9,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.75,
+"x": 0.0
+}
+],
+"shapes": [
+"ball",
+"ball"
+],
+"sound": "restricted-group",
+"category": "nuc"
+},
+{
+"id": "ram",
+"name": "Vessel restricted in her ability to manoeuvre, making way",
+"rule": "27(b)",
+"lights": [
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.6,
+"x": 0.5
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.95,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "white",
+"y": 0.85,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.75,
+"x": 0.0
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [
+"ball",
+"diamond",
+"ball"
+],
+"sound": "restricted-group",
+"category": "ram"
+},
+{
+"id": "ram-dredging",
+"name": "Dredging vessel with an obstruction on one side",
+"rule": "27(d)",
+"lights": [
+{
+"arc": "all",
+"colour": "red",
+"y": 0.95,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "white",
+"y": 0.85,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.75,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.55,
+"x": 0.0,
+"note": "obstructed side"
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.45,
+"x": 0.0,
+"note": "obstructed side"
+},
+{
+"arc": "all",
+"colour": "green",
+"y": 0.55,
+"x": 0.0,
+"note": "side to pass"
+},
+{
+"arc": "all",
+"colour": "green",
+"y": 0.45,
+"x": 0.0,
+"note": "side to pass"
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [
+"ball",
+"diamond",
+"ball"
+],
+"sound": "restricted-group",
+"category": "ram",
+"note": "Two balls on the obstructed side, two diamonds on the side to pass."
+},
+{
+"id": "mine-clearance",
+"name": "Vessel engaged in mine clearance",
+"rule": "27(f)",
+"lights": [
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.6,
+"x": 0.5
+},
+{
+"arc": "all",
+"colour": "green",
+"y": 0.95,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "green",
+"y": 0.8,
+"x": 0.0,
+"note": "yardarm"
+},
+{
+"arc": "all",
+"colour": "green",
+"y": 0.8,
+"x": 0.0,
+"note": "yardarm"
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [
+"ball",
+"ball",
+"ball"
+],
+"sound": "restricted-group",
+"category": "ram",
+"note": "Dangerous within 1000 m."
+},
+{
+"id": "cbd",
+"name": "Vessel constrained by her draught",
+"rule": "28",
+"lights": [
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.6,
+"x": 0.5
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.95,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.85,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.75,
+"x": 0.0
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [
+"cylinder"
+],
+"sound": "restricted-group",
+"category": "cbd"
+},
+{
+"id": "trawling",
+"name": "Vessel engaged in trawling, making way",
+"rule": "26(b)",
+"lights": [
+{
+"arc": "all",
+"colour": "green",
+"y": 0.85,
+"x": 0.2
+},
+{
+"arc": "all",
+"colour": "white",
+"y": 0.7,
+"x": 0.2
+},
+{
+"arc": "masthead",
+"colour": "white",
+"y": 0.95,
+"x": -0.4
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [
+"cones-together"
+],
+"sound": "restricted-group",
+"category": "fishing",
+"note": "The masthead light abaft and above the all-round green is optional under 50 m."
+},
+{
+"id": "fishing",
+"name": "Vessel engaged in fishing other than trawling, making way",
+"rule": "26(c)",
+"lights": [
+{
+"arc": "all",
+"colour": "red",
+"y": 0.85,
+"x": 0.2
+},
+{
+"arc": "all",
+"colour": "white",
+"y": 0.7,
+"x": 0.2
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [
+"cones-together"
+],
+"sound": "restricted-group",
+"category": "fishing",
+"note": "Gear out more than 150 m: an all-round white light or a cone apex up towards the gear."
+},
+{
+"id": "pilot",
+"name": "Pilot vessel on duty, underway",
+"rule": "29(a)",
+"lights": [
+{
+"arc": "all",
+"colour": "white",
+"y": 0.9,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.75,
+"x": 0.0
+},
+{
+"arc": "port",
+"colour": "red",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "starboard",
+"colour": "green",
+"y": 0.35,
+"x": 0.2
+},
+{
+"arc": "stern",
+"colour": "white",
+"y": 0.25,
+"x": -1.0
+}
+],
+"shapes": [],
+"sound": "power-way",
+"category": "power"
+},
+{
+"id": "anchor-under50",
+"name": "Vessel at anchor, under 50 m",
+"rule": "30(a)",
+"lights": [
+{
+"arc": "all",
+"colour": "white",
+"y": 0.7,
+"x": 0.8
+}
+],
+"shapes": [
+"ball"
+],
+"sound": "anchor",
+"category": "anchor"
+},
+{
+"id": "anchor-over50",
+"name": "Vessel at anchor, 50 m or more",
+"rule": "30(a)",
+"lights": [
+{
+"arc": "all",
+"colour": "white",
+"y": 0.75,
+"x": 0.9
+},
+{
+"arc": "all",
+"colour": "white",
+"y": 0.45,
+"x": -0.9
+}
+],
+"shapes": [
+"ball"
+],
+"sound": "anchor",
+"category": "anchor",
+"note": "At 100 m or more, deck working lights must also be used."
+},
+{
+"id": "aground",
+"name": "Vessel aground",
+"rule": "30(d)",
+"lights": [
+{
+"arc": "all",
+"colour": "white",
+"y": 0.75,
+"x": 0.9
+},
+{
+"arc": "all",
+"colour": "white",
+"y": 0.45,
+"x": -0.9
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.95,
+"x": 0.0
+},
+{
+"arc": "all",
+"colour": "red",
+"y": 0.8,
+"x": 0.0
+}
+],
+"shapes": [
+"ball",
+"ball",
+"ball"
+],
+"sound": "aground",
+"category": "anchor"
+}
+],
+"shapes": {
+"ball": "Ball: diameter at least 0.6 m",
+"cone-down": "Cone, apex downwards: base 0.6 m, height equal to diameter",
+"cones-together": "Two cones with apexes together, one above the other",
+"diamond": "Diamond: two cones with bases together",
+"cylinder": "Cylinder: diameter 0.6 m, height twice the diameter"
+},
+"signals": [
+{
+"id": "starboard",
+"pattern": "s",
+"meaning": "I am altering my course to starboard",
+"rule": "34(a)"
+},
+{
+"id": "port",
+"pattern": "ss",
+"meaning": "I am altering my course to port",
+"rule": "34(a)"
+},
+{
+"id": "astern",
+"pattern": "sss",
+"meaning": "I am operating astern propulsion",
+"rule": "34(a)"
+},
+{
+"id": "overtake-stbd",
+"pattern": "PPs",
+"meaning": "I intend to overtake you on your starboard side",
+"rule": "34(c)"
+},
+{
+"id": "overtake-port",
+"pattern": "PPss",
+"meaning": "I intend to overtake you on your port side",
+"rule": "34(c)"
+},
+{
+"id": "agree",
+"pattern": "PsPs",
+"meaning": "Agreement by the vessel about to be overtaken",
+"rule": "34(c)"
+},
+{
+"id": "doubt",
+"pattern": "sssss",
+"meaning": "I fail to understand your intentions or doubt your action",
+"rule": "34(d)"
+},
+{
+"id": "bend",
+"pattern": "P",
+"meaning": "Nearing a bend where other vessels may be hidden",
+"rule": "34(e)"
+},
+{
+"id": "power-way",
+"pattern": "P",
+"meaning": "Restricted visibility: power-driven vessel making way (every 2 min at most)",
+"rule": "35(a)"
+},
+{
+"id": "power-stopped",
+"pattern": "PP",
+"meaning": "Restricted visibility: power-driven vessel underway but stopped (every 2 min at most)",
+"rule": "35(b)"
+},
+{
+"id": "restricted-group",
+"pattern": "Pss",
+"meaning": "Restricted visibility: NUC, RAM, CBD, sailing, fishing, towing or pushing (every 2 min at most)",
+"rule": "35(c)"
+},
+{
+"id": "towed",
+"pattern": "Psss",
+"meaning": "Restricted visibility: manned vessel towed, or last one towed",
+"rule": "35(e)"
+},
+{
+"id": "anchor",
+"pattern": "B",
+"meaning": "Restricted visibility: at anchor, bell rung rapidly about 5 s every minute",
+"rule": "35(g)"
+},
+{
+"id": "anchor-warning",
+"pattern": "sPs",
+"meaning": "At anchor: warning to an approaching vessel (may be given)",
+"rule": "35(g)"
+},
+{
+"id": "aground",
+"pattern": "3B3",
+"meaning": "Restricted visibility: aground, 3 bell strokes, rapid bell, 3 strokes",
+"rule": "35(h)"
+},
+{
+"id": "pilot-id",
+"pattern": "ssss",
+"meaning": "Pilot vessel on duty: identity signal added",
+"rule": "35(k)"
+}
+],
+"situations": [
+{
+"id": "head-on",
+"rule": "14",
+"own": 0,
+"other": 180,
+"otherBearing": 0,
+"action": "Both vessels alter course to starboard so each passes on the other's port side."
+},
+{
+"id": "crossing",
+"rule": "15",
+"own": 0,
+"other": 270,
+"otherBearing": 45,
+"action": "The vessel with the other on her own starboard side gives way and avoids crossing ahead."
+},
+{
+"id": "overtaking",
+"rule": "13",
+"own": 0,
+"other": 0,
+"otherBearing": 180,
+"action": "The overtaking vessel keeps out of the way; it is overtaking when coming up from more than 22.5 degrees abaft the beam."
+}
+],
+"givesWayTo": {
+"power": [
+"nuc",
+"ram",
+"fishing",
+"sailing"
+],
+"sailing": [
+"nuc",
+"ram",
+"fishing"
+],
+"fishing": [
+"nuc",
+"ram"
+]
+},
+"source": "COLREGs 1972, USCG Navigation Rules and Regulations Handbook (public domain)",
+"sourceUrl": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+}

@@ -1,0 +1,170 @@
+{
+"schema": 3,
+"game": "palace",
+"section": "all",
+"title": "Memory Palace Architect",
+"maxLevel": 10,
+"items": [
+{
+"id": "mp-l001",
+"level": 3,
+"prompt": "The Lahore Resolution, 1940",
+"answer": "",
+"options": [],
+"order": [
+"Muslim League session in Lahore, 22 to 24 March 1940.",
+"Presented by A. K. Fazlul Huq of Bengal.",
+"Asked for Muslim-majority areas in the North-West and East to form \"Independent States\".",
+"The word \"Pakistan\" is not in the text.",
+"23 March, Pakistan Day, remembers 1940 and 1956.",
+"Minar-e-Pakistan (1960 to 1968) stands at the site."
+],
+"data": {},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "mp-l002",
+"level": 4,
+"prompt": "Allama Iqbal's Allahabad Address, 1930",
+"answer": "",
+"options": [],
+"order": [
+"Allahabad, December 1930: Iqbal's presidential address to the Muslim League.",
+"He proposed joining the Punjab, NWFP, Sindh and Baluchistan into one state.",
+"It came ten years before the Lahore Resolution."
+],
+"data": {},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "mp-l003",
+"level": 1,
+"prompt": "What is a précis?",
+"answer": "",
+"options": [],
+"order": [
+"A précis is a short summary in your own words.",
+"Keep main ideas and tone; drop examples and repetition.",
+"Often about one third of the original length.",
+"Read, find the idea, draft, cut, title."
+],
+"data": {},
+"lesson": "l003",
+"source": ""
+},
+{
+"id": "mp-l004",
+"level": 1,
+"prompt": "The cell: the unit of life",
+"answer": "",
+"options": [],
+"order": [
+"The cell is the basic unit of life.",
+"Prokaryotes (e.g. bacteria) and eukaryotes (e.g. plants, animals).",
+"Nucleus: chromosomes. Mitochondria: energy.",
+"Hooke, 1665. Cell theory: Schleiden and Schwann."
+],
+"data": {},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "mp-l005",
+"level": 1,
+"prompt": "The first revelation",
+"answer": "",
+"options": [],
+"order": [
+"610 CE, Cave of Hira, Jabal al-Nour near Makkah.",
+"Brought by the angel Jibreel (Gabriel).",
+"Surah Al-Alaq (96), verses 1 to 5.",
+"First word: \"Read\" (Iqra)."
+],
+"data": {},
+"lesson": "l005",
+"source": ""
+},
+{
+"id": "mp-l006",
+"level": 1,
+"prompt": "How to follow the news for CSS",
+"answer": "",
+"options": [],
+"order": [
+"15 minutes a day, at most three stories.",
+"What happened, why it matters, key terms, one question.",
+"Always note the date and source.",
+"One editorial a day; watch for bias."
+],
+"data": {},
+"lesson": "l006",
+"source": ""
+},
+{
+"id": "mp-l007",
+"level": 1,
+"prompt": "Subject-verb agreement",
+"answer": "",
+"options": [],
+"order": [
+"Singular subject, singular verb; plural subject, plural verb.",
+"Ignore words between the subject and the verb.",
+"Each, every, everyone: singular.",
+"Either/or, neither/nor: the nearer subject decides."
+],
+"data": {},
+"lesson": "l007",
+"source": ""
+},
+{
+"id": "mp-l008",
+"level": 1,
+"prompt": "Percentages made easy",
+"answer": "",
+"options": [],
+"order": [
+"Per cent means out of 100.",
+"Number × percentage ÷ 100.",
+"10%: divide by 10; 5%: half of that.",
+"Change = (new − old) ÷ old × 100."
+],
+"data": {},
+"lesson": "l008",
+"source": ""
+},
+{
+"id": "mp-l009",
+"level": 1,
+"prompt": "The Constitution of 1956",
+"answer": "",
+"options": [],
+"order": [
+"Adopted 29 Feb 1956; enforced 23 Mar 1956.",
+"Islamic Republic of Pakistan; parliamentary; unicameral.",
+"Parity between East and West Pakistan.",
+"Abrogated by Iskander Mirza on 7 Oct 1958."
+],
+"data": {},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "mp-l010",
+"level": 1,
+"prompt": "The water cycle",
+"answer": "",
+"options": [],
+"order": [
+"Powered by the Sun.",
+"Evaporation and transpiration put vapour in the air.",
+"Condensation makes clouds; precipitation brings it down.",
+"Runoff and infiltration return it to the start."
+],
+"data": {},
+"lesson": "l010",
+"source": ""
+}
+]
+}

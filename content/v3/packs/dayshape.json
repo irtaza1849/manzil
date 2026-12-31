@@ -1,0 +1,596 @@
+{
+"schema": 3,
+"game": "dayshape",
+"section": "navy",
+"title": "Day-Shape and Whistle Decoder",
+"maxLevel": 10,
+"items": [
+{
+"id": "ds-aground",
+"level": 1,
+"prompt": "Which day shape shows: Vessel aground?",
+"answer": "ball over ball over ball",
+"options": [
+"diamond",
+"ball over ball over ball",
+"ball over diamond over ball",
+"ball"
+],
+"order": [],
+"data": {
+"vessel": "aground",
+"shapes": [
+"ball",
+"ball",
+"ball"
+]
+},
+"lesson": "",
+"source": "COLREGs 30(d)"
+},
+{
+"id": "ds-anchor-over50",
+"level": 2,
+"prompt": "Which day shape shows: Vessel at anchor, 50 m or more?",
+"answer": "ball",
+"options": [
+"cones-together",
+"ball over diamond over ball",
+"ball",
+"ball over ball over ball"
+],
+"order": [],
+"data": {
+"vessel": "anchor-over50",
+"shapes": [
+"ball"
+]
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "ds-anchor-under50",
+"level": 3,
+"prompt": "Which day shape shows: Vessel at anchor, under 50 m?",
+"answer": "ball",
+"options": [
+"cylinder",
+"ball",
+"ball over ball",
+"cones-together"
+],
+"order": [],
+"data": {
+"vessel": "anchor-under50",
+"shapes": [
+"ball"
+]
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "ds-cbd",
+"level": 4,
+"prompt": "Which day shape shows: Vessel constrained by her draught?",
+"answer": "cylinder",
+"options": [
+"diamond",
+"cones-together",
+"cylinder",
+"ball"
+],
+"order": [],
+"data": {
+"vessel": "cbd",
+"shapes": [
+"cylinder"
+]
+},
+"lesson": "",
+"source": "COLREGs 28"
+},
+{
+"id": "ds-fishing",
+"level": 5,
+"prompt": "Which day shape shows: Vessel engaged in fishing other than trawling, making way?",
+"answer": "cones-together",
+"options": [
+"cone-down",
+"cones-together",
+"cylinder",
+"diamond"
+],
+"order": [],
+"data": {
+"vessel": "fishing",
+"shapes": [
+"cones-together"
+]
+},
+"lesson": "",
+"source": "COLREGs 26(c)"
+},
+{
+"id": "ds-mine-clearance",
+"level": 1,
+"prompt": "Which day shape shows: Vessel engaged in mine clearance?",
+"answer": "ball over ball over ball",
+"options": [
+"cones-together",
+"ball over ball",
+"ball over ball over ball",
+"ball over diamond over ball"
+],
+"order": [],
+"data": {
+"vessel": "mine-clearance",
+"shapes": [
+"ball",
+"ball",
+"ball"
+]
+},
+"lesson": "",
+"source": "COLREGs 27(f)"
+},
+{
+"id": "ds-motorsailing",
+"level": 2,
+"prompt": "Which day shape shows: Sailing vessel also using engine (by day)?",
+"answer": "cone-down",
+"options": [
+"cone-down",
+"ball over ball",
+"ball",
+"ball over ball over ball"
+],
+"order": [],
+"data": {
+"vessel": "motorsailing",
+"shapes": [
+"cone-down"
+]
+},
+"lesson": "",
+"source": "COLREGs 25(e)"
+},
+{
+"id": "ds-nuc",
+"level": 3,
+"prompt": "Which day shape shows: Vessel not under command, making way?",
+"answer": "ball over ball",
+"options": [
+"cylinder",
+"ball over ball",
+"cones-together",
+"cone-down"
+],
+"order": [],
+"data": {
+"vessel": "nuc",
+"shapes": [
+"ball",
+"ball"
+]
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "ds-nuc-stopped",
+"level": 4,
+"prompt": "Which day shape shows: Vessel not under command, not making way?",
+"answer": "ball over ball",
+"options": [
+"cylinder",
+"cone-down",
+"ball over ball",
+"ball over ball over ball"
+],
+"order": [],
+"data": {
+"vessel": "nuc-stopped",
+"shapes": [
+"ball",
+"ball"
+]
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "ds-ram",
+"level": 5,
+"prompt": "Which day shape shows: Vessel restricted in her ability to manoeuvre, making way?",
+"answer": "ball over diamond over ball",
+"options": [
+"cylinder",
+"diamond",
+"ball over diamond over ball",
+"cone-down"
+],
+"order": [],
+"data": {
+"vessel": "ram",
+"shapes": [
+"ball",
+"diamond",
+"ball"
+]
+},
+"lesson": "",
+"source": "COLREGs 27(b)"
+},
+{
+"id": "ds-ram-dredging",
+"level": 1,
+"prompt": "Which day shape shows: Dredging vessel with an obstruction on one side?",
+"answer": "ball over diamond over ball",
+"options": [
+"ball over ball",
+"ball over diamond over ball",
+"cylinder",
+"cones-together"
+],
+"order": [],
+"data": {
+"vessel": "ram-dredging",
+"shapes": [
+"ball",
+"diamond",
+"ball"
+]
+},
+"lesson": "",
+"source": "COLREGs 27(d)"
+},
+{
+"id": "ds-towing-over200",
+"level": 2,
+"prompt": "Which day shape shows: Power-driven vessel towing, tow over 200 m?",
+"answer": "diamond",
+"options": [
+"ball over ball over ball",
+"cone-down",
+"ball over ball",
+"diamond"
+],
+"order": [],
+"data": {
+"vessel": "towing-over200",
+"shapes": [
+"diamond"
+]
+},
+"lesson": "",
+"source": "COLREGs 24(a)"
+},
+{
+"id": "ds-trawling",
+"level": 3,
+"prompt": "Which day shape shows: Vessel engaged in trawling, making way?",
+"answer": "cones-together",
+"options": [
+"ball",
+"diamond",
+"cones-together",
+"ball over ball over ball"
+],
+"order": [],
+"data": {
+"vessel": "trawling",
+"shapes": [
+"cones-together"
+]
+},
+"lesson": "",
+"source": "COLREGs 26(b)"
+},
+{
+"id": "snd-starboard",
+"level": 3,
+"prompt": "What does this signal mean?",
+"answer": "I am altering my course to starboard",
+"options": [
+"Restricted visibility: NUC, RAM, CBD, sailing, fishing, towing or pushing (every 2 min at most)",
+"Nearing a bend where other vessels may be hidden",
+"Restricted visibility: power-driven vessel making way (every 2 min at most)",
+"I am altering my course to starboard"
+],
+"order": [],
+"data": {
+"pattern": "s",
+"signal": "starboard"
+},
+"lesson": "",
+"source": "COLREGs 34(a)"
+},
+{
+"id": "snd-port",
+"level": 4,
+"prompt": "What does this signal mean?",
+"answer": "I am altering my course to port",
+"options": [
+"Restricted visibility: aground, 3 bell strokes, rapid bell, 3 strokes",
+"Agreement by the vessel about to be overtaken",
+"I am altering my course to port",
+"Pilot vessel on duty: identity signal added"
+],
+"order": [],
+"data": {
+"pattern": "ss",
+"signal": "port"
+},
+"lesson": "",
+"source": "COLREGs 34(a)"
+},
+{
+"id": "snd-astern",
+"level": 5,
+"prompt": "What does this signal mean?",
+"answer": "I am operating astern propulsion",
+"options": [
+"Restricted visibility: power-driven vessel underway but stopped (every 2 min at most)",
+"Pilot vessel on duty: identity signal added",
+"I am operating astern propulsion",
+"Agreement by the vessel about to be overtaken"
+],
+"order": [],
+"data": {
+"pattern": "sss",
+"signal": "astern"
+},
+"lesson": "",
+"source": "COLREGs 34(a)"
+},
+{
+"id": "snd-overtake-stbd",
+"level": 6,
+"prompt": "What does this signal mean?",
+"answer": "I intend to overtake you on your starboard side",
+"options": [
+"I intend to overtake you on your starboard side",
+"Restricted visibility: NUC, RAM, CBD, sailing, fishing, towing or pushing (every 2 min at most)",
+"I intend to overtake you on your port side",
+"Restricted visibility: aground, 3 bell strokes, rapid bell, 3 strokes"
+],
+"order": [],
+"data": {
+"pattern": "PPs",
+"signal": "overtake-stbd"
+},
+"lesson": "",
+"source": "COLREGs 34(c)"
+},
+{
+"id": "snd-overtake-port",
+"level": 7,
+"prompt": "What does this signal mean?",
+"answer": "I intend to overtake you on your port side",
+"options": [
+"I am operating astern propulsion",
+"I intend to overtake you on your port side",
+"I intend to overtake you on your starboard side",
+"Nearing a bend where other vessels may be hidden"
+],
+"order": [],
+"data": {
+"pattern": "PPss",
+"signal": "overtake-port"
+},
+"lesson": "",
+"source": "COLREGs 34(c)"
+},
+{
+"id": "snd-agree",
+"level": 8,
+"prompt": "What does this signal mean?",
+"answer": "Agreement by the vessel about to be overtaken",
+"options": [
+"Restricted visibility: NUC, RAM, CBD, sailing, fishing, towing or pushing (every 2 min at most)",
+"Nearing a bend where other vessels may be hidden",
+"Agreement by the vessel about to be overtaken",
+"I am altering my course to starboard"
+],
+"order": [],
+"data": {
+"pattern": "PsPs",
+"signal": "agree"
+},
+"lesson": "",
+"source": "COLREGs 34(c)"
+},
+{
+"id": "snd-doubt",
+"level": 9,
+"prompt": "What does this signal mean?",
+"answer": "I fail to understand your intentions or doubt your action",
+"options": [
+"Nearing a bend where other vessels may be hidden",
+"Agreement by the vessel about to be overtaken",
+"I fail to understand your intentions or doubt your action",
+"I intend to overtake you on your starboard side"
+],
+"order": [],
+"data": {
+"pattern": "sssss",
+"signal": "doubt"
+},
+"lesson": "",
+"source": "COLREGs 34(d)"
+},
+{
+"id": "snd-bend",
+"level": 10,
+"prompt": "What does this signal mean?",
+"answer": "Nearing a bend where other vessels may be hidden",
+"options": [
+"Nearing a bend where other vessels may be hidden",
+"I fail to understand your intentions or doubt your action",
+"I am operating astern propulsion",
+"Restricted visibility: manned vessel towed, or last one towed"
+],
+"order": [],
+"data": {
+"pattern": "P",
+"signal": "bend"
+},
+"lesson": "",
+"source": "COLREGs 34(e)"
+},
+{
+"id": "snd-power-way",
+"level": 3,
+"prompt": "What does this signal mean?",
+"answer": "Restricted visibility: power-driven vessel making way (every 2 min at most)",
+"options": [
+"I am altering my course to starboard",
+"I intend to overtake you on your starboard side",
+"Restricted visibility: NUC, RAM, CBD, sailing, fishing, towing or pushing (every 2 min at most)",
+"Restricted visibility: power-driven vessel making way (every 2 min at most)"
+],
+"order": [],
+"data": {
+"pattern": "P",
+"signal": "power-way"
+},
+"lesson": "",
+"source": "COLREGs 35(a)"
+},
+{
+"id": "snd-power-stopped",
+"level": 4,
+"prompt": "What does this signal mean?",
+"answer": "Restricted visibility: power-driven vessel underway but stopped (every 2 min at most)",
+"options": [
+"Pilot vessel on duty: identity signal added",
+"Restricted visibility: power-driven vessel underway but stopped (every 2 min at most)",
+"I am altering my course to starboard",
+"At anchor: warning to an approaching vessel (may be given)"
+],
+"order": [],
+"data": {
+"pattern": "PP",
+"signal": "power-stopped"
+},
+"lesson": "",
+"source": "COLREGs 35(b)"
+},
+{
+"id": "snd-restricted-group",
+"level": 5,
+"prompt": "What does this signal mean?",
+"answer": "Restricted visibility: NUC, RAM, CBD, sailing, fishing, towing or pushing (every 2 min at most)",
+"options": [
+"Restricted visibility: aground, 3 bell strokes, rapid bell, 3 strokes",
+"Restricted visibility: at anchor, bell rung rapidly about 5 s every minute",
+"Pilot vessel on duty: identity signal added",
+"Restricted visibility: NUC, RAM, CBD, sailing, fishing, towing or pushing (every 2 min at most)"
+],
+"order": [],
+"data": {
+"pattern": "Pss",
+"signal": "restricted-group"
+},
+"lesson": "",
+"source": "COLREGs 35(c)"
+},
+{
+"id": "snd-towed",
+"level": 6,
+"prompt": "What does this signal mean?",
+"answer": "Restricted visibility: manned vessel towed, or last one towed",
+"options": [
+"Restricted visibility: manned vessel towed, or last one towed",
+"I intend to overtake you on your starboard side",
+"Restricted visibility: power-driven vessel making way (every 2 min at most)",
+"Nearing a bend where other vessels may be hidden"
+],
+"order": [],
+"data": {
+"pattern": "Psss",
+"signal": "towed"
+},
+"lesson": "",
+"source": "COLREGs 35(e)"
+},
+{
+"id": "snd-anchor",
+"level": 7,
+"prompt": "What does this signal mean?",
+"answer": "Restricted visibility: at anchor, bell rung rapidly about 5 s every minute",
+"options": [
+"Restricted visibility: power-driven vessel underway but stopped (every 2 min at most)",
+"I intend to overtake you on your starboard side",
+"Restricted visibility: at anchor, bell rung rapidly about 5 s every minute",
+"Pilot vessel on duty: identity signal added"
+],
+"order": [],
+"data": {
+"pattern": "B",
+"signal": "anchor"
+},
+"lesson": "",
+"source": "COLREGs 35(g)"
+},
+{
+"id": "snd-anchor-warning",
+"level": 8,
+"prompt": "What does this signal mean?",
+"answer": "At anchor: warning to an approaching vessel (may be given)",
+"options": [
+"Pilot vessel on duty: identity signal added",
+"At anchor: warning to an approaching vessel (may be given)",
+"I am altering my course to port",
+"I intend to overtake you on your starboard side"
+],
+"order": [],
+"data": {
+"pattern": "sPs",
+"signal": "anchor-warning"
+},
+"lesson": "",
+"source": "COLREGs 35(g)"
+},
+{
+"id": "snd-aground",
+"level": 9,
+"prompt": "What does this signal mean?",
+"answer": "Restricted visibility: aground, 3 bell strokes, rapid bell, 3 strokes",
+"options": [
+"I am operating astern propulsion",
+"Restricted visibility: aground, 3 bell strokes, rapid bell, 3 strokes",
+"Pilot vessel on duty: identity signal added",
+"Agreement by the vessel about to be overtaken"
+],
+"order": [],
+"data": {
+"pattern": "3B3",
+"signal": "aground"
+},
+"lesson": "",
+"source": "COLREGs 35(h)"
+},
+{
+"id": "snd-pilot-id",
+"level": 10,
+"prompt": "What does this signal mean?",
+"answer": "Pilot vessel on duty: identity signal added",
+"options": [
+"Restricted visibility: power-driven vessel underway but stopped (every 2 min at most)",
+"Pilot vessel on duty: identity signal added",
+"Restricted visibility: power-driven vessel making way (every 2 min at most)",
+"Restricted visibility: at anchor, bell rung rapidly about 5 s every minute"
+],
+"order": [],
+"data": {
+"pattern": "ssss",
+"signal": "pilot-id"
+},
+"lesson": "",
+"source": "COLREGs 35(k)"
+}
+]
+}

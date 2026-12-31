@@ -1,0 +1,147 @@
+{
+ "schema": 3,
+ "id": "l010",
+ "subject": "general-science",
+ "module": "general-science-basics",
+ "level": "basic",
+ "title": "The water cycle",
+ "minutes": 6,
+ "goal": "You will explain the water cycle in four steps and name what powers it.",
+ "recall": [
+  {
+   "prompt": "What happens to a wet cloth left in the sun?",
+   "answer": "It dries: the water evaporates into the air."
+  }
+ ],
+ "idea": "The water cycle is powered by energy from the Sun.\n\n1) Evaporation: the Sun heats water, which turns into vapour (a gas).\n2) Transpiration: plants release water vapour into the air.\n3) Condensation: the vapour cools and forms tiny liquid droplets, making clouds.\n4) Precipitation: droplets join, grow and fall as rain, snow or hail.\n\nThe water then runs off into rivers or soaks into the ground (infiltration), and the cycle starts again.",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "table",
+    "caption": "Key points",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "rows": [
+      [
+       "Powered by the Sun."
+      ],
+      [
+       "Evaporation and transpiration put vapour in the air."
+      ],
+      [
+       "Condensation makes clouds; precipitation brings it down."
+      ],
+      [
+       "Runoff and infiltration return it to the start."
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "order",
+  "prompt": "Tap the steps in order, starting from water in the sea.",
+  "items": [
+   "Evaporation",
+   "Condensation",
+   "Precipitation",
+   "Runoff to rivers and the sea"
+  ],
+  "pairs": [],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "In summer, heat evaporates water from the Arabian Sea and the Bay of Bengal. Monsoon winds carry the moist air over Pakistan, where it cools, condenses into clouds and falls as monsoon rain.",
+ "quiz": [
+  {
+   "q": "What powers the water cycle?",
+   "options": [
+    "The Moon",
+    "The Sun",
+    "Wind only",
+    "Volcanoes"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Vapour cooling into droplets is called…",
+   "options": [
+    "Evaporation",
+    "Condensation",
+    "Precipitation",
+    "Transpiration"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Rain and snow are forms of…",
+   "options": [
+    "Precipitation",
+    "Evaporation",
+    "Infiltration",
+    "Condensation"
+   ],
+   "answer": 0,
+   "why": ""
+  },
+  {
+   "q": "Plants releasing water vapour is…",
+   "options": [
+    "Runoff",
+    "Transpiration",
+    "Condensation",
+    "Sublimation"
+   ],
+   "answer": 1,
+   "why": ""
+  }
+ ],
+ "summary": [
+  "Powered by the Sun.",
+  "Evaporation and transpiration put vapour in the air.",
+  "Condensation makes clouds; precipitation brings it down.",
+  "Runoff and infiltration return it to the start."
+ ],
+ "sources": [
+  {
+   "id": "old:l010:0",
+   "title": "Water cycle (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Water_cycle"
+  }
+ ],
+ "deeper": "",
+ "examQuestion": "",
+ "glossary": [
+  {
+   "word": "evaporation",
+   "urdu": "تبخیر",
+   "roman": "",
+   "meaning": "Water turning into vapour (gas).",
+   "context": ""
+  },
+  {
+   "word": "condensation",
+   "urdu": "تکثیف",
+   "roman": "",
+   "meaning": "Vapour turning back into liquid drops.",
+   "context": ""
+  },
+  {
+   "word": "precipitation",
+   "urdu": "بارش",
+   "roman": "",
+   "meaning": "Water falling from clouds as rain, snow or hail.",
+   "context": ""
+  }
+ ],
+ "disclaimer": "",
+ "updated": ""
+}

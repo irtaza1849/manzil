@@ -1,0 +1,133 @@
+{
+ "schema": 3,
+ "id": "l008",
+ "subject": "general-science",
+ "module": "general-science-basics",
+ "level": "basic",
+ "title": "Percentages made easy",
+ "minutes": 7,
+ "goal": "You will find a percentage of a number, and a percentage increase or decrease, quickly in your head.",
+ "recall": [
+  {
+   "prompt": "What is half of 80?",
+   "answer": "40. Half is the same as 50%."
+  }
+ ],
+ "idea": "\"Per cent\" means \"out of 100\". 25% means 25 out of 100.\n\nTo find a percentage of a number: number × percentage ÷ 100. Example: 20% of 150 = 150 × 20 ÷ 100 = 30.\n\nShortcuts: 10% = divide by 10. 5% = half of 10%. 1% = divide by 100. So 15% of 200 = 20 + 10 = 30.\n\nPercentage change = (new − old) ÷ old × 100. From 50 to 60: (60 − 50) ÷ 50 × 100 = 20% increase.",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "table",
+    "caption": "Key points",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "rows": [
+      [
+       "Per cent means out of 100."
+      ],
+      [
+       "Number × percentage ÷ 100."
+      ],
+      [
+       "10%: divide by 10; 5%: half of that."
+      ],
+      [
+       "Change = (new − old) ÷ old × 100."
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "order",
+  "prompt": "Tap from the smallest value to the largest.",
+  "items": [
+   "5% of 100",
+   "10% of 100",
+   "25% of 100",
+   "50% of 100"
+  ],
+  "pairs": [],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "A shirt costs Rs 2,000 and the shop gives 15% off. 10% of 2,000 is 200; 5% is 100; so 15% is 300. You pay Rs 1,700.",
+ "quiz": [
+  {
+   "q": "What is 20% of 150?",
+   "options": [
+    "15",
+    "20",
+    "30",
+    "300"
+   ],
+   "answer": 2,
+   "why": ""
+  },
+  {
+   "q": "What is 15% of 200?",
+   "options": [
+    "15",
+    "30",
+    "35",
+    "300"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "A price rises from 50 to 60. What is the increase?",
+   "options": [
+    "10%",
+    "20%",
+    "60%",
+    "16%"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Rs 2,000 with 15% off costs…",
+   "options": [
+    "Rs 1,500",
+    "Rs 1,700",
+    "Rs 1,850",
+    "Rs 300"
+   ],
+   "answer": 1,
+   "why": ""
+  }
+ ],
+ "summary": [
+  "Per cent means out of 100.",
+  "Number × percentage ÷ 100.",
+  "10%: divide by 10; 5%: half of that.",
+  "Change = (new − old) ÷ old × 100."
+ ],
+ "sources": [
+  {
+   "id": "old:l008:0",
+   "title": "Skills lesson",
+   "url": ""
+  }
+ ],
+ "deeper": "",
+ "examQuestion": "",
+ "glossary": [
+  {
+   "word": "percentage",
+   "urdu": "فیصد",
+   "roman": "",
+   "meaning": "A number out of 100.",
+   "context": ""
+  }
+ ],
+ "disclaimer": "",
+ "updated": ""
+}

@@ -1,0 +1,867 @@
+{
+"schema": 3,
+"game": "rapidfire",
+"section": "all",
+"title": "Cross-Exam Rapid Fire",
+"maxLevel": 10,
+"items": [
+{
+"id": "rf-l001-0",
+"level": 1,
+"prompt": "Where was the Lahore Resolution adopted?",
+"answer": "Lahore",
+"options": [
+"Karachi",
+"Lahore",
+"Delhi",
+"Dhaka"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Lahore Resolution, 1940",
+"section": "css"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "rf-l001-1",
+"level": 2,
+"prompt": "Who presented the resolution?",
+"answer": "A. K. Fazlul Huq",
+"options": [
+"Liaquat Ali Khan",
+"Allama Iqbal",
+"A. K. Fazlul Huq",
+"Choudhary Rahmat Ali"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Lahore Resolution, 1940",
+"section": "css"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "rf-l001-2",
+"level": 3,
+"prompt": "What did the resolution ask for?",
+"answer": "Muslim-majority areas in the North-West and East grouped into independent states",
+"options": [
+"One united India with a strong centre",
+"Muslim-majority areas in the North-West and East grouped into independent states",
+"Separate electorates only",
+"Dominion status for all of India"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Lahore Resolution, 1940",
+"section": "css"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "rf-l001-3",
+"level": 4,
+"prompt": "Did the text of the Lahore Resolution use the word \"Pakistan\"?",
+"answer": "No",
+"options": [
+"Yes",
+"No"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Lahore Resolution, 1940",
+"section": "css"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "rf-l001-4",
+"level": 1,
+"prompt": "Pakistan Day (23 March) remembers the Lahore Resolution and which other event?",
+"answer": "Republic Day in 1956",
+"options": [
+"Independence in 1947",
+"Republic Day in 1956",
+"The 1973 Constitution",
+"The founding of the Muslim League"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Lahore Resolution, 1940",
+"section": "css"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "rf-l002-0",
+"level": 1,
+"prompt": "Where did Allama Iqbal give the address?",
+"answer": "Allahabad",
+"options": [
+"Lahore",
+"Allahabad",
+"Aligarh",
+"Delhi"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Allama Iqbal's Allahabad Address, 1930",
+"section": "css"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "rf-l002-1",
+"level": 2,
+"prompt": "At whose session did he speak?",
+"answer": "All-India Muslim League",
+"options": [
+"Indian National Congress",
+"All-India Muslim League",
+"Khilafat Committee",
+"Unionist Party"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Allama Iqbal's Allahabad Address, 1930",
+"section": "css"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "rf-l002-2",
+"level": 3,
+"prompt": "Which of these was NOT one of the areas he named?",
+"answer": "Bengal",
+"options": [
+"Punjab",
+"Sindh",
+"Bengal",
+"Baluchistan"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Allama Iqbal's Allahabad Address, 1930",
+"section": "css"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "rf-l002-3",
+"level": 4,
+"prompt": "In which year was the address given?",
+"answer": "1930",
+"options": [
+"1930",
+"1933",
+"1940",
+"1947"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Allama Iqbal's Allahabad Address, 1930",
+"section": "css"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "rf-l003-0",
+"level": 1,
+"prompt": "What does a précis keep?",
+"answer": "The main ideas and tone",
+"options": [
+"Every example",
+"The main ideas and tone",
+"The author's exact sentences",
+"Only the title"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "What is a précis?",
+"section": "css"
+},
+"lesson": "l003",
+"source": ""
+},
+{
+"id": "rf-l003-1",
+"level": 2,
+"prompt": "How is a précis different from a paraphrase?",
+"answer": "It is much shorter",
+"options": [
+"It is longer",
+"It is much shorter",
+"It copies the original",
+"There is no difference"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "What is a précis?",
+"section": "css"
+},
+"lesson": "l003",
+"source": ""
+},
+{
+"id": "rf-l003-2",
+"level": 3,
+"prompt": "Which should you usually remove in a précis?",
+"answer": "Repetition and examples",
+"options": [
+"The main idea",
+"Repetition and examples",
+"The author's point of view",
+"The conclusion"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "What is a précis?",
+"section": "css"
+},
+"lesson": "l003",
+"source": ""
+},
+{
+"id": "rf-l003-3",
+"level": 4,
+"prompt": "What is the last step?",
+"answer": "Write a short title",
+"options": [
+"Read the passage",
+"Write a short title",
+"Copy key sentences",
+"Add new ideas"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "What is a précis?",
+"section": "css"
+},
+"lesson": "l003",
+"source": ""
+},
+{
+"id": "rf-l004-0",
+"level": 1,
+"prompt": "Who discovered cells in 1665?",
+"answer": "Robert Hooke",
+"options": [
+"Louis Pasteur",
+"Robert Hooke",
+"Charles Darwin",
+"Isaac Newton"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The cell: the unit of life",
+"section": "css"
+},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "rf-l004-1",
+"level": 2,
+"prompt": "Bacteria are…",
+"answer": "Prokaryotes",
+"options": [
+"Eukaryotes",
+"Prokaryotes",
+"Viruses",
+"Plants"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The cell: the unit of life",
+"section": "css"
+},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "rf-l004-2",
+"level": 3,
+"prompt": "What does the nucleus house?",
+"answer": "Chromosomes",
+"options": [
+"Chromosomes",
+"Water only",
+"Mitochondria",
+"The cell wall"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The cell: the unit of life",
+"section": "css"
+},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "rf-l004-3",
+"level": 4,
+"prompt": "What do mitochondria do?",
+"answer": "Produce energy",
+"options": [
+"Store water",
+"Produce energy",
+"Make the cell wall",
+"Copy chromosomes"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The cell: the unit of life",
+"section": "css"
+},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "rf-l004-4",
+"level": 1,
+"prompt": "Which is part of cell theory?",
+"answer": "All cells come from earlier cells",
+"options": [
+"All cells come from earlier cells",
+"Cells appear from nothing",
+"Only animals have cells",
+"Cells were found in 1947"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The cell: the unit of life",
+"section": "css"
+},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "rf-l005-0",
+"level": 1,
+"prompt": "Where did the first revelation come?",
+"answer": "Cave of Hira",
+"options": [
+"Cave of Thawr",
+"Cave of Hira",
+"Masjid al-Haram",
+"Madinah"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The first revelation",
+"section": "css"
+},
+"lesson": "l005",
+"source": ""
+},
+{
+"id": "rf-l005-1",
+"level": 2,
+"prompt": "Which angel brought it?",
+"answer": "Jibreel (Gabriel)",
+"options": [
+"Mikail",
+"Israfil",
+"Jibreel (Gabriel)",
+"Izrail"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The first revelation",
+"section": "css"
+},
+"lesson": "l005",
+"source": ""
+},
+{
+"id": "rf-l005-2",
+"level": 3,
+"prompt": "Which surah's first verses came first?",
+"answer": "Al-Alaq (96)",
+"options": [
+"Al-Fatiha",
+"Al-Baqarah",
+"Al-Alaq (96)",
+"Al-Ikhlas"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The first revelation",
+"section": "css"
+},
+"lesson": "l005",
+"source": ""
+},
+{
+"id": "rf-l005-3",
+"level": 4,
+"prompt": "What was the first word?",
+"answer": "Read",
+"options": [
+"Pray",
+"Read",
+"Believe",
+"Write"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The first revelation",
+"section": "css"
+},
+"lesson": "l005",
+"source": ""
+},
+{
+"id": "rf-l005-4",
+"level": 1,
+"prompt": "In which year (CE) do Muslims generally date it?",
+"answer": "610",
+"options": [
+"570",
+"610",
+"622",
+"632"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The first revelation",
+"section": "css"
+},
+"lesson": "l005",
+"source": ""
+},
+{
+"id": "rf-l006-0",
+"level": 1,
+"prompt": "How many stories should you pick each day?",
+"answer": "At most three",
+"options": [
+"Every story",
+"At most three",
+"None",
+"Twenty"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "How to follow the news for CSS",
+"section": "css"
+},
+"lesson": "l006",
+"source": ""
+},
+{
+"id": "rf-l006-1",
+"level": 2,
+"prompt": "What must every news note include?",
+"answer": "The date and source",
+"options": [
+"The date and source",
+"A photo",
+"Your opinion only",
+"Nothing"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "How to follow the news for CSS",
+"section": "css"
+},
+"lesson": "l006",
+"source": ""
+},
+{
+"id": "rf-l006-2",
+"level": 3,
+"prompt": "Why read an editorial?",
+"answer": "To learn an argument and spot bias",
+"options": [
+"To copy it into the exam",
+"To learn an argument and spot bias",
+"To find sports scores",
+"It is not useful"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "How to follow the news for CSS",
+"section": "css"
+},
+"lesson": "l006",
+"source": ""
+},
+{
+"id": "rf-l007-0",
+"level": 1,
+"prompt": "Choose the correct verb: \"The list of items ___ on the desk.\"",
+"answer": "is",
+"options": [
+"are",
+"is",
+"were",
+"be"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Subject-verb agreement",
+"section": "css"
+},
+"lesson": "l007",
+"source": ""
+},
+{
+"id": "rf-l007-1",
+"level": 2,
+"prompt": "\"Everyone ___ ready.\"",
+"answer": "is",
+"options": [
+"are",
+"were",
+"is",
+"be"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Subject-verb agreement",
+"section": "css"
+},
+"lesson": "l007",
+"source": ""
+},
+{
+"id": "rf-l007-2",
+"level": 3,
+"prompt": "\"Neither the manager nor the workers ___ present.\"",
+"answer": "were",
+"options": [
+"was",
+"were",
+"is",
+"has"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Subject-verb agreement",
+"section": "css"
+},
+"lesson": "l007",
+"source": ""
+},
+{
+"id": "rf-l007-3",
+"level": 4,
+"prompt": "\"Ali and Sara ___ cousins.\"",
+"answer": "are",
+"options": [
+"is",
+"are",
+"was",
+"has"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Subject-verb agreement",
+"section": "css"
+},
+"lesson": "l007",
+"source": ""
+},
+{
+"id": "rf-l008-0",
+"level": 1,
+"prompt": "What is 20% of 150?",
+"answer": "30",
+"options": [
+"15",
+"20",
+"30",
+"300"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Percentages made easy",
+"section": "css"
+},
+"lesson": "l008",
+"source": ""
+},
+{
+"id": "rf-l008-1",
+"level": 2,
+"prompt": "What is 15% of 200?",
+"answer": "30",
+"options": [
+"15",
+"30",
+"35",
+"300"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Percentages made easy",
+"section": "css"
+},
+"lesson": "l008",
+"source": ""
+},
+{
+"id": "rf-l008-2",
+"level": 3,
+"prompt": "A price rises from 50 to 60. What is the increase?",
+"answer": "20%",
+"options": [
+"10%",
+"20%",
+"60%",
+"16%"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Percentages made easy",
+"section": "css"
+},
+"lesson": "l008",
+"source": ""
+},
+{
+"id": "rf-l008-3",
+"level": 4,
+"prompt": "Rs 2,000 with 15% off costs…",
+"answer": "Rs 1,700",
+"options": [
+"Rs 1,500",
+"Rs 1,700",
+"Rs 1,850",
+"Rs 300"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "Percentages made easy",
+"section": "css"
+},
+"lesson": "l008",
+"source": ""
+},
+{
+"id": "rf-l009-0",
+"level": 1,
+"prompt": "When was the 1956 Constitution enforced?",
+"answer": "23 March 1956",
+"options": [
+"14 August 1956",
+"23 March 1956",
+"29 February 1956",
+"7 October 1958"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Constitution of 1956",
+"section": "css"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "rf-l009-1",
+"level": 2,
+"prompt": "What form of government did it set up?",
+"answer": "Parliamentary",
+"options": [
+"Presidential",
+"Parliamentary",
+"Military",
+"Monarchy"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Constitution of 1956",
+"section": "css"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "rf-l009-2",
+"level": 3,
+"prompt": "How many houses did parliament have?",
+"answer": "One",
+"options": [
+"One",
+"Two",
+"Three",
+"None"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Constitution of 1956",
+"section": "css"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "rf-l009-3",
+"level": 4,
+"prompt": "Who abrogated it in 1958?",
+"answer": "Iskander Mirza",
+"options": [
+"Ayub Khan",
+"Iskander Mirza",
+"Liaquat Ali Khan",
+"Ghulam Muhammad"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Constitution of 1956",
+"section": "css"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "rf-l009-4",
+"level": 1,
+"prompt": "What principle linked East and West Pakistan?",
+"answer": "Parity",
+"options": [
+"Parity",
+"Majority",
+"Monarchy",
+"Separation"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The Constitution of 1956",
+"section": "css"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "rf-l010-0",
+"level": 1,
+"prompt": "What powers the water cycle?",
+"answer": "The Sun",
+"options": [
+"The Moon",
+"The Sun",
+"Wind only",
+"Volcanoes"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The water cycle",
+"section": "css"
+},
+"lesson": "l010",
+"source": ""
+},
+{
+"id": "rf-l010-1",
+"level": 2,
+"prompt": "Vapour cooling into droplets is called…",
+"answer": "Condensation",
+"options": [
+"Evaporation",
+"Condensation",
+"Precipitation",
+"Transpiration"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The water cycle",
+"section": "css"
+},
+"lesson": "l010",
+"source": ""
+},
+{
+"id": "rf-l010-2",
+"level": 3,
+"prompt": "Rain and snow are forms of…",
+"answer": "Precipitation",
+"options": [
+"Precipitation",
+"Evaporation",
+"Infiltration",
+"Condensation"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The water cycle",
+"section": "css"
+},
+"lesson": "l010",
+"source": ""
+},
+{
+"id": "rf-l010-3",
+"level": 4,
+"prompt": "Plants releasing water vapour is…",
+"answer": "Transpiration",
+"options": [
+"Runoff",
+"Transpiration",
+"Condensation",
+"Sublimation"
+],
+"order": [],
+"data": {
+"why": "",
+"title": "The water cycle",
+"section": "css"
+},
+"lesson": "l010",
+"source": ""
+}
+]
+}

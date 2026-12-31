@@ -1,0 +1,253 @@
+{
+"schema": 3,
+"game": "timeline",
+"section": "all",
+"title": "Timeline Weaver",
+"maxLevel": 10,
+"items": [
+{
+"id": "tl-l001-0-3",
+"level": 1,
+"prompt": "Put in order (The Lahore Resolution, 1940)",
+"answer": "",
+"options": [],
+"order": [
+"Choudhary Rahmat Ali proposes the name \"Pakistan\".",
+"The Muslim League adopts the Lahore Resolution in Lahore.",
+"Pakistan becomes an Islamic Republic."
+],
+"data": {
+"dates": [
+"1933",
+"1940",
+"1956"
+]
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "tl-l001-0-4",
+"level": 4,
+"prompt": "Put in order (The Lahore Resolution, 1940)",
+"answer": "",
+"options": [],
+"order": [
+"Choudhary Rahmat Ali proposes the name \"Pakistan\".",
+"The Muslim League adopts the Lahore Resolution in Lahore.",
+"Pakistan becomes an Islamic Republic.",
+"Minar-e-Pakistan is completed at the place where the session was held."
+],
+"data": {
+"dates": [
+"1933",
+"1940",
+"1956",
+"1968"
+]
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "tl-l001-act",
+"level": 1,
+"prompt": "Tap the events from earliest to latest.",
+"answer": "",
+"options": [],
+"order": [
+"The name \"Pakistan\" is proposed",
+"The Lahore Resolution is adopted",
+"Pakistan becomes an Islamic Republic",
+"Minar-e-Pakistan is completed"
+],
+"data": {},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "tl-l002-0-3",
+"level": 1,
+"prompt": "Put in order (Allama Iqbal's Allahabad Address, 1930)",
+"answer": "",
+"options": [],
+"order": [
+"Iqbal's Allahabad Address names the north-western Muslim-majority provinces.",
+"Choudhary Rahmat Ali proposes the name \"Pakistan\".",
+"The Lahore Resolution is adopted."
+],
+"data": {
+"dates": [
+"1930",
+"1933",
+"1940"
+]
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "tl-l002-act",
+"level": 1,
+"prompt": "Tap the events from earliest to latest.",
+"answer": "",
+"options": [],
+"order": [
+"The Allahabad Address",
+"The name \"Pakistan\" is proposed",
+"The Lahore Resolution"
+],
+"data": {},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "tl-l003-act",
+"level": 1,
+"prompt": "Tap the steps of writing a précis in the right order.",
+"answer": "",
+"options": [],
+"order": [
+"Read the passage twice",
+"Find the main idea and key points",
+"Write a rough draft in your own words",
+"Cut extra words and check the length",
+"Add a short title"
+],
+"data": {},
+"lesson": "l003",
+"source": ""
+},
+{
+"id": "tl-l004-act",
+"level": 1,
+"prompt": "Tap from the smallest to the largest.",
+"answer": "",
+"options": [],
+"order": [
+"Chromosome",
+"Nucleus",
+"Cell",
+"Plant"
+],
+"data": {},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "tl-l005-act",
+"level": 1,
+"prompt": "Tap from the largest place to the smallest.",
+"answer": "",
+"options": [],
+"order": [
+"Makkah",
+"Jabal al-Nour",
+"Cave of Hira"
+],
+"data": {},
+"lesson": "l005",
+"source": ""
+},
+{
+"id": "tl-l006-act",
+"level": 1,
+"prompt": "Tap the steps in order.",
+"answer": "",
+"options": [],
+"order": [
+"Read one national and one international source",
+"Pick at most three stories",
+"Write what happened and why it matters",
+"Note the date and source"
+],
+"data": {},
+"lesson": "l006",
+"source": ""
+},
+{
+"id": "tl-l007-act",
+"level": 1,
+"prompt": "Tap the words to build: \"Each of the students has a book.\"",
+"answer": "",
+"options": [],
+"order": [
+"Each",
+"of the students",
+"has",
+"a book."
+],
+"data": {},
+"lesson": "l007",
+"source": ""
+},
+{
+"id": "tl-l008-act",
+"level": 1,
+"prompt": "Tap from the smallest value to the largest.",
+"answer": "",
+"options": [],
+"order": [
+"5% of 100",
+"10% of 100",
+"25% of 100",
+"50% of 100"
+],
+"data": {},
+"lesson": "l008",
+"source": ""
+},
+{
+"id": "tl-l009-0-3",
+"level": 1,
+"prompt": "Put in order (The Constitution of 1956)",
+"answer": "",
+"options": [],
+"order": [
+"Constituent Assembly adopts the constitution.",
+"The constitution comes into force.",
+"Iskander Mirza abrogates it and imposes martial law."
+],
+"data": {
+"dates": [
+"29 Feb 1956",
+"23 Mar 1956",
+"7 Oct 1958"
+]
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "tl-l009-act",
+"level": 1,
+"prompt": "Tap from earliest to latest.",
+"answer": "",
+"options": [],
+"order": [
+"Constitution adopted",
+"Constitution enforced",
+"Constitution abrogated"
+],
+"data": {},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "tl-l010-act",
+"level": 1,
+"prompt": "Tap the steps in order, starting from water in the sea.",
+"answer": "",
+"options": [],
+"order": [
+"Evaporation",
+"Condensation",
+"Precipitation",
+"Runoff to rivers and the sea"
+],
+"data": {},
+"lesson": "l010",
+"source": ""
+}
+]
+}

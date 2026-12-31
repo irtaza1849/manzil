@@ -1,0 +1,319 @@
+import json
+import os
+import re
+from pathlib import Path
+
+import pytest
+from pydantic import ValidationError
+
+from conftest import SOURCE_TEXT, FakeAI, good_draft
+from manzil_studio import colregs, keys
+from manzil_studio.catalog import default_catalog, seed_v3
+from manzil_studio.gemini import Gemini, KeyProblem, QuotaWait
+from manzil_studio.ingest import add_text, chunk_text
+from manzil_studio.packs import compile_all
+from manzil_studio.publisher import build_manifest
+from manzil_studio.schemas import Catalog, Lesson, Manifest
+from manzil_studio.store import Store
+
+SCRATCH = os.environ.get("MANZIL_TEST_SOURCES", "")   # folder with navrules.pdf and unclos.pdf, optional
+
+
+# ---------------------------------------------------------------- queue: resume after crash
+def test_resume_after_crash_keeps_checkpoint(home):
+    s1 = Store(home / "q.db")
+    s1.enqueue("draft_lesson", "draft:x", {"lesson": "x"})
+    job = s1.claim()
+    s1.checkpoint(job["id"], {"chunks_ids": ["a#0"]})
+    s1.db.close()                                   # power cut while running
+    s2 = Store(home / "q.db")
+    assert s2.recover() == 1
+    again = s2.claim()
+    assert again["key"] == "draft:x"
+    assert again["checkpoint"] == {"chunks_ids": ["a#0"]}
+    assert again["attempts"] == 1                   # the crash did not use up a try
+    s2.close()
+
+
+def test_enqueue_is_idempotent_and_priority_ordered(store):
+    assert store.enqueue("draft_lesson", "a", priority=5)
+    assert not store.enqueue("draft_lesson", "a", priority=1)
+    store.enqueue("draft_lesson", "b", priority=1)
+    store.enqueue("draft_lesson", "later", priority=0, delay=3600)
+    assert store.claim()["key"] == "b"
+    assert store.claim()["key"] == "a"
+    assert store.claim() is None
+
+
+# ---------------------------------------------------------------- quota and backoff
+def test_quota_waits_per_minute_then_stops_for_the_day(store):
+    slept = []
+    ok = lambda u, b, h: (200, {"candidates": [{"content": {"parts": [{"text": "{}"}]}}]})
+    g = Gemini("k" * 30, "m", store, rpm=2, rpd=3, transport=ok, sleep=slept.append)
+    g.ask("a"); g.ask("b")
+    g.ask("c")                                       # third call in a minute must wait
+    assert slept and 0 < slept[0] <= 60
+    with pytest.raises(QuotaWait):
+        g.ask("d")                                   # daily cap of 3 reached
+
+
+def test_backoff_on_429_and_key_error(store):
+    seq = [(429, {"error": {"message": "slow down", "details": [{"retryDelay": "2s"}]}}),
+           (503, {"error": {"message": "busy"}}),
+           (200, {"candidates": [{"content": {"parts": [{"text": "{\"a\":1}"}]}}]})]
+    slept = []
+    g = Gemini("k" * 30, "m", store, rpm=50, rpd=50, transport=lambda *a: seq.pop(0), sleep=slept.append)
+    assert g.ask_json("x") == {"a": 1}
+    assert len(slept) == 2 and slept[0] >= 2
+    bad = Gemini("k" * 30, "m", store, transport=lambda *a: (400, {"error": {"message": "API key not valid"}}),
+                 sleep=lambda s: None)
+    with pytest.raises(KeyProblem):
+        bad.ask("x")
+    with pytest.raises(KeyProblem):
+        Gemini("", "m", store).ask("x")
+
+
+# ---------------------------------------------------------------- pipeline and critic
+def _worker(settings, store, fake):
+    from manzil_studio.worker import Worker
+    return Worker(settings, store, gemini_factory=lambda: Gemini("k" * 30, "m", store, 60, 1000,
+                                                                transport=fake, sleep=lambda s: None))
+
+
+def _prepare(settings, store):
+    cid = add_text(store, "manual", "t", "COLREGs text", SOURCE_TEXT, "ror")
+    chunk = store.sources("ror")[0]["id"] + "#0"
+    store.db.execute("UPDATE kv SET v=v")          # no-op, keeps sqlite happy on Windows
+    return cid, chunk
+
+
+def _run(w, n=20):
+    for _ in range(n):
+        if not w.run_once():
+            break
+
+
+def test_lesson_that_passes_is_published(settings, store, monkeypatch):
+    monkeypatch.setattr("manzil_studio.ingest.wiki_search", lambda *a, **k: [])
+    _, chunk = _prepare(settings, store)
+    fake = FakeAI(chunk, verdicts=[True])
+    w = _worker(settings, store, fake)
+    store.enqueue("syllabus_plan", "plan:ror:basic", {"subject": "ror", "level": "basic"})
+    store.db.execute("UPDATE jobs SET not_before=0")
+    monkeypatch.setattr("manzil_studio.publisher.publish", lambda s, log=None: "published (test)")
+    _run(w)
+    lid = store.plan("ror")[0]["lesson"]
+    f = Path(settings.repo) / "content" / "v3" / "lessons" / f"{lid}.json"
+    assert f.is_file()
+    lesson = Lesson.model_validate(json.loads(f.read_text("utf-8")))
+    assert lesson.disclaimer.startswith("For study only")
+    assert lesson.sources[0].title == "COLREGs text"
+    cat = json.loads((Path(settings.repo) / "content" / "v3" / "catalog.json").read_text("utf-8"))
+    ror = next(s for s in cat["subjects"] if s["id"] == "ror")
+    assert lid in ror["modules"][0]["lessons"]
+    assert (Path(settings.repo) / "content" / "v3" / "packs" / "nightwatch.json").is_file()
+
+
+def test_lesson_that_keeps_failing_is_quarantined_not_published(settings, store, home, monkeypatch):
+    monkeypatch.setattr("manzil_studio.ingest.wiki_search", lambda *a, **k: [])
+    _, chunk = _prepare(settings, store)
+    settings.max_rewrites = 2
+    fake = FakeAI(chunk, verdicts=[False, False, False])
+    w = _worker(settings, store, fake)
+    store.enqueue("syllabus_plan", "plan:ror:basic", {"subject": "ror", "level": "basic"})
+    _run(w, 30)
+    lid = store.plan("ror")[0]["lesson"]
+    assert not (Path(settings.repo) / "content" / "v3" / "lessons" / f"{lid}.json").exists()
+    assert (home / "quarantine" / f"{lid}.json").is_file()
+    assert store.plan_row(lid)["state"] == "quarantined"
+    assert sum("write one" in c for c in fake.calls) == 3          # first draft + 2 rewrites
+
+
+def test_mechanical_check_catches_invented_year_and_past_paper(settings, store):
+    from manzil_studio.pipeline import Pipeline
+    _, chunk = _prepare(settings, store)
+    p = Pipeline(settings, store, None)
+    row = {"lesson": "ror-b001", "subject": "ror", "module": "ror-b-m01", "module_title": "M", "level": "basic",
+           "title": "T", "brief": "", "ord": 1}
+    store.plan_lessons([row])
+    good = p.build_lesson(row, good_draft(chunk), [chunk])
+    assert p.mechanical_check(good, [chunk]) == []
+    bad = p.build_lesson(row, good_draft(chunk, year="1959"), [chunk])
+    assert any("1959" in x for x in p.mechanical_check(bad, [chunk]))
+    d = good_draft(chunk)
+    d["examQuestion"] = "This came in CSS 2019."
+    assert any("past paper" in x for x in p.mechanical_check(p.build_lesson(row, d, [chunk]), [chunk]))
+    d = good_draft(chunk)
+    d["sources"] = [{"id": "made-up#1"}]
+    assert any("source" in x.lower() for x in p.mechanical_check(p.build_lesson(row, d, [chunk]), [chunk]))
+
+
+# ---------------------------------------------------------------- manifest deltas
+def test_delta_manifest(tmp_path):
+    v3 = tmp_path / "v3"
+    (v3 / "lessons").mkdir(parents=True)
+    (v3 / "catalog.json").write_text("{}")
+    (v3 / "lessons" / "a.json").write_text("{\"a\":1}")
+    m1, ch = build_manifest(v3, "t1")
+    assert ch and m1["version"] == 1 and sorted(m1["changed"]) == ["catalog.json", "lessons/a.json"]
+    m1b, ch = build_manifest(v3, "t2")
+    assert not ch and m1b["version"] == 1
+    (v3 / "lessons" / "a.json").write_text("{\"a\":2}")
+    (v3 / "lessons" / "b.json").write_text("{}")
+    m2, _ = build_manifest(v3, "t3")
+    assert m2["version"] == 2 and m2["changed"] == ["lessons/a.json", "lessons/b.json"] and m2["removed"] == []
+    (v3 / "lessons" / "b.json").unlink()
+    m3, _ = build_manifest(v3, "t4")
+    assert m3["removed"] == ["lessons/b.json"] and m3["changed"] == []
+    Manifest.model_validate(m3)
+    with pytest.raises(ValidationError):
+        Manifest.model_validate({**m3, "files": [{"path": "../evil", "sha256": "0" * 64, "size": 1}]})
+
+
+# ---------------------------------------------------------------- schemas and catalog
+def test_default_catalog_has_navy_and_css():
+    cat = Catalog.model_validate(default_catalog())
+    navy = [s for s in cat.subjects if s.section == "navy"]
+    assert len(navy) == 11
+    assert min(navy, key=lambda s: s.priority).id == "ror"
+    assert sorted(navy, key=lambda s: s.priority)[1].id == "indian-orbit"
+    kinds = {c.kind for c in cat.courses if c.section == "navy"}
+    assert kinds == {"fixed", "revision", "cycle", "ladder"}
+
+
+def test_old_lessons_convert_and_validate(repo):
+    notes = seed_v3(repo / "content")
+    assert sum("converted" in n for n in notes) == 10
+    l1 = json.loads((repo / "content" / "v3" / "lessons" / "l001.json").read_text("utf-8"))
+    Lesson.model_validate(l1)
+    assert l1["visual"]["figures"][0]["kind"] == "timeline" and l1["visual"]["figures"][0]["spec"]["items"][0]["date"]
+
+
+def test_lesson_rejects_bad_quiz():
+    d = {**good_draft("x#0"), "schema": 3, "id": "a-b001", "subject": "ror", "module": "m-1", "level": "basic",
+         "sources": [{"id": "x#0", "title": "t"}]}
+    Lesson.model_validate(d)
+    d["quiz"][0]["answer"] = 9
+    with pytest.raises(ValidationError):
+        Lesson.model_validate(d)
+
+
+# ---------------------------------------------------------------- packs
+def test_packs_compile_and_are_deterministic(repo):
+    seed_v3(repo / "content")
+    v3 = repo / "content" / "v3"
+    compile_all(v3)
+    first = {p.name: p.read_text("utf-8") for p in (v3 / "packs").glob("*.json")}
+    assert len(first) == 12
+    compile_all(v3)
+    assert first == {p.name: p.read_text("utf-8") for p in (v3 / "packs").glob("*.json")}
+    nm = json.loads(first["navmath.json"])
+    for it in nm["items"]:
+        m = re.match(r"A ship makes (\d+) knots for (\d+) minutes", it["prompt"])
+        if m:
+            assert abs(float(it["answer"]) - int(m[1]) * int(m[2]) / 60) < 0.06
+    nw = json.loads(first["nightwatch.json"])
+    assert all(it["answer"] in it["options"] for it in nw["items"])
+    assert {i["level"] for i in nm["items"]} == set(range(1, 11))
+
+
+# ---------------------------------------------------------------- COLREGs table
+def test_colregs_arcs_match_rule_21():
+    def width(arc):
+        a, b = colregs.ARCS[arc]
+        return (b - a) % 360 or 360
+    assert width("masthead") == 225 and width("starboard") == 112.5 and width("port") == 112.5
+    assert width("stern") == 135 and width("towing") == 135 and width("all") == 360
+    pdv = colregs.vessel("power-under50")
+    assert colregs.describe(colregs.visible(pdv, 0)) == "white, red, green"
+    assert colregs.describe(colregs.visible(pdv, 180)) == "white"
+    assert [l["colour"] for l in colregs.visible(pdv, 90)] == ["white", "green"]
+    assert [l["colour"] for l in colregs.visible(pdv, 270)] == ["white", "red"]
+    assert colregs.describe(colregs.visible(colregs.vessel("nuc-stopped"), 123)) == "red, red"
+
+
+@pytest.mark.skipif(not SCRATCH, reason="set MANZIL_TEST_SOURCES to check against the official texts")
+def test_rules_and_unclos_against_official_text():
+    from manzil_studio.ingest import read_pdf
+    rules = re.sub(r"\s+", " ", read_pdf((Path(SCRATCH) / "navrules.pdf").read_bytes()))
+    for phrase in ("225 degrees", "112.5 degrees", "135 degrees", "22.5 degrees abaft the beam",
+                   "two all-round red lights in a vertical line", "three all-round red lights in a vertical line",
+                   "exceeds 200 meters", "a cylinder", "three balls in a vertical line",
+                   "two cones with their apexes together", "one short blast", "two short blasts", "three short blasts",
+                   "at least five short and rapid blasts", "one prolonged followed by two short blasts", "four short blasts", "three separate and distinct strokes on the bell"):
+        assert phrase.lower() in rules.lower(), phrase
+    if not (Path(SCRATCH) / "unclos.pdf").is_file():
+        return
+    unclos = re.sub(r"\s+", " ", read_pdf((Path(SCRATCH) / "unclos.pdf").read_bytes()))
+    for art, words in (("Article 3", "12 nautical miles"), ("Article 33", "24 nautical miles"),
+                       ("Article 57", "200 nautical miles"), ("Article 101", "Definition of piracy"),
+                       ("Article 17", "Right of innocent passage"), ("Article 38", "Right of transit passage"),
+                       ("Article 87", "Freedom of the high seas"), ("Article 76", "Definition of the continental shelf")):
+        i = unclos.find(art + " ")
+        found = False
+        while i != -1:
+            if words.lower() in unclos[i:i + 700].lower():
+                found = True
+                break
+            i = unclos.find(art + " ", i + 1)
+        assert found, art
+
+
+# ---------------------------------------------------------------- key, ingest, server security
+def test_key_saved_hint_and_qr():
+    with pytest.raises(ValueError):
+        keys.save("not a key")
+    keys.save("  AQ.ABCDEFGHIJKLMNOPQRSTUVWXYZ123456  ")
+    assert keys.get() == "AQ.ABCDEFGHIJKLMNOPQRSTUVWXYZ123456"
+    assert keys.hint() == "•••• 3456"
+    assert keys.qr_payload("gemini-x") == "MANZILKEY1:AQ.ABCDEFGHIJKLMNOPQRSTUVWXYZ123456|gemini-x"
+    assert keys.qr_png("m")[:4] == b"\x89PNG"
+    keys.forget()
+    assert not keys.has()
+
+
+def test_chunking_and_docx(tmp_path, store):
+    import docx
+    text = "\n\n".join(f"Paragraph {i}. " + "Sea words here. " * 40 for i in range(6))
+    chunks = chunk_text(text)
+    assert all(len(c) <= 1500 for c in chunks) and len(chunks) >= 3
+    p = tmp_path / "book.docx"
+    d = docx.Document()
+    for i in range(5):
+        d.add_paragraph(f"Chapter {i}: the monsoon brings rain to Pakistan in summer. " * 6)
+    d.save(p)
+    from manzil_studio.ingest import add_file
+    sid = add_file(store, str(p), "meteorology")
+    assert store.search("monsoon rain", "meteorology")[0]["source"] == sid
+
+
+def test_panel_needs_token_and_local_host(settings, store):
+    from fastapi.testclient import TestClient
+    from manzil_studio.server import create_app
+    from manzil_studio.worker import Worker
+    w = Worker(settings, store, gemini_factory=lambda: Gemini("", "m", store))
+    c = TestClient(create_app(w), base_url="http://127.0.0.1")
+    assert c.get("/api/state").status_code == 401
+    assert c.get("/api/state", headers={"X-Manzil-Token": "wrong"}).status_code == 401
+    h = {"X-Manzil-Token": settings.token}
+    assert c.get("/api/state", headers=h).status_code == 200
+    evil = TestClient(create_app(w), base_url="http://evil.example")
+    assert evil.get("/api/state", headers=h).status_code == 403
+    r = c.post("/api/key", json={"key": "AQ.ABCDEFGHIJKLMNOPQRSTUVWXYZ987654"}, headers=h)
+    assert r.status_code == 200 and "Key saved" in r.json()["message"]
+    assert "987654" not in json.dumps(c.get("/api/state", headers=h).json()).replace("•••• 7654", "")
+    assert c.get("/api/key/qr", headers=h).content[:4] == b"\x89PNG"
+    r = c.post("/api/subject", json={"section": "navy", "title": "Naval Gunnery", "levels": ["basic"]}, headers=h)
+    assert r.json()["ok"] and store.job("src:naval-gunnery")
+    cat = c.get("/api/catalog", headers=h).json()["catalog"]
+    cat["subjects"][0]["section"] = "nowhere"
+    assert c.post("/api/catalog", json=cat, headers=h).status_code == 400
+
+
+def test_catalog_file_has_every_field(repo):
+    seed_v3(repo / "content")
+    cat = json.loads((repo / "content" / "v3" / "catalog.json").read_text("utf-8"))
+    for s in cat["subjects"]:
+        assert {"enabled", "priority", "modules", "disclaimer"} <= s.keys()
+    for c in cat["courses"]:
+        assert {"subjects", "levels", "plan", "writingEvery"} <= c.keys()

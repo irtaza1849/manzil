@@ -1,0 +1,202 @@
+{
+ "schema": 3,
+ "id": "l001",
+ "subject": "pakistan-affairs",
+ "module": "pakistan-affairs-basics",
+ "level": "basic",
+ "title": "The Lahore Resolution, 1940",
+ "minutes": 7,
+ "goal": "By the end of this lesson you can explain what the Lahore Resolution asked for, who presented it, and why 23 March matters in Pakistan.",
+ "recall": [
+  {
+   "prompt": "Before we start: which political party led the demand for a separate Muslim homeland in British India?",
+   "answer": "The All-India Muslim League."
+  }
+ ],
+ "idea": "In March 1940 the All-India Muslim League met in Lahore for a three-day session (22 to 24 March). There it adopted a resolution asking that the areas where Muslims were a majority, in the North-Western and Eastern zones of India, be grouped into \"Independent States\". Their units would be autonomous and sovereign.\n\nThe resolution was presented by A. K. Fazlul Huq, the head of the government of Bengal at the time. It became the political foundation of the Pakistan movement.",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "timeline",
+    "caption": "See it on a timeline",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "items": [
+      {
+       "date": "1933",
+       "text": "Choudhary Rahmat Ali proposes the name \"Pakistan\"."
+      },
+      {
+       "date": "1940",
+       "text": "The Muslim League adopts the Lahore Resolution in Lahore."
+      },
+      {
+       "date": "1956",
+       "text": "Pakistan becomes an Islamic Republic."
+      },
+      {
+       "date": "1968",
+       "text": "Minar-e-Pakistan is completed at the place where the session was held."
+      }
+     ]
+    }
+   },
+   {
+    "kind": "table",
+    "caption": "Key points",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "rows": [
+      [
+       "Muslim League session in Lahore, 22 to 24 March 1940."
+      ],
+      [
+       "Presented by A. K. Fazlul Huq of Bengal."
+      ],
+      [
+       "Asked for Muslim-majority areas in the North-West and East to form \"Independent States\"."
+      ],
+      [
+       "The word \"Pakistan\" is not in the text."
+      ],
+      [
+       "23 March, Pakistan Day, remembers 1940 and 1956."
+      ],
+      [
+       "Minar-e-Pakistan (1960 to 1968) stands at the site."
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "order",
+  "prompt": "Tap the events from earliest to latest.",
+  "items": [
+   "The name \"Pakistan\" is proposed",
+   "The Lahore Resolution is adopted",
+   "Pakistan becomes an Islamic Republic",
+   "Minar-e-Pakistan is completed"
+  ],
+  "pairs": [],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "If you visit Greater Iqbal Park in Lahore (called Minto Park in 1940), you will see Minar-e-Pakistan. It stands where the 1940 session was held. It was built from 1960 to 1968 and designed by the architect Nasreddin Murat-Khan.\n\nEvery year on 23 March, Pakistan Day, the country remembers both the Lahore Resolution of 1940 and Republic Day of 1956.",
+ "quiz": [
+  {
+   "q": "Where was the Lahore Resolution adopted?",
+   "options": [
+    "Karachi",
+    "Lahore",
+    "Delhi",
+    "Dhaka"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Who presented the resolution?",
+   "options": [
+    "Liaquat Ali Khan",
+    "Allama Iqbal",
+    "A. K. Fazlul Huq",
+    "Choudhary Rahmat Ali"
+   ],
+   "answer": 2,
+   "why": ""
+  },
+  {
+   "q": "What did the resolution ask for?",
+   "options": [
+    "One united India with a strong centre",
+    "Muslim-majority areas in the North-West and East grouped into independent states",
+    "Separate electorates only",
+    "Dominion status for all of India"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Did the text of the Lahore Resolution use the word \"Pakistan\"?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1,
+   "why": ""
+  },
+  {
+   "q": "Pakistan Day (23 March) remembers the Lahore Resolution and which other event?",
+   "options": [
+    "Independence in 1947",
+    "Republic Day in 1956",
+    "The 1973 Constitution",
+    "The founding of the Muslim League"
+   ],
+   "answer": 1,
+   "why": ""
+  }
+ ],
+ "summary": [
+  "Muslim League session in Lahore, 22 to 24 March 1940.",
+  "Presented by A. K. Fazlul Huq of Bengal.",
+  "Asked for Muslim-majority areas in the North-West and East to form \"Independent States\".",
+  "The word \"Pakistan\" is not in the text.",
+  "23 March, Pakistan Day, remembers 1940 and 1956.",
+  "Minar-e-Pakistan (1960 to 1968) stands at the site."
+ ],
+ "sources": [
+  {
+   "id": "old:l001:0",
+   "title": "Lahore Resolution (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Lahore_Resolution"
+  },
+  {
+   "id": "old:l001:1",
+   "title": "Minar-e-Pakistan (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Minar-e-Pakistan"
+  },
+  {
+   "id": "old:l001:2",
+   "title": "Needs review: adoption date",
+   "url": ""
+  }
+ ],
+ "deeper": "Notice that the resolution says \"Independent States\", in the plural. Read the full text (linked in Sources) and think about what the plural might mean. Then compare it with what happened in 1947.",
+ "examQuestion": "Discuss the significance of the Lahore Resolution in the struggle for Pakistan. (CSS-style practice question.)",
+ "glossary": [
+  {
+   "word": "resolution",
+   "urdu": "قرارداد",
+   "roman": "",
+   "meaning": "A formal decision agreed at a meeting.",
+   "context": ""
+  },
+  {
+   "word": "sovereign",
+   "urdu": "خودمختار",
+   "roman": "",
+   "meaning": "Fully independent, ruling itself.",
+   "context": ""
+  },
+  {
+   "word": "majority",
+   "urdu": "اکثریت",
+   "roman": "",
+   "meaning": "The larger part of a group.",
+   "context": ""
+  }
+ ],
+ "disclaimer": "",
+ "updated": ""
+}

@@ -1,6 +1,6 @@
 ; Manzil Studio installer (Inno Setup 7). Build with build.ps1.
 #define AppName "Manzil Studio"
-#define AppVersion "1.0.0"
+#define AppVersion "2.0.0"
 
 [Setup]
 AppId={{6F2B7C1E-4E8A-4C1B-9D57-6A1E5C0B3F21}
@@ -25,6 +25,7 @@ DisableProgramGroupPage=yes
 
 [Tasks]
 Name: "desktopicon"; Description: "Create a desktop shortcut"; GroupDescription: "Shortcuts:"
+Name: "startup"; Description: "Start with Windows and work in the background (recommended)"; GroupDescription: "Background work:"
 
 [Files]
 Source: "dist\ManzilStudio\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
@@ -33,6 +34,12 @@ Source: "dist\ManzilStudio\*"; DestDir: "{app}"; Flags: ignoreversion recursesub
 Name: "{group}\Manzil Studio"; Filename: "{app}\ManzilStudio.exe"
 Name: "{group}\Uninstall Manzil Studio"; Filename: "{uninstallexe}"
 Name: "{autodesktop}\Manzil Studio"; Filename: "{app}\ManzilStudio.exe"; Tasks: desktopicon
+
+[Registry]
+Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: string; ValueName: "ManzilStudio"; ValueData: """{app}\ManzilStudio.exe"" --background"; Flags: uninsdeletevalue; Tasks: startup
+
+[UninstallRun]
+Filename: "{cmd}"; Parameters: "/C taskkill /IM ManzilStudio.exe /F"; Flags: runhidden; RunOnceId: "StopStudio"
 
 [Run]
 Filename: "{app}\ManzilStudio.exe"; Description: "Open Manzil Studio now"; Flags: nowait postinstall skipifsilent

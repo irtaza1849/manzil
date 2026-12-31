@@ -1,0 +1,3184 @@
+{
+"schema": 3,
+"game": "nightwatch",
+"section": "navy",
+"title": "Bridge Lights Night-Watch",
+"maxLevel": 10,
+"items": [
+{
+"id": "nw-power-under50-20",
+"level": 9,
+"prompt": "At night you see: white, green. What is it, and which side of it do you see?",
+"answer": "Power-driven vessel under 50 m, underway",
+"options": [
+"Power-driven vessel under 50 m, underway",
+"Vessel engaged in trawling, making way",
+"Vessel aground",
+"Dredging vessel with an obstruction on one side"
+],
+"order": [],
+"data": {
+"vessel": "power-under50",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Power-driven vessel under 50 m, underway",
+"Power-driven vessel under 12 m (may show)",
+"Sailing vessel also using engine (by day)"
+],
+"rule": "23(a)"
+},
+"lesson": "",
+"source": "COLREGs 23(a)"
+},
+{
+"id": "nw-power-over50-20",
+"level": 7,
+"prompt": "At night you see: white, white, green. What is it, and which side of it do you see?",
+"answer": "Power-driven vessel 50 m or more, underway",
+"options": [
+"Vessel engaged in fishing other than trawling, making way",
+"Vessel at anchor, 50 m or more",
+"Sailing vessel under 20 m with tricolour lantern",
+"Power-driven vessel 50 m or more, underway"
+],
+"order": [],
+"data": {
+"vessel": "power-over50",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Power-driven vessel 50 m or more, underway",
+"Power-driven vessel towing, tow 200 m or less"
+],
+"rule": "23(a)"
+},
+"lesson": "",
+"source": "COLREGs 23(a)"
+},
+{
+"id": "nw-power-under12-20",
+"level": 9,
+"prompt": "At night you see: white, green. What is it, and which side of it do you see?",
+"answer": "Power-driven vessel under 12 m (may show)",
+"options": [
+"Power-driven vessel under 12 m (may show)",
+"Vessel not under command, not making way",
+"Vessel not under command, making way",
+"Pilot vessel on duty, underway"
+],
+"order": [],
+"data": {
+"vessel": "power-under12",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Power-driven vessel under 50 m, underway",
+"Power-driven vessel under 12 m (may show)",
+"Sailing vessel also using engine (by day)"
+],
+"rule": "23(d)(i)"
+},
+"lesson": "",
+"source": "COLREGs 23(d)(i)"
+},
+{
+"id": "nw-air-cushion-0",
+"level": 3,
+"prompt": "At night you see: flashing yellow, white, red, green. What is it, and which side of it do you see?",
+"answer": "Air-cushion vessel in non-displacement mode",
+"options": [
+"Power-driven vessel towing, tow 200 m or less",
+"Air-cushion vessel in non-displacement mode",
+"Vessel not under command, not making way",
+"Power-driven vessel towing, tow over 200 m"
+],
+"order": [],
+"data": {
+"vessel": "air-cushion",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Air-cushion vessel in non-displacement mode"
+],
+"rule": "23(b)"
+},
+"lesson": "",
+"source": "COLREGs 23(b)"
+},
+{
+"id": "nw-air-cushion-45",
+"level": 5,
+"prompt": "At night you see: flashing yellow, white, green. What is it, and which side of it do you see?",
+"answer": "Air-cushion vessel in non-displacement mode",
+"options": [
+"Pilot vessel on duty, underway",
+"Power-driven vessel under 50 m, underway",
+"Air-cushion vessel in non-displacement mode",
+"Vessel engaged in mine clearance"
+],
+"order": [],
+"data": {
+"vessel": "air-cushion",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Air-cushion vessel in non-displacement mode"
+],
+"rule": "23(b)"
+},
+"lesson": "",
+"source": "COLREGs 23(b)"
+},
+{
+"id": "nw-air-cushion-90",
+"level": 5,
+"prompt": "At night you see: flashing yellow, white, green. What is it, and which side of it do you see?",
+"answer": "Air-cushion vessel in non-displacement mode",
+"options": [
+"Air-cushion vessel in non-displacement mode",
+"Power-driven vessel towing, tow over 200 m",
+"Power-driven vessel 50 m or more, underway",
+"Power-driven vessel under 12 m (may show)"
+],
+"order": [],
+"data": {
+"vessel": "air-cushion",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Air-cushion vessel in non-displacement mode"
+],
+"rule": "23(b)"
+},
+"lesson": "",
+"source": "COLREGs 23(b)"
+},
+{
+"id": "nw-air-cushion-180",
+"level": 6,
+"prompt": "At night you see: flashing yellow, white. What is it, and which side of it do you see?",
+"answer": "Air-cushion vessel in non-displacement mode",
+"options": [
+"Air-cushion vessel in non-displacement mode",
+"Sailing vessel with optional red over green",
+"Vessel not under command, not making way",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "air-cushion",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Air-cushion vessel in non-displacement mode"
+],
+"rule": "23(b)"
+},
+"lesson": "",
+"source": "COLREGs 23(b)"
+},
+{
+"id": "nw-air-cushion-270",
+"level": 4,
+"prompt": "At night you see: flashing yellow, white, red. What is it, and which side of it do you see?",
+"answer": "Air-cushion vessel in non-displacement mode",
+"options": [
+"Air-cushion vessel in non-displacement mode",
+"Sailing vessel with optional red over green",
+"Vessel at anchor, 50 m or more",
+"Power-driven vessel 50 m or more, underway"
+],
+"order": [],
+"data": {
+"vessel": "air-cushion",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Air-cushion vessel in non-displacement mode"
+],
+"rule": "23(b)"
+},
+"lesson": "",
+"source": "COLREGs 23(b)"
+},
+{
+"id": "nw-air-cushion-135",
+"level": 8,
+"prompt": "At night you see: flashing yellow, white. What is it, and which side of it do you see?",
+"answer": "Air-cushion vessel in non-displacement mode",
+"options": [
+"Dredging vessel with an obstruction on one side",
+"Air-cushion vessel in non-displacement mode",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel engaged in trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "air-cushion",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Air-cushion vessel in non-displacement mode"
+],
+"rule": "23(b)"
+},
+"lesson": "",
+"source": "COLREGs 23(b)"
+},
+{
+"id": "nw-air-cushion-315",
+"level": 5,
+"prompt": "At night you see: flashing yellow, white, red. What is it, and which side of it do you see?",
+"answer": "Air-cushion vessel in non-displacement mode",
+"options": [
+"Sailing vessel underway",
+"Vessel engaged in fishing other than trawling, making way",
+"Vessel at anchor, under 50 m",
+"Air-cushion vessel in non-displacement mode"
+],
+"order": [],
+"data": {
+"vessel": "air-cushion",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Air-cushion vessel in non-displacement mode"
+],
+"rule": "23(b)"
+},
+"lesson": "",
+"source": "COLREGs 23(b)"
+},
+{
+"id": "nw-air-cushion-20",
+"level": 9,
+"prompt": "At night you see: flashing yellow, white, green. What is it, and which side of it do you see?",
+"answer": "Air-cushion vessel in non-displacement mode",
+"options": [
+"Vessel engaged in mine clearance",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Air-cushion vessel in non-displacement mode",
+"Power-driven vessel towing, tow 200 m or less"
+],
+"order": [],
+"data": {
+"vessel": "air-cushion",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Air-cushion vessel in non-displacement mode"
+],
+"rule": "23(b)"
+},
+"lesson": "",
+"source": "COLREGs 23(b)"
+},
+{
+"id": "nw-sailing-20",
+"level": 10,
+"prompt": "At night you see: green. What is it, and which side of it do you see?",
+"answer": "Sailing vessel underway",
+"options": [
+"Sailing vessel with optional red over green",
+"Vessel not under command, making way",
+"Sailing vessel underway",
+"Vessel engaged in mine clearance"
+],
+"order": [],
+"data": {
+"vessel": "sailing",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Sailing vessel underway",
+"Sailing vessel under 20 m with tricolour lantern"
+],
+"rule": "25(a)"
+},
+"lesson": "",
+"source": "COLREGs 25(a)"
+},
+{
+"id": "nw-sailing-optional-0",
+"level": 1,
+"prompt": "At night you see: red, green, red, green. What is it, and which side of it do you see?",
+"answer": "Sailing vessel with optional red over green",
+"options": [
+"Power-driven vessel towing, tow 200 m or less",
+"Pilot vessel on duty, underway",
+"Sailing vessel with optional red over green",
+"Vessel engaged in fishing other than trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "sailing-optional",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Sailing vessel with optional red over green"
+],
+"rule": "25(c)"
+},
+"lesson": "",
+"source": "COLREGs 25(c)"
+},
+{
+"id": "nw-sailing-optional-45",
+"level": 3,
+"prompt": "At night you see: red, green, green. What is it, and which side of it do you see?",
+"answer": "Sailing vessel with optional red over green",
+"options": [
+"Power-driven vessel towing, tow over 200 m",
+"Sailing vessel with optional red over green",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel at anchor, 50 m or more"
+],
+"order": [],
+"data": {
+"vessel": "sailing-optional",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Sailing vessel with optional red over green"
+],
+"rule": "25(c)"
+},
+"lesson": "",
+"source": "COLREGs 25(c)"
+},
+{
+"id": "nw-sailing-optional-90",
+"level": 3,
+"prompt": "At night you see: red, green, green. What is it, and which side of it do you see?",
+"answer": "Sailing vessel with optional red over green",
+"options": [
+"Sailing vessel with optional red over green",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel engaged in trawling, making way",
+"Sailing vessel under 20 m with tricolour lantern"
+],
+"order": [],
+"data": {
+"vessel": "sailing-optional",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Sailing vessel with optional red over green"
+],
+"rule": "25(c)"
+},
+"lesson": "",
+"source": "COLREGs 25(c)"
+},
+{
+"id": "nw-sailing-optional-180",
+"level": 5,
+"prompt": "At night you see: red, green, white. What is it, and which side of it do you see?",
+"answer": "Sailing vessel with optional red over green",
+"options": [
+"Vessel constrained by her draught",
+"Pilot vessel on duty, underway",
+"Sailing vessel with optional red over green",
+"Power-driven vessel 50 m or more, underway"
+],
+"order": [],
+"data": {
+"vessel": "sailing-optional",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Sailing vessel with optional red over green"
+],
+"rule": "25(c)"
+},
+"lesson": "",
+"source": "COLREGs 25(c)"
+},
+{
+"id": "nw-sailing-optional-270",
+"level": 5,
+"prompt": "At night you see: red, green, red. What is it, and which side of it do you see?",
+"answer": "Sailing vessel with optional red over green",
+"options": [
+"Sailing vessel with optional red over green",
+"Vessel aground",
+"Air-cushion vessel in non-displacement mode",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "sailing-optional",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Sailing vessel with optional red over green"
+],
+"rule": "25(c)"
+},
+"lesson": "",
+"source": "COLREGs 25(c)"
+},
+{
+"id": "nw-sailing-optional-135",
+"level": 5,
+"prompt": "At night you see: red, green, white. What is it, and which side of it do you see?",
+"answer": "Sailing vessel with optional red over green",
+"options": [
+"Vessel aground",
+"Vessel at anchor, 50 m or more",
+"Vessel not under command, not making way",
+"Sailing vessel with optional red over green"
+],
+"order": [],
+"data": {
+"vessel": "sailing-optional",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Sailing vessel with optional red over green"
+],
+"rule": "25(c)"
+},
+"lesson": "",
+"source": "COLREGs 25(c)"
+},
+{
+"id": "nw-sailing-optional-315",
+"level": 6,
+"prompt": "At night you see: red, green, red. What is it, and which side of it do you see?",
+"answer": "Sailing vessel with optional red over green",
+"options": [
+"Vessel engaged in trawling, making way",
+"Power-driven vessel under 50 m, underway",
+"Sailing vessel with optional red over green",
+"Sailing vessel under 20 m with tricolour lantern"
+],
+"order": [],
+"data": {
+"vessel": "sailing-optional",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Sailing vessel with optional red over green"
+],
+"rule": "25(c)"
+},
+"lesson": "",
+"source": "COLREGs 25(c)"
+},
+{
+"id": "nw-sailing-optional-20",
+"level": 9,
+"prompt": "At night you see: red, green, green. What is it, and which side of it do you see?",
+"answer": "Sailing vessel with optional red over green",
+"options": [
+"Vessel not under command, not making way",
+"Vessel at anchor, under 50 m",
+"Sailing vessel with optional red over green",
+"Vessel aground"
+],
+"order": [],
+"data": {
+"vessel": "sailing-optional",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Sailing vessel with optional red over green"
+],
+"rule": "25(c)"
+},
+"lesson": "",
+"source": "COLREGs 25(c)"
+},
+{
+"id": "nw-sailing-tricolour-20",
+"level": 7,
+"prompt": "At night you see: green. What is it, and which side of it do you see?",
+"answer": "Sailing vessel under 20 m with tricolour lantern",
+"options": [
+"Sailing vessel under 20 m with tricolour lantern",
+"Vessel not under command, making way",
+"Vessel at anchor, under 50 m",
+"Pilot vessel on duty, underway"
+],
+"order": [],
+"data": {
+"vessel": "sailing-tricolour",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Sailing vessel underway",
+"Sailing vessel under 20 m with tricolour lantern"
+],
+"rule": "25(b)"
+},
+"lesson": "",
+"source": "COLREGs 25(b)"
+},
+{
+"id": "nw-motorsailing-20",
+"level": 9,
+"prompt": "At night you see: white, green. What is it, and which side of it do you see?",
+"answer": "Sailing vessel also using engine (by day)",
+"options": [
+"Air-cushion vessel in non-displacement mode",
+"Vessel at anchor, under 50 m",
+"Vessel engaged in trawling, making way",
+"Sailing vessel also using engine (by day)"
+],
+"order": [],
+"data": {
+"vessel": "motorsailing",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Power-driven vessel under 50 m, underway",
+"Power-driven vessel under 12 m (may show)",
+"Sailing vessel also using engine (by day)"
+],
+"rule": "25(e)"
+},
+"lesson": "",
+"source": "COLREGs 25(e)"
+},
+{
+"id": "nw-towing-under200-20",
+"level": 9,
+"prompt": "At night you see: white, white, green. What is it, and which side of it do you see?",
+"answer": "Power-driven vessel towing, tow 200 m or less",
+"options": [
+"Sailing vessel with optional red over green",
+"Vessel not under command, making way",
+"Power-driven vessel towing, tow 200 m or less",
+"Power-driven vessel under 12 m (may show)"
+],
+"order": [],
+"data": {
+"vessel": "towing-under200",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Power-driven vessel 50 m or more, underway",
+"Power-driven vessel towing, tow 200 m or less"
+],
+"rule": "24(a)"
+},
+"lesson": "",
+"source": "COLREGs 24(a)"
+},
+{
+"id": "nw-towing-over200-0",
+"level": 3,
+"prompt": "At night you see: white, white, white, red, green. What is it, and which side of it do you see?",
+"answer": "Power-driven vessel towing, tow over 200 m",
+"options": [
+"Vessel not under command, not making way",
+"Sailing vessel with optional red over green",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "towing-over200",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Power-driven vessel towing, tow over 200 m"
+],
+"rule": "24(a)"
+},
+"lesson": "",
+"source": "COLREGs 24(a)"
+},
+{
+"id": "nw-towing-over200-45",
+"level": 3,
+"prompt": "At night you see: white, white, white, green. What is it, and which side of it do you see?",
+"answer": "Power-driven vessel towing, tow over 200 m",
+"options": [
+"Vessel restricted in her ability to manoeuvre, making way",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel not under command, making way",
+"Power-driven vessel 50 m or more, underway"
+],
+"order": [],
+"data": {
+"vessel": "towing-over200",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Power-driven vessel towing, tow over 200 m"
+],
+"rule": "24(a)"
+},
+"lesson": "",
+"source": "COLREGs 24(a)"
+},
+{
+"id": "nw-towing-over200-90",
+"level": 4,
+"prompt": "At night you see: white, white, white, green. What is it, and which side of it do you see?",
+"answer": "Power-driven vessel towing, tow over 200 m",
+"options": [
+"Vessel engaged in trawling, making way",
+"Dredging vessel with an obstruction on one side",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel not under command, not making way"
+],
+"order": [],
+"data": {
+"vessel": "towing-over200",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Power-driven vessel towing, tow over 200 m"
+],
+"rule": "24(a)"
+},
+"lesson": "",
+"source": "COLREGs 24(a)"
+},
+{
+"id": "nw-towing-over200-270",
+"level": 5,
+"prompt": "At night you see: white, white, white, red. What is it, and which side of it do you see?",
+"answer": "Power-driven vessel towing, tow over 200 m",
+"options": [
+"Power-driven vessel towing, tow over 200 m",
+"Power-driven vessel under 50 m, underway",
+"Vessel not under command, not making way",
+"Sailing vessel underway"
+],
+"order": [],
+"data": {
+"vessel": "towing-over200",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Power-driven vessel towing, tow over 200 m"
+],
+"rule": "24(a)"
+},
+"lesson": "",
+"source": "COLREGs 24(a)"
+},
+{
+"id": "nw-towing-over200-315",
+"level": 6,
+"prompt": "At night you see: white, white, white, red. What is it, and which side of it do you see?",
+"answer": "Power-driven vessel towing, tow over 200 m",
+"options": [
+"Power-driven vessel towing, tow over 200 m",
+"Vessel engaged in fishing other than trawling, making way",
+"Vessel engaged in trawling, making way",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "towing-over200",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Power-driven vessel towing, tow over 200 m"
+],
+"rule": "24(a)"
+},
+"lesson": "",
+"source": "COLREGs 24(a)"
+},
+{
+"id": "nw-towing-over200-20",
+"level": 7,
+"prompt": "At night you see: white, white, white, green. What is it, and which side of it do you see?",
+"answer": "Power-driven vessel towing, tow over 200 m",
+"options": [
+"Vessel not under command, not making way",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel aground",
+"Pilot vessel on duty, underway"
+],
+"order": [],
+"data": {
+"vessel": "towing-over200",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Power-driven vessel towing, tow over 200 m"
+],
+"rule": "24(a)"
+},
+"lesson": "",
+"source": "COLREGs 24(a)"
+},
+{
+"id": "nw-nuc-0",
+"level": 2,
+"prompt": "At night you see: red, red, red, green. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, making way",
+"options": [
+"Power-driven vessel towing, tow over 200 m",
+"Vessel not under command, making way",
+"Sailing vessel under 20 m with tricolour lantern",
+"Vessel not under command, not making way"
+],
+"order": [],
+"data": {
+"vessel": "nuc",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Vessel not under command, making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-45",
+"level": 3,
+"prompt": "At night you see: red, red, green. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, making way",
+"options": [
+"Vessel not under command, making way",
+"Power-driven vessel towing, tow 200 m or less",
+"Sailing vessel with optional red over green",
+"Sailing vessel underway"
+],
+"order": [],
+"data": {
+"vessel": "nuc",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Vessel not under command, making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-90",
+"level": 6,
+"prompt": "At night you see: red, red, green. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, making way",
+"options": [
+"Sailing vessel under 20 m with tricolour lantern",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel not under command, making way",
+"Vessel aground"
+],
+"order": [],
+"data": {
+"vessel": "nuc",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Vessel not under command, making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-180",
+"level": 2,
+"prompt": "At night you see: red, red, white. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, making way",
+"options": [
+"Vessel aground",
+"Power-driven vessel towing, tow 200 m or less",
+"Vessel not under command, making way",
+"Vessel engaged in fishing other than trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "nuc",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Vessel not under command, making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-270",
+"level": 6,
+"prompt": "At night you see: red, red, red. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, making way",
+"options": [
+"Vessel engaged in trawling, making way",
+"Sailing vessel underway",
+"Vessel not under command, making way",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "nuc",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Vessel not under command, making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-135",
+"level": 6,
+"prompt": "At night you see: red, red, white. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, making way",
+"options": [
+"Sailing vessel also using engine (by day)",
+"Sailing vessel underway",
+"Vessel not under command, making way",
+"Vessel not under command, not making way"
+],
+"order": [],
+"data": {
+"vessel": "nuc",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Vessel not under command, making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-315",
+"level": 7,
+"prompt": "At night you see: red, red, red. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, making way",
+"options": [
+"Vessel engaged in fishing other than trawling, making way",
+"Power-driven vessel 50 m or more, underway",
+"Vessel not under command, making way",
+"Power-driven vessel under 12 m (may show)"
+],
+"order": [],
+"data": {
+"vessel": "nuc",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Vessel not under command, making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-20",
+"level": 8,
+"prompt": "At night you see: red, red, green. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, making way",
+"options": [
+"Vessel at anchor, under 50 m",
+"Vessel constrained by her draught",
+"Vessel not under command, not making way",
+"Vessel not under command, making way"
+],
+"order": [],
+"data": {
+"vessel": "nuc",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Vessel not under command, making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-stopped-0",
+"level": 2,
+"prompt": "At night you see: red, red. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, not making way",
+"options": [
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel at anchor, under 50 m",
+"Vessel not under command, not making way",
+"Vessel engaged in fishing other than trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "nuc-stopped",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Vessel not under command, not making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-stopped-45",
+"level": 3,
+"prompt": "At night you see: red, red. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, not making way",
+"options": [
+"Power-driven vessel under 50 m, underway",
+"Vessel at anchor, 50 m or more",
+"Vessel not under command, not making way",
+"Power-driven vessel towing, tow 200 m or less"
+],
+"order": [],
+"data": {
+"vessel": "nuc-stopped",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Vessel not under command, not making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-stopped-90",
+"level": 3,
+"prompt": "At night you see: red, red. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, not making way",
+"options": [
+"Power-driven vessel towing, tow over 200 m",
+"Air-cushion vessel in non-displacement mode",
+"Vessel not under command, not making way",
+"Vessel constrained by her draught"
+],
+"order": [],
+"data": {
+"vessel": "nuc-stopped",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Vessel not under command, not making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-stopped-180",
+"level": 3,
+"prompt": "At night you see: red, red. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, not making way",
+"options": [
+"Power-driven vessel towing, tow 200 m or less",
+"Vessel not under command, not making way",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "nuc-stopped",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Vessel not under command, not making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-stopped-270",
+"level": 5,
+"prompt": "At night you see: red, red. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, not making way",
+"options": [
+"Vessel at anchor, 50 m or more",
+"Vessel not under command, not making way",
+"Sailing vessel also using engine (by day)",
+"Power-driven vessel towing, tow over 200 m"
+],
+"order": [],
+"data": {
+"vessel": "nuc-stopped",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Vessel not under command, not making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-stopped-135",
+"level": 8,
+"prompt": "At night you see: red, red. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, not making way",
+"options": [
+"Sailing vessel also using engine (by day)",
+"Sailing vessel with optional red over green",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel not under command, not making way"
+],
+"order": [],
+"data": {
+"vessel": "nuc-stopped",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Vessel not under command, not making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-stopped-315",
+"level": 8,
+"prompt": "At night you see: red, red. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, not making way",
+"options": [
+"Sailing vessel also using engine (by day)",
+"Vessel engaged in fishing other than trawling, making way",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel not under command, not making way"
+],
+"order": [],
+"data": {
+"vessel": "nuc-stopped",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Vessel not under command, not making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-nuc-stopped-20",
+"level": 7,
+"prompt": "At night you see: red, red. What is it, and which side of it do you see?",
+"answer": "Vessel not under command, not making way",
+"options": [
+"Sailing vessel under 20 m with tricolour lantern",
+"Vessel not under command, not making way",
+"Vessel engaged in mine clearance",
+"Air-cushion vessel in non-displacement mode"
+],
+"order": [],
+"data": {
+"vessel": "nuc-stopped",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Vessel not under command, not making way"
+],
+"rule": "27(a)"
+},
+"lesson": "",
+"source": "COLREGs 27(a)"
+},
+{
+"id": "nw-ram-0",
+"level": 2,
+"prompt": "At night you see: red, white, red, white, red, green. What is it, and which side of it do you see?",
+"answer": "Vessel restricted in her ability to manoeuvre, making way",
+"options": [
+"Dredging vessel with an obstruction on one side",
+"Power-driven vessel under 12 m (may show)",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel at anchor, 50 m or more"
+],
+"order": [],
+"data": {
+"vessel": "ram",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"rule": "27(b)"
+},
+"lesson": "",
+"source": "COLREGs 27(b)"
+},
+{
+"id": "nw-ram-45",
+"level": 5,
+"prompt": "At night you see: red, white, red, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel restricted in her ability to manoeuvre, making way",
+"options": [
+"Pilot vessel on duty, underway",
+"Vessel engaged in mine clearance",
+"Vessel at anchor, 50 m or more",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "ram",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"rule": "27(b)"
+},
+"lesson": "",
+"source": "COLREGs 27(b)"
+},
+{
+"id": "nw-ram-90",
+"level": 3,
+"prompt": "At night you see: red, white, red, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel restricted in her ability to manoeuvre, making way",
+"options": [
+"Vessel restricted in her ability to manoeuvre, making way",
+"Sailing vessel under 20 m with tricolour lantern",
+"Vessel aground",
+"Pilot vessel on duty, underway"
+],
+"order": [],
+"data": {
+"vessel": "ram",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"rule": "27(b)"
+},
+"lesson": "",
+"source": "COLREGs 27(b)"
+},
+{
+"id": "nw-ram-180",
+"level": 2,
+"prompt": "At night you see: red, white, red, white. What is it, and which side of it do you see?",
+"answer": "Vessel restricted in her ability to manoeuvre, making way",
+"options": [
+"Vessel not under command, not making way",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel engaged in mine clearance"
+],
+"order": [],
+"data": {
+"vessel": "ram",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"rule": "27(b)"
+},
+"lesson": "",
+"source": "COLREGs 27(b)"
+},
+{
+"id": "nw-ram-270",
+"level": 6,
+"prompt": "At night you see: red, white, red, white, red. What is it, and which side of it do you see?",
+"answer": "Vessel restricted in her ability to manoeuvre, making way",
+"options": [
+"Sailing vessel with optional red over green",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Power-driven vessel towing, tow 200 m or less",
+"Vessel engaged in trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "ram",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"rule": "27(b)"
+},
+"lesson": "",
+"source": "COLREGs 27(b)"
+},
+{
+"id": "nw-ram-135",
+"level": 7,
+"prompt": "At night you see: red, white, red, white. What is it, and which side of it do you see?",
+"answer": "Vessel restricted in her ability to manoeuvre, making way",
+"options": [
+"Pilot vessel on duty, underway",
+"Vessel constrained by her draught",
+"Power-driven vessel towing, tow 200 m or less",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "ram",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"rule": "27(b)"
+},
+"lesson": "",
+"source": "COLREGs 27(b)"
+},
+{
+"id": "nw-ram-315",
+"level": 7,
+"prompt": "At night you see: red, white, red, white, red. What is it, and which side of it do you see?",
+"answer": "Vessel restricted in her ability to manoeuvre, making way",
+"options": [
+"Vessel constrained by her draught",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel at anchor, under 50 m",
+"Sailing vessel under 20 m with tricolour lantern"
+],
+"order": [],
+"data": {
+"vessel": "ram",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"rule": "27(b)"
+},
+"lesson": "",
+"source": "COLREGs 27(b)"
+},
+{
+"id": "nw-ram-20",
+"level": 8,
+"prompt": "At night you see: red, white, red, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel restricted in her ability to manoeuvre, making way",
+"options": [
+"Dredging vessel with an obstruction on one side",
+"Power-driven vessel 50 m or more, underway",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel not under command, not making way"
+],
+"order": [],
+"data": {
+"vessel": "ram",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"rule": "27(b)"
+},
+"lesson": "",
+"source": "COLREGs 27(b)"
+},
+{
+"id": "nw-ram-dredging-0",
+"level": 1,
+"prompt": "At night you see: red, white, red, red, green, red, green, red, green. What is it, and which side of it do you see?",
+"answer": "Dredging vessel with an obstruction on one side",
+"options": [
+"Dredging vessel with an obstruction on one side",
+"Vessel engaged in fishing other than trawling, making way",
+"Pilot vessel on duty, underway",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "ram-dredging",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Dredging vessel with an obstruction on one side"
+],
+"rule": "27(d)"
+},
+"lesson": "",
+"source": "COLREGs 27(d)"
+},
+{
+"id": "nw-ram-dredging-45",
+"level": 3,
+"prompt": "At night you see: red, white, red, red, green, red, green, green. What is it, and which side of it do you see?",
+"answer": "Dredging vessel with an obstruction on one side",
+"options": [
+"Air-cushion vessel in non-displacement mode",
+"Power-driven vessel 50 m or more, underway",
+"Sailing vessel underway",
+"Dredging vessel with an obstruction on one side"
+],
+"order": [],
+"data": {
+"vessel": "ram-dredging",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Dredging vessel with an obstruction on one side"
+],
+"rule": "27(d)"
+},
+"lesson": "",
+"source": "COLREGs 27(d)"
+},
+{
+"id": "nw-ram-dredging-90",
+"level": 4,
+"prompt": "At night you see: red, white, red, red, green, red, green, green. What is it, and which side of it do you see?",
+"answer": "Dredging vessel with an obstruction on one side",
+"options": [
+"Sailing vessel with optional red over green",
+"Vessel at anchor, under 50 m",
+"Power-driven vessel under 12 m (may show)",
+"Dredging vessel with an obstruction on one side"
+],
+"order": [],
+"data": {
+"vessel": "ram-dredging",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Dredging vessel with an obstruction on one side"
+],
+"rule": "27(d)"
+},
+"lesson": "",
+"source": "COLREGs 27(d)"
+},
+{
+"id": "nw-ram-dredging-180",
+"level": 3,
+"prompt": "At night you see: red, white, red, red, green, red, green, white. What is it, and which side of it do you see?",
+"answer": "Dredging vessel with an obstruction on one side",
+"options": [
+"Vessel restricted in her ability to manoeuvre, making way",
+"Power-driven vessel 50 m or more, underway",
+"Dredging vessel with an obstruction on one side",
+"Power-driven vessel towing, tow 200 m or less"
+],
+"order": [],
+"data": {
+"vessel": "ram-dredging",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Dredging vessel with an obstruction on one side"
+],
+"rule": "27(d)"
+},
+"lesson": "",
+"source": "COLREGs 27(d)"
+},
+{
+"id": "nw-ram-dredging-270",
+"level": 3,
+"prompt": "At night you see: red, white, red, red, green, red, green, red. What is it, and which side of it do you see?",
+"answer": "Dredging vessel with an obstruction on one side",
+"options": [
+"Sailing vessel under 20 m with tricolour lantern",
+"Sailing vessel with optional red over green",
+"Dredging vessel with an obstruction on one side",
+"Vessel at anchor, 50 m or more"
+],
+"order": [],
+"data": {
+"vessel": "ram-dredging",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Dredging vessel with an obstruction on one side"
+],
+"rule": "27(d)"
+},
+"lesson": "",
+"source": "COLREGs 27(d)"
+},
+{
+"id": "nw-ram-dredging-135",
+"level": 6,
+"prompt": "At night you see: red, white, red, red, green, red, green, white. What is it, and which side of it do you see?",
+"answer": "Dredging vessel with an obstruction on one side",
+"options": [
+"Vessel restricted in her ability to manoeuvre, making way",
+"Power-driven vessel towing, tow over 200 m",
+"Power-driven vessel towing, tow 200 m or less",
+"Dredging vessel with an obstruction on one side"
+],
+"order": [],
+"data": {
+"vessel": "ram-dredging",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Dredging vessel with an obstruction on one side"
+],
+"rule": "27(d)"
+},
+"lesson": "",
+"source": "COLREGs 27(d)"
+},
+{
+"id": "nw-ram-dredging-315",
+"level": 8,
+"prompt": "At night you see: red, white, red, red, green, red, green, red. What is it, and which side of it do you see?",
+"answer": "Dredging vessel with an obstruction on one side",
+"options": [
+"Dredging vessel with an obstruction on one side",
+"Vessel at anchor, 50 m or more",
+"Power-driven vessel 50 m or more, underway",
+"Vessel engaged in fishing other than trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "ram-dredging",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Dredging vessel with an obstruction on one side"
+],
+"rule": "27(d)"
+},
+"lesson": "",
+"source": "COLREGs 27(d)"
+},
+{
+"id": "nw-ram-dredging-20",
+"level": 9,
+"prompt": "At night you see: red, white, red, red, green, red, green, green. What is it, and which side of it do you see?",
+"answer": "Dredging vessel with an obstruction on one side",
+"options": [
+"Vessel engaged in fishing other than trawling, making way",
+"Dredging vessel with an obstruction on one side",
+"Vessel not under command, not making way",
+"Power-driven vessel 50 m or more, underway"
+],
+"order": [],
+"data": {
+"vessel": "ram-dredging",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Dredging vessel with an obstruction on one side"
+],
+"rule": "27(d)"
+},
+"lesson": "",
+"source": "COLREGs 27(d)"
+},
+{
+"id": "nw-mine-clearance-0",
+"level": 2,
+"prompt": "At night you see: green, green, green, white, red, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in mine clearance",
+"options": [
+"Air-cushion vessel in non-displacement mode",
+"Vessel not under command, not making way",
+"Power-driven vessel under 12 m (may show)",
+"Vessel engaged in mine clearance"
+],
+"order": [],
+"data": {
+"vessel": "mine-clearance",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Vessel engaged in mine clearance"
+],
+"rule": "27(f)"
+},
+"lesson": "",
+"source": "COLREGs 27(f)"
+},
+{
+"id": "nw-mine-clearance-45",
+"level": 4,
+"prompt": "At night you see: green, green, green, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in mine clearance",
+"options": [
+"Air-cushion vessel in non-displacement mode",
+"Vessel engaged in mine clearance",
+"Vessel constrained by her draught",
+"Vessel not under command, making way"
+],
+"order": [],
+"data": {
+"vessel": "mine-clearance",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Vessel engaged in mine clearance"
+],
+"rule": "27(f)"
+},
+"lesson": "",
+"source": "COLREGs 27(f)"
+},
+{
+"id": "nw-mine-clearance-90",
+"level": 4,
+"prompt": "At night you see: green, green, green, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in mine clearance",
+"options": [
+"Dredging vessel with an obstruction on one side",
+"Vessel engaged in mine clearance",
+"Vessel engaged in fishing other than trawling, making way",
+"Sailing vessel underway"
+],
+"order": [],
+"data": {
+"vessel": "mine-clearance",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Vessel engaged in mine clearance"
+],
+"rule": "27(f)"
+},
+"lesson": "",
+"source": "COLREGs 27(f)"
+},
+{
+"id": "nw-mine-clearance-180",
+"level": 3,
+"prompt": "At night you see: green, green, green, white. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in mine clearance",
+"options": [
+"Vessel engaged in mine clearance",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel not under command, making way",
+"Power-driven vessel under 12 m (may show)"
+],
+"order": [],
+"data": {
+"vessel": "mine-clearance",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Vessel engaged in mine clearance"
+],
+"rule": "27(f)"
+},
+"lesson": "",
+"source": "COLREGs 27(f)"
+},
+{
+"id": "nw-mine-clearance-270",
+"level": 6,
+"prompt": "At night you see: green, green, green, white, red. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in mine clearance",
+"options": [
+"Sailing vessel with optional red over green",
+"Vessel aground",
+"Vessel engaged in mine clearance",
+"Power-driven vessel towing, tow over 200 m"
+],
+"order": [],
+"data": {
+"vessel": "mine-clearance",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Vessel engaged in mine clearance"
+],
+"rule": "27(f)"
+},
+"lesson": "",
+"source": "COLREGs 27(f)"
+},
+{
+"id": "nw-mine-clearance-135",
+"level": 6,
+"prompt": "At night you see: green, green, green, white. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in mine clearance",
+"options": [
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel engaged in mine clearance",
+"Vessel at anchor, 50 m or more",
+"Vessel aground"
+],
+"order": [],
+"data": {
+"vessel": "mine-clearance",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Vessel engaged in mine clearance"
+],
+"rule": "27(f)"
+},
+"lesson": "",
+"source": "COLREGs 27(f)"
+},
+{
+"id": "nw-mine-clearance-315",
+"level": 7,
+"prompt": "At night you see: green, green, green, white, red. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in mine clearance",
+"options": [
+"Power-driven vessel towing, tow over 200 m",
+"Vessel at anchor, 50 m or more",
+"Vessel engaged in mine clearance",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "mine-clearance",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Vessel engaged in mine clearance"
+],
+"rule": "27(f)"
+},
+"lesson": "",
+"source": "COLREGs 27(f)"
+},
+{
+"id": "nw-mine-clearance-20",
+"level": 8,
+"prompt": "At night you see: green, green, green, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in mine clearance",
+"options": [
+"Vessel engaged in fishing other than trawling, making way",
+"Vessel not under command, making way",
+"Vessel engaged in mine clearance",
+"Power-driven vessel under 50 m, underway"
+],
+"order": [],
+"data": {
+"vessel": "mine-clearance",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Vessel engaged in mine clearance"
+],
+"rule": "27(f)"
+},
+"lesson": "",
+"source": "COLREGs 27(f)"
+},
+{
+"id": "nw-cbd-0",
+"level": 1,
+"prompt": "At night you see: red, red, red, white, red, green. What is it, and which side of it do you see?",
+"answer": "Vessel constrained by her draught",
+"options": [
+"Power-driven vessel under 12 m (may show)",
+"Air-cushion vessel in non-displacement mode",
+"Vessel constrained by her draught",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "cbd",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Vessel constrained by her draught"
+],
+"rule": "28"
+},
+"lesson": "",
+"source": "COLREGs 28"
+},
+{
+"id": "nw-cbd-45",
+"level": 3,
+"prompt": "At night you see: red, red, red, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel constrained by her draught",
+"options": [
+"Dredging vessel with an obstruction on one side",
+"Vessel constrained by her draught",
+"Sailing vessel also using engine (by day)",
+"Sailing vessel with optional red over green"
+],
+"order": [],
+"data": {
+"vessel": "cbd",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Vessel constrained by her draught"
+],
+"rule": "28"
+},
+"lesson": "",
+"source": "COLREGs 28"
+},
+{
+"id": "nw-cbd-90",
+"level": 6,
+"prompt": "At night you see: red, red, red, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel constrained by her draught",
+"options": [
+"Vessel at anchor, 50 m or more",
+"Dredging vessel with an obstruction on one side",
+"Sailing vessel also using engine (by day)",
+"Vessel constrained by her draught"
+],
+"order": [],
+"data": {
+"vessel": "cbd",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Vessel constrained by her draught"
+],
+"rule": "28"
+},
+"lesson": "",
+"source": "COLREGs 28"
+},
+{
+"id": "nw-cbd-180",
+"level": 5,
+"prompt": "At night you see: red, red, red, white. What is it, and which side of it do you see?",
+"answer": "Vessel constrained by her draught",
+"options": [
+"Vessel constrained by her draught",
+"Sailing vessel under 20 m with tricolour lantern",
+"Power-driven vessel 50 m or more, underway",
+"Vessel engaged in fishing other than trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "cbd",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Vessel constrained by her draught"
+],
+"rule": "28"
+},
+"lesson": "",
+"source": "COLREGs 28"
+},
+{
+"id": "nw-cbd-270",
+"level": 5,
+"prompt": "At night you see: red, red, red, white, red. What is it, and which side of it do you see?",
+"answer": "Vessel constrained by her draught",
+"options": [
+"Vessel constrained by her draught",
+"Vessel at anchor, under 50 m",
+"Vessel engaged in mine clearance",
+"Vessel restricted in her ability to manoeuvre, making way"
+],
+"order": [],
+"data": {
+"vessel": "cbd",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Vessel constrained by her draught"
+],
+"rule": "28"
+},
+"lesson": "",
+"source": "COLREGs 28"
+},
+{
+"id": "nw-cbd-135",
+"level": 5,
+"prompt": "At night you see: red, red, red, white. What is it, and which side of it do you see?",
+"answer": "Vessel constrained by her draught",
+"options": [
+"Power-driven vessel towing, tow 200 m or less",
+"Vessel constrained by her draught",
+"Pilot vessel on duty, underway",
+"Power-driven vessel towing, tow over 200 m"
+],
+"order": [],
+"data": {
+"vessel": "cbd",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Vessel constrained by her draught"
+],
+"rule": "28"
+},
+"lesson": "",
+"source": "COLREGs 28"
+},
+{
+"id": "nw-cbd-315",
+"level": 8,
+"prompt": "At night you see: red, red, red, white, red. What is it, and which side of it do you see?",
+"answer": "Vessel constrained by her draught",
+"options": [
+"Vessel constrained by her draught",
+"Sailing vessel underway",
+"Vessel not under command, making way",
+"Power-driven vessel towing, tow 200 m or less"
+],
+"order": [],
+"data": {
+"vessel": "cbd",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Vessel constrained by her draught"
+],
+"rule": "28"
+},
+"lesson": "",
+"source": "COLREGs 28"
+},
+{
+"id": "nw-cbd-20",
+"level": 10,
+"prompt": "At night you see: red, red, red, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel constrained by her draught",
+"options": [
+"Power-driven vessel towing, tow 200 m or less",
+"Vessel constrained by her draught",
+"Vessel engaged in trawling, making way",
+"Vessel engaged in mine clearance"
+],
+"order": [],
+"data": {
+"vessel": "cbd",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Vessel constrained by her draught"
+],
+"rule": "28"
+},
+"lesson": "",
+"source": "COLREGs 28"
+},
+{
+"id": "nw-trawling-0",
+"level": 1,
+"prompt": "At night you see: white, green, white, red, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in trawling, making way",
+"options": [
+"Air-cushion vessel in non-displacement mode",
+"Vessel engaged in trawling, making way",
+"Power-driven vessel towing, tow over 200 m",
+"Power-driven vessel 50 m or more, underway"
+],
+"order": [],
+"data": {
+"vessel": "trawling",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Vessel engaged in trawling, making way"
+],
+"rule": "26(b)"
+},
+"lesson": "",
+"source": "COLREGs 26(b)"
+},
+{
+"id": "nw-trawling-45",
+"level": 3,
+"prompt": "At night you see: white, green, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in trawling, making way",
+"options": [
+"Vessel not under command, not making way",
+"Power-driven vessel under 12 m (may show)",
+"Vessel engaged in trawling, making way",
+"Power-driven vessel 50 m or more, underway"
+],
+"order": [],
+"data": {
+"vessel": "trawling",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Vessel engaged in trawling, making way"
+],
+"rule": "26(b)"
+},
+"lesson": "",
+"source": "COLREGs 26(b)"
+},
+{
+"id": "nw-trawling-90",
+"level": 3,
+"prompt": "At night you see: white, green, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in trawling, making way",
+"options": [
+"Air-cushion vessel in non-displacement mode",
+"Vessel engaged in trawling, making way",
+"Power-driven vessel 50 m or more, underway",
+"Vessel aground"
+],
+"order": [],
+"data": {
+"vessel": "trawling",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Vessel engaged in trawling, making way"
+],
+"rule": "26(b)"
+},
+"lesson": "",
+"source": "COLREGs 26(b)"
+},
+{
+"id": "nw-trawling-180",
+"level": 3,
+"prompt": "At night you see: green, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in trawling, making way",
+"options": [
+"Power-driven vessel under 50 m, underway",
+"Vessel engaged in trawling, making way",
+"Power-driven vessel 50 m or more, underway",
+"Dredging vessel with an obstruction on one side"
+],
+"order": [],
+"data": {
+"vessel": "trawling",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Vessel engaged in trawling, making way"
+],
+"rule": "26(b)"
+},
+"lesson": "",
+"source": "COLREGs 26(b)"
+},
+{
+"id": "nw-trawling-270",
+"level": 3,
+"prompt": "At night you see: white, green, white, red. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in trawling, making way",
+"options": [
+"Vessel constrained by her draught",
+"Vessel at anchor, 50 m or more",
+"Vessel engaged in trawling, making way",
+"Air-cushion vessel in non-displacement mode"
+],
+"order": [],
+"data": {
+"vessel": "trawling",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Vessel engaged in trawling, making way"
+],
+"rule": "26(b)"
+},
+"lesson": "",
+"source": "COLREGs 26(b)"
+},
+{
+"id": "nw-trawling-135",
+"level": 7,
+"prompt": "At night you see: green, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in trawling, making way",
+"options": [
+"Vessel engaged in trawling, making way",
+"Vessel aground",
+"Vessel engaged in fishing other than trawling, making way",
+"Sailing vessel under 20 m with tricolour lantern"
+],
+"order": [],
+"data": {
+"vessel": "trawling",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Vessel engaged in trawling, making way"
+],
+"rule": "26(b)"
+},
+"lesson": "",
+"source": "COLREGs 26(b)"
+},
+{
+"id": "nw-trawling-315",
+"level": 8,
+"prompt": "At night you see: white, green, white, red. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in trawling, making way",
+"options": [
+"Vessel at anchor, 50 m or more",
+"Sailing vessel under 20 m with tricolour lantern",
+"Vessel engaged in trawling, making way",
+"Vessel at anchor, under 50 m"
+],
+"order": [],
+"data": {
+"vessel": "trawling",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Vessel engaged in trawling, making way"
+],
+"rule": "26(b)"
+},
+"lesson": "",
+"source": "COLREGs 26(b)"
+},
+{
+"id": "nw-trawling-20",
+"level": 10,
+"prompt": "At night you see: white, green, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in trawling, making way",
+"options": [
+"Sailing vessel under 20 m with tricolour lantern",
+"Vessel constrained by her draught",
+"Vessel aground",
+"Vessel engaged in trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "trawling",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Vessel engaged in trawling, making way"
+],
+"rule": "26(b)"
+},
+"lesson": "",
+"source": "COLREGs 26(b)"
+},
+{
+"id": "nw-fishing-0",
+"level": 2,
+"prompt": "At night you see: red, white, red, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in fishing other than trawling, making way",
+"options": [
+"Vessel engaged in trawling, making way",
+"Vessel engaged in fishing other than trawling, making way",
+"Vessel not under command, not making way",
+"Power-driven vessel towing, tow over 200 m"
+],
+"order": [],
+"data": {
+"vessel": "fishing",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Vessel engaged in fishing other than trawling, making way"
+],
+"rule": "26(c)"
+},
+"lesson": "",
+"source": "COLREGs 26(c)"
+},
+{
+"id": "nw-fishing-45",
+"level": 5,
+"prompt": "At night you see: red, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in fishing other than trawling, making way",
+"options": [
+"Power-driven vessel under 50 m, underway",
+"Sailing vessel underway",
+"Dredging vessel with an obstruction on one side",
+"Vessel engaged in fishing other than trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "fishing",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Vessel engaged in fishing other than trawling, making way"
+],
+"rule": "26(c)"
+},
+"lesson": "",
+"source": "COLREGs 26(c)"
+},
+{
+"id": "nw-fishing-90",
+"level": 3,
+"prompt": "At night you see: red, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in fishing other than trawling, making way",
+"options": [
+"Sailing vessel underway",
+"Power-driven vessel towing, tow 200 m or less",
+"Vessel aground",
+"Vessel engaged in fishing other than trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "fishing",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Vessel engaged in fishing other than trawling, making way"
+],
+"rule": "26(c)"
+},
+"lesson": "",
+"source": "COLREGs 26(c)"
+},
+{
+"id": "nw-fishing-180",
+"level": 4,
+"prompt": "At night you see: red, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in fishing other than trawling, making way",
+"options": [
+"Vessel at anchor, 50 m or more",
+"Sailing vessel underway",
+"Vessel engaged in fishing other than trawling, making way",
+"Power-driven vessel under 12 m (may show)"
+],
+"order": [],
+"data": {
+"vessel": "fishing",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Vessel engaged in fishing other than trawling, making way"
+],
+"rule": "26(c)"
+},
+"lesson": "",
+"source": "COLREGs 26(c)"
+},
+{
+"id": "nw-fishing-270",
+"level": 3,
+"prompt": "At night you see: red, white, red. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in fishing other than trawling, making way",
+"options": [
+"Vessel engaged in fishing other than trawling, making way",
+"Vessel constrained by her draught",
+"Power-driven vessel 50 m or more, underway",
+"Vessel engaged in trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "fishing",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Vessel engaged in fishing other than trawling, making way"
+],
+"rule": "26(c)"
+},
+"lesson": "",
+"source": "COLREGs 26(c)"
+},
+{
+"id": "nw-fishing-135",
+"level": 5,
+"prompt": "At night you see: red, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in fishing other than trawling, making way",
+"options": [
+"Vessel engaged in mine clearance",
+"Vessel at anchor, 50 m or more",
+"Sailing vessel underway",
+"Vessel engaged in fishing other than trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "fishing",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Vessel engaged in fishing other than trawling, making way"
+],
+"rule": "26(c)"
+},
+"lesson": "",
+"source": "COLREGs 26(c)"
+},
+{
+"id": "nw-fishing-315",
+"level": 7,
+"prompt": "At night you see: red, white, red. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in fishing other than trawling, making way",
+"options": [
+"Sailing vessel underway",
+"Vessel engaged in fishing other than trawling, making way",
+"Pilot vessel on duty, underway",
+"Power-driven vessel towing, tow over 200 m"
+],
+"order": [],
+"data": {
+"vessel": "fishing",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Vessel engaged in fishing other than trawling, making way"
+],
+"rule": "26(c)"
+},
+"lesson": "",
+"source": "COLREGs 26(c)"
+},
+{
+"id": "nw-fishing-20",
+"level": 10,
+"prompt": "At night you see: red, white, green. What is it, and which side of it do you see?",
+"answer": "Vessel engaged in fishing other than trawling, making way",
+"options": [
+"Sailing vessel underway",
+"Vessel aground",
+"Vessel engaged in fishing other than trawling, making way",
+"Air-cushion vessel in non-displacement mode"
+],
+"order": [],
+"data": {
+"vessel": "fishing",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Vessel engaged in fishing other than trawling, making way"
+],
+"rule": "26(c)"
+},
+"lesson": "",
+"source": "COLREGs 26(c)"
+},
+{
+"id": "nw-pilot-0",
+"level": 1,
+"prompt": "At night you see: white, red, red, green. What is it, and which side of it do you see?",
+"answer": "Pilot vessel on duty, underway",
+"options": [
+"Vessel aground",
+"Vessel at anchor, 50 m or more",
+"Pilot vessel on duty, underway",
+"Power-driven vessel 50 m or more, underway"
+],
+"order": [],
+"data": {
+"vessel": "pilot",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Pilot vessel on duty, underway"
+],
+"rule": "29(a)"
+},
+"lesson": "",
+"source": "COLREGs 29(a)"
+},
+{
+"id": "nw-pilot-45",
+"level": 5,
+"prompt": "At night you see: white, red, green. What is it, and which side of it do you see?",
+"answer": "Pilot vessel on duty, underway",
+"options": [
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel engaged in fishing other than trawling, making way",
+"Vessel engaged in mine clearance",
+"Pilot vessel on duty, underway"
+],
+"order": [],
+"data": {
+"vessel": "pilot",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Pilot vessel on duty, underway"
+],
+"rule": "29(a)"
+},
+"lesson": "",
+"source": "COLREGs 29(a)"
+},
+{
+"id": "nw-pilot-90",
+"level": 5,
+"prompt": "At night you see: white, red, green. What is it, and which side of it do you see?",
+"answer": "Pilot vessel on duty, underway",
+"options": [
+"Power-driven vessel towing, tow over 200 m",
+"Pilot vessel on duty, underway",
+"Sailing vessel underway",
+"Power-driven vessel under 50 m, underway"
+],
+"order": [],
+"data": {
+"vessel": "pilot",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Pilot vessel on duty, underway"
+],
+"rule": "29(a)"
+},
+"lesson": "",
+"source": "COLREGs 29(a)"
+},
+{
+"id": "nw-pilot-180",
+"level": 6,
+"prompt": "At night you see: white, red, white. What is it, and which side of it do you see?",
+"answer": "Pilot vessel on duty, underway",
+"options": [
+"Vessel restricted in her ability to manoeuvre, making way",
+"Pilot vessel on duty, underway",
+"Power-driven vessel under 12 m (may show)",
+"Power-driven vessel under 50 m, underway"
+],
+"order": [],
+"data": {
+"vessel": "pilot",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Pilot vessel on duty, underway"
+],
+"rule": "29(a)"
+},
+"lesson": "",
+"source": "COLREGs 29(a)"
+},
+{
+"id": "nw-pilot-270",
+"level": 3,
+"prompt": "At night you see: white, red, red. What is it, and which side of it do you see?",
+"answer": "Pilot vessel on duty, underway",
+"options": [
+"Vessel engaged in mine clearance",
+"Power-driven vessel under 12 m (may show)",
+"Pilot vessel on duty, underway",
+"Vessel aground"
+],
+"order": [],
+"data": {
+"vessel": "pilot",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Pilot vessel on duty, underway"
+],
+"rule": "29(a)"
+},
+"lesson": "",
+"source": "COLREGs 29(a)"
+},
+{
+"id": "nw-pilot-135",
+"level": 5,
+"prompt": "At night you see: white, red, white. What is it, and which side of it do you see?",
+"answer": "Pilot vessel on duty, underway",
+"options": [
+"Pilot vessel on duty, underway",
+"Vessel not under command, not making way",
+"Power-driven vessel 50 m or more, underway",
+"Power-driven vessel under 12 m (may show)"
+],
+"order": [],
+"data": {
+"vessel": "pilot",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Pilot vessel on duty, underway"
+],
+"rule": "29(a)"
+},
+"lesson": "",
+"source": "COLREGs 29(a)"
+},
+{
+"id": "nw-pilot-315",
+"level": 5,
+"prompt": "At night you see: white, red, red. What is it, and which side of it do you see?",
+"answer": "Pilot vessel on duty, underway",
+"options": [
+"Vessel constrained by her draught",
+"Power-driven vessel under 12 m (may show)",
+"Pilot vessel on duty, underway",
+"Vessel engaged in trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "pilot",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Pilot vessel on duty, underway"
+],
+"rule": "29(a)"
+},
+"lesson": "",
+"source": "COLREGs 29(a)"
+},
+{
+"id": "nw-pilot-20",
+"level": 8,
+"prompt": "At night you see: white, red, green. What is it, and which side of it do you see?",
+"answer": "Pilot vessel on duty, underway",
+"options": [
+"Pilot vessel on duty, underway",
+"Vessel engaged in trawling, making way",
+"Vessel at anchor, under 50 m",
+"Dredging vessel with an obstruction on one side"
+],
+"order": [],
+"data": {
+"vessel": "pilot",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Pilot vessel on duty, underway"
+],
+"rule": "29(a)"
+},
+"lesson": "",
+"source": "COLREGs 29(a)"
+},
+{
+"id": "nw-anchor-under50-0",
+"level": 3,
+"prompt": "At night you see: white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, under 50 m",
+"options": [
+"Sailing vessel under 20 m with tricolour lantern",
+"Vessel engaged in fishing other than trawling, making way",
+"Power-driven vessel under 12 m (may show)",
+"Vessel at anchor, under 50 m"
+],
+"order": [],
+"data": {
+"vessel": "anchor-under50",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Vessel at anchor, under 50 m"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-under50-45",
+"level": 4,
+"prompt": "At night you see: white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, under 50 m",
+"options": [
+"Vessel at anchor, under 50 m",
+"Power-driven vessel under 50 m, underway",
+"Power-driven vessel under 12 m (may show)",
+"Vessel constrained by her draught"
+],
+"order": [],
+"data": {
+"vessel": "anchor-under50",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Vessel at anchor, under 50 m"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-under50-90",
+"level": 5,
+"prompt": "At night you see: white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, under 50 m",
+"options": [
+"Vessel not under command, not making way",
+"Power-driven vessel towing, tow 200 m or less",
+"Power-driven vessel under 50 m, underway",
+"Vessel at anchor, under 50 m"
+],
+"order": [],
+"data": {
+"vessel": "anchor-under50",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Vessel at anchor, under 50 m"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-under50-270",
+"level": 3,
+"prompt": "At night you see: white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, under 50 m",
+"options": [
+"Vessel constrained by her draught",
+"Sailing vessel also using engine (by day)",
+"Vessel at anchor, under 50 m",
+"Power-driven vessel towing, tow 200 m or less"
+],
+"order": [],
+"data": {
+"vessel": "anchor-under50",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Vessel at anchor, under 50 m"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-under50-315",
+"level": 6,
+"prompt": "At night you see: white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, under 50 m",
+"options": [
+"Power-driven vessel under 50 m, underway",
+"Vessel constrained by her draught",
+"Vessel at anchor, under 50 m",
+"Pilot vessel on duty, underway"
+],
+"order": [],
+"data": {
+"vessel": "anchor-under50",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Vessel at anchor, under 50 m"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-under50-20",
+"level": 7,
+"prompt": "At night you see: white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, under 50 m",
+"options": [
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel engaged in trawling, making way",
+"Vessel at anchor, under 50 m",
+"Vessel engaged in fishing other than trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "anchor-under50",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Vessel at anchor, under 50 m"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-over50-0",
+"level": 1,
+"prompt": "At night you see: white, white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, 50 m or more",
+"options": [
+"Power-driven vessel towing, tow over 200 m",
+"Vessel at anchor, 50 m or more",
+"Vessel at anchor, under 50 m",
+"Pilot vessel on duty, underway"
+],
+"order": [],
+"data": {
+"vessel": "anchor-over50",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Vessel at anchor, 50 m or more"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-over50-45",
+"level": 5,
+"prompt": "At night you see: white, white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, 50 m or more",
+"options": [
+"Vessel at anchor, 50 m or more",
+"Power-driven vessel towing, tow 200 m or less",
+"Vessel engaged in trawling, making way",
+"Sailing vessel underway"
+],
+"order": [],
+"data": {
+"vessel": "anchor-over50",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Vessel at anchor, 50 m or more"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-over50-90",
+"level": 6,
+"prompt": "At night you see: white, white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, 50 m or more",
+"options": [
+"Vessel engaged in fishing other than trawling, making way",
+"Vessel at anchor, under 50 m",
+"Sailing vessel with optional red over green",
+"Vessel at anchor, 50 m or more"
+],
+"order": [],
+"data": {
+"vessel": "anchor-over50",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Vessel at anchor, 50 m or more"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-over50-180",
+"level": 5,
+"prompt": "At night you see: white, white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, 50 m or more",
+"options": [
+"Vessel at anchor, 50 m or more",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel engaged in trawling, making way",
+"Sailing vessel also using engine (by day)"
+],
+"order": [],
+"data": {
+"vessel": "anchor-over50",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Vessel at anchor, 50 m or more"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-over50-270",
+"level": 5,
+"prompt": "At night you see: white, white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, 50 m or more",
+"options": [
+"Sailing vessel underway",
+"Pilot vessel on duty, underway",
+"Vessel not under command, not making way",
+"Vessel at anchor, 50 m or more"
+],
+"order": [],
+"data": {
+"vessel": "anchor-over50",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Vessel at anchor, 50 m or more"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-over50-135",
+"level": 8,
+"prompt": "At night you see: white, white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, 50 m or more",
+"options": [
+"Vessel at anchor, 50 m or more",
+"Power-driven vessel towing, tow 200 m or less",
+"Dredging vessel with an obstruction on one side",
+"Power-driven vessel under 50 m, underway"
+],
+"order": [],
+"data": {
+"vessel": "anchor-over50",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Vessel at anchor, 50 m or more"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-over50-315",
+"level": 6,
+"prompt": "At night you see: white, white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, 50 m or more",
+"options": [
+"Power-driven vessel under 12 m (may show)",
+"Power-driven vessel towing, tow over 200 m",
+"Power-driven vessel 50 m or more, underway",
+"Vessel at anchor, 50 m or more"
+],
+"order": [],
+"data": {
+"vessel": "anchor-over50",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Vessel at anchor, 50 m or more"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-anchor-over50-20",
+"level": 8,
+"prompt": "At night you see: white, white. What is it, and which side of it do you see?",
+"answer": "Vessel at anchor, 50 m or more",
+"options": [
+"Vessel at anchor, 50 m or more",
+"Vessel constrained by her draught",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Sailing vessel also using engine (by day)"
+],
+"order": [],
+"data": {
+"vessel": "anchor-over50",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Vessel at anchor, 50 m or more"
+],
+"rule": "30(a)"
+},
+"lesson": "",
+"source": "COLREGs 30(a)"
+},
+{
+"id": "nw-aground-0",
+"level": 2,
+"prompt": "At night you see: red, red, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel aground",
+"options": [
+"Vessel engaged in fishing other than trawling, making way",
+"Vessel aground",
+"Vessel restricted in her ability to manoeuvre, making way",
+"Vessel not under command, making way"
+],
+"order": [],
+"data": {
+"vessel": "aground",
+"rel": 0,
+"aspect": "bow (head-on)",
+"accept": [
+"Vessel aground"
+],
+"rule": "30(d)"
+},
+"lesson": "",
+"source": "COLREGs 30(d)"
+},
+{
+"id": "nw-aground-45",
+"level": 3,
+"prompt": "At night you see: red, red, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel aground",
+"options": [
+"Power-driven vessel 50 m or more, underway",
+"Vessel aground",
+"Air-cushion vessel in non-displacement mode",
+"Vessel constrained by her draught"
+],
+"order": [],
+"data": {
+"vessel": "aground",
+"rel": 45,
+"aspect": "starboard side",
+"accept": [
+"Vessel aground"
+],
+"rule": "30(d)"
+},
+"lesson": "",
+"source": "COLREGs 30(d)"
+},
+{
+"id": "nw-aground-90",
+"level": 4,
+"prompt": "At night you see: red, red, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel aground",
+"options": [
+"Pilot vessel on duty, underway",
+"Power-driven vessel towing, tow 200 m or less",
+"Vessel aground",
+"Sailing vessel with optional red over green"
+],
+"order": [],
+"data": {
+"vessel": "aground",
+"rel": 90,
+"aspect": "starboard side",
+"accept": [
+"Vessel aground"
+],
+"rule": "30(d)"
+},
+"lesson": "",
+"source": "COLREGs 30(d)"
+},
+{
+"id": "nw-aground-180",
+"level": 2,
+"prompt": "At night you see: red, red, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel aground",
+"options": [
+"Vessel aground",
+"Vessel at anchor, under 50 m",
+"Pilot vessel on duty, underway",
+"Vessel constrained by her draught"
+],
+"order": [],
+"data": {
+"vessel": "aground",
+"rel": 180,
+"aspect": "stern",
+"accept": [
+"Vessel aground"
+],
+"rule": "30(d)"
+},
+"lesson": "",
+"source": "COLREGs 30(d)"
+},
+{
+"id": "nw-aground-270",
+"level": 4,
+"prompt": "At night you see: red, red, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel aground",
+"options": [
+"Vessel engaged in mine clearance",
+"Power-driven vessel under 50 m, underway",
+"Vessel aground",
+"Dredging vessel with an obstruction on one side"
+],
+"order": [],
+"data": {
+"vessel": "aground",
+"rel": 270,
+"aspect": "port side",
+"accept": [
+"Vessel aground"
+],
+"rule": "30(d)"
+},
+"lesson": "",
+"source": "COLREGs 30(d)"
+},
+{
+"id": "nw-aground-135",
+"level": 6,
+"prompt": "At night you see: red, red, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel aground",
+"options": [
+"Vessel at anchor, under 50 m",
+"Pilot vessel on duty, underway",
+"Vessel aground",
+"Vessel engaged in trawling, making way"
+],
+"order": [],
+"data": {
+"vessel": "aground",
+"rel": 135,
+"aspect": "stern",
+"accept": [
+"Vessel aground"
+],
+"rule": "30(d)"
+},
+"lesson": "",
+"source": "COLREGs 30(d)"
+},
+{
+"id": "nw-aground-315",
+"level": 6,
+"prompt": "At night you see: red, red, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel aground",
+"options": [
+"Vessel restricted in her ability to manoeuvre, making way",
+"Power-driven vessel under 12 m (may show)",
+"Vessel constrained by her draught",
+"Vessel aground"
+],
+"order": [],
+"data": {
+"vessel": "aground",
+"rel": 315,
+"aspect": "port side",
+"accept": [
+"Vessel aground"
+],
+"rule": "30(d)"
+},
+"lesson": "",
+"source": "COLREGs 30(d)"
+},
+{
+"id": "nw-aground-20",
+"level": 8,
+"prompt": "At night you see: red, red, white, white. What is it, and which side of it do you see?",
+"answer": "Vessel aground",
+"options": [
+"Power-driven vessel under 50 m, underway",
+"Vessel engaged in fishing other than trawling, making way",
+"Power-driven vessel towing, tow over 200 m",
+"Vessel aground"
+],
+"order": [],
+"data": {
+"vessel": "aground",
+"rel": 20,
+"aspect": "starboard side",
+"accept": [
+"Vessel aground"
+],
+"rule": "30(d)"
+},
+"lesson": "",
+"source": "COLREGs 30(d)"
+},
+{
+"id": "nw-sit-head-on",
+"level": 4,
+"prompt": "Situation: head-on. What must be done?",
+"answer": "Both vessels alter course to starboard so each passes on the other's port side.",
+"options": [
+"The vessel with the other on her own starboard side gives way and avoids crossing ahead.",
+"Both vessels alter course to starboard so each passes on the other's port side.",
+"The overtaking vessel keeps out of the way; it is overtaking when coming up from more than 22.5 degrees abaft the beam."
+],
+"order": [],
+"data": {
+"situation": "head-on"
+},
+"lesson": "",
+"source": "COLREGs Rule 14"
+},
+{
+"id": "nw-sit-crossing",
+"level": 4,
+"prompt": "Situation: crossing. What must be done?",
+"answer": "The vessel with the other on her own starboard side gives way and avoids crossing ahead.",
+"options": [
+"The vessel with the other on her own starboard side gives way and avoids crossing ahead.",
+"Both vessels alter course to starboard so each passes on the other's port side.",
+"The overtaking vessel keeps out of the way; it is overtaking when coming up from more than 22.5 degrees abaft the beam."
+],
+"order": [],
+"data": {
+"situation": "crossing"
+},
+"lesson": "",
+"source": "COLREGs Rule 15"
+},
+{
+"id": "nw-sit-overtaking",
+"level": 4,
+"prompt": "Situation: overtaking. What must be done?",
+"answer": "The overtaking vessel keeps out of the way; it is overtaking when coming up from more than 22.5 degrees abaft the beam.",
+"options": [
+"The overtaking vessel keeps out of the way; it is overtaking when coming up from more than 22.5 degrees abaft the beam.",
+"Both vessels alter course to starboard so each passes on the other's port side.",
+"The vessel with the other on her own starboard side gives way and avoids crossing ahead."
+],
+"order": [],
+"data": {
+"situation": "overtaking"
+},
+"lesson": "",
+"source": "COLREGs Rule 13"
+},
+{
+"id": "nw-r18-power-nuc",
+"level": 6,
+"prompt": "A power vessel meets a vessel that is NUC. Who keeps out of the way?",
+"answer": "The power vessel",
+"options": [
+"The power vessel",
+"The nuc vessel",
+"Neither"
+],
+"order": [],
+"data": {
+"own": "power",
+"other": "nuc"
+},
+"lesson": "",
+"source": "COLREGs Rule 18"
+},
+{
+"id": "nw-r18-power-ram",
+"level": 6,
+"prompt": "A power vessel meets a vessel that is RAM. Who keeps out of the way?",
+"answer": "The power vessel",
+"options": [
+"The power vessel",
+"The ram vessel",
+"Neither"
+],
+"order": [],
+"data": {
+"own": "power",
+"other": "ram"
+},
+"lesson": "",
+"source": "COLREGs Rule 18"
+},
+{
+"id": "nw-r18-power-fishing",
+"level": 6,
+"prompt": "A power vessel meets a vessel that is fishing. Who keeps out of the way?",
+"answer": "The power vessel",
+"options": [
+"The power vessel",
+"The fishing vessel",
+"Neither"
+],
+"order": [],
+"data": {
+"own": "power",
+"other": "fishing"
+},
+"lesson": "",
+"source": "COLREGs Rule 18"
+},
+{
+"id": "nw-r18-power-sailing",
+"level": 6,
+"prompt": "A power vessel meets a vessel that is sailing. Who keeps out of the way?",
+"answer": "The power vessel",
+"options": [
+"The power vessel",
+"The sailing vessel",
+"Neither"
+],
+"order": [],
+"data": {
+"own": "power",
+"other": "sailing"
+},
+"lesson": "",
+"source": "COLREGs Rule 18"
+},
+{
+"id": "nw-r18-sailing-nuc",
+"level": 6,
+"prompt": "A sailing vessel meets a vessel that is NUC. Who keeps out of the way?",
+"answer": "The sailing vessel",
+"options": [
+"The sailing vessel",
+"The nuc vessel",
+"Neither"
+],
+"order": [],
+"data": {
+"own": "sailing",
+"other": "nuc"
+},
+"lesson": "",
+"source": "COLREGs Rule 18"
+},
+{
+"id": "nw-r18-sailing-ram",
+"level": 6,
+"prompt": "A sailing vessel meets a vessel that is RAM. Who keeps out of the way?",
+"answer": "The sailing vessel",
+"options": [
+"The sailing vessel",
+"The ram vessel",
+"Neither"
+],
+"order": [],
+"data": {
+"own": "sailing",
+"other": "ram"
+},
+"lesson": "",
+"source": "COLREGs Rule 18"
+},
+{
+"id": "nw-r18-sailing-fishing",
+"level": 6,
+"prompt": "A sailing vessel meets a vessel that is fishing. Who keeps out of the way?",
+"answer": "The sailing vessel",
+"options": [
+"The sailing vessel",
+"The fishing vessel",
+"Neither"
+],
+"order": [],
+"data": {
+"own": "sailing",
+"other": "fishing"
+},
+"lesson": "",
+"source": "COLREGs Rule 18"
+},
+{
+"id": "nw-r18-fishing-nuc",
+"level": 6,
+"prompt": "A fishing vessel meets a vessel that is NUC. Who keeps out of the way?",
+"answer": "The fishing vessel",
+"options": [
+"The fishing vessel",
+"The nuc vessel",
+"Neither"
+],
+"order": [],
+"data": {
+"own": "fishing",
+"other": "nuc"
+},
+"lesson": "",
+"source": "COLREGs Rule 18"
+},
+{
+"id": "nw-r18-fishing-ram",
+"level": 6,
+"prompt": "A fishing vessel meets a vessel that is RAM. Who keeps out of the way?",
+"answer": "The fishing vessel",
+"options": [
+"The fishing vessel",
+"The ram vessel",
+"Neither"
+],
+"order": [],
+"data": {
+"own": "fishing",
+"other": "ram"
+},
+"lesson": "",
+"source": "COLREGs Rule 18"
+}
+]
+}

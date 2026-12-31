@@ -1,0 +1,199 @@
+{
+"schema": 3,
+"game": "precis",
+"section": "css",
+"title": "Precis Condenser",
+"maxLevel": 10,
+"items": [
+{
+"id": "pc-l001",
+"level": 1,
+"prompt": "In March 1940 the All-India Muslim League met in Lahore for a three-day session (22 to 24 March). There it adopted a resolution asking that the areas where Muslims were a majority, in the North-Western and Eastern zones of India, be grouped into \"Independent States\". Their units would be autonomous and sovereign.\n\nThe resolution was presented by A. K. Fazlul Huq, the head of the government of Bengal at the time. It became the political foundation of the Pakistan movement.",
+"answer": "Muslim League session in Lahore, 22 to 24 March 1940.",
+"options": [
+"Muslim League session in Lahore, 22 to 24 March 1940.",
+"15 minutes a day, at most three stories.",
+"Singular subject, singular verb; plural subject, plural verb.",
+"Allahabad, December 1930: Iqbal's presidential address to the Muslim League."
+],
+"order": [],
+"data": {
+"budget": 26,
+"title": "The Lahore Resolution, 1940"
+},
+"lesson": "l001",
+"source": ""
+},
+{
+"id": "pc-l002",
+"level": 1,
+"prompt": "In December 1930, Allama Muhammad Iqbal gave his presidential address at the 21st annual session of the All-India Muslim League, held at Allahabad in the United Provinces.\n\nHe said he would like to see the Punjab, the North-West Frontier Province, Sindh and Baluchistan amalgamated into a single state. He called it a consolidated North-West Indian Muslim State.\n\nThis was ten years before the Lahore Resolution. It is often described as one of the first clear statements of the ideas later called the Two-Nation Theory.",
+"answer": "Allahabad, December 1930: Iqbal's presidential address to the Muslim League.",
+"options": [
+"Muslim League session in Lahore, 22 to 24 March 1940.",
+"Adopted 29 Feb 1956; enforced 23 Mar 1956.",
+"The cell is the basic unit of life.",
+"Allahabad, December 1930: Iqbal's presidential address to the Muslim League."
+],
+"order": [],
+"data": {
+"budget": 28,
+"title": "Allama Iqbal's Allahabad Address, 1930"
+},
+"lesson": "l002",
+"source": ""
+},
+{
+"id": "pc-l003",
+"level": 3,
+"prompt": "A précis is a short, clear summary of a passage in your own words. It keeps the main ideas and the author's tone, and drops examples, repetition and decoration.\n\nA paraphrase says the same thing in different words and is about as long as the original. A précis is much shorter, often about one third of the original length.\n\nFive steps: 1) Read the passage twice. 2) Find the main idea and the supporting points. 3) Write a rough draft in your own words. 4) Cut extra words and check the length. 5) Give it a short title.",
+"answer": "A précis is a short summary in your own words.",
+"options": [
+"Adopted 29 Feb 1956; enforced 23 Mar 1956.",
+"Powered by the Sun.",
+"Per cent means out of 100.",
+"A précis is a short summary in your own words."
+],
+"order": [],
+"data": {
+"budget": 32,
+"title": "What is a précis?"
+},
+"lesson": "l003",
+"source": ""
+},
+{
+"id": "pc-l004",
+"level": 3,
+"prompt": "The cell is the basic unit of structure and function of all living things.\n\nThere are two main types. Prokaryotes are single-celled and include bacteria. Eukaryotes have a nucleus; they include plants and animals, and some single-celled life.\n\nInside a eukaryotic cell, the nucleus houses the chromosomes (the DNA). Mitochondria produce the cell's energy through respiration.\n\nCells were discovered by Robert Hooke in 1665. Cell theory says: all organisms are made of cells; the cell is the basic unit of structure and function; and all cells come from earlier cells.",
+"answer": "The cell is the basic unit of life.",
+"options": [
+"15 minutes a day, at most three stories.",
+"The cell is the basic unit of life.",
+"Allahabad, December 1930: Iqbal's presidential address to the Muslim League.",
+"610 CE, Cave of Hira, Jabal al-Nour near Makkah."
+],
+"order": [],
+"data": {
+"budget": 30,
+"title": "The cell: the unit of life"
+},
+"lesson": "l004",
+"source": ""
+},
+{
+"id": "pc-l005",
+"level": 3,
+"prompt": "Muslims generally believe the first revelation came in 610 CE. The Prophet Muhammad (peace be upon him) was on a retreat in the Cave of Hira, on Jabal al-Nour near Makkah.\n\nThe angel Jibreel (Gabriel) came to him and said, \"Read.\" He replied that he could not read. Then the first lines of chapter 96 of the Quran, Surah Al-Alaq, were revealed: verses 1 to 5.",
+"answer": "610 CE, Cave of Hira, Jabal al-Nour near Makkah.",
+"options": [
+"610 CE, Cave of Hira, Jabal al-Nour near Makkah.",
+"The cell is the basic unit of life.",
+"Per cent means out of 100.",
+"Adopted 29 Feb 1956; enforced 23 Mar 1956."
+],
+"order": [],
+"data": {
+"budget": 22,
+"title": "The first revelation"
+},
+"lesson": "l005",
+"source": ""
+},
+{
+"id": "pc-l006",
+"level": 4,
+"prompt": "For CSS you do not need every story. You need the important ones, understood well.\n\nA daily 15-minute method:\n1) Read the front page of one national newspaper and one international source.\n2) Pick at most three stories.\n3) For each, write: what happened, why it matters for Pakistan, two key terms, and one possible exam question.\n4) Always write the date and the source.\n5) Read one editorial a day and note the writer's argument and any bias.",
+"answer": "15 minutes a day, at most three stories.",
+"options": [
+"Powered by the Sun.",
+"610 CE, Cave of Hira, Jabal al-Nour near Makkah.",
+"15 minutes a day, at most three stories.",
+"Per cent means out of 100."
+],
+"order": [],
+"data": {
+"budget": 26,
+"title": "How to follow the news for CSS"
+},
+"lesson": "l006",
+"source": ""
+},
+{
+"id": "pc-l007",
+"level": 2,
+"prompt": "A singular subject takes a singular verb; a plural subject takes a plural verb.\n\nTricky cases:\n• Words between subject and verb do not change it: \"The box of books is heavy.\"\n• \"Each\", \"every\", \"everyone\", \"either\", \"neither\" are singular: \"Each of the students has a book.\"\n• With \"either…or\" and \"neither…nor\", the verb agrees with the nearer subject: \"Neither the teacher nor the students were late.\"\n• Two subjects joined by \"and\" are usually plural: \"Ali and Sara are friends.\"",
+"answer": "Singular subject, singular verb; plural subject, plural verb.",
+"options": [
+"A précis is a short summary in your own words.",
+"Per cent means out of 100.",
+"Singular subject, singular verb; plural subject, plural verb.",
+"The cell is the basic unit of life."
+],
+"order": [],
+"data": {
+"budget": 27,
+"title": "Subject-verb agreement"
+},
+"lesson": "l007",
+"source": ""
+},
+{
+"id": "pc-l008",
+"level": 3,
+"prompt": "\"Per cent\" means \"out of 100\". 25% means 25 out of 100.\n\nTo find a percentage of a number: number × percentage ÷ 100. Example: 20% of 150 = 150 × 20 ÷ 100 = 30.\n\nShortcuts: 10% = divide by 10. 5% = half of 10%. 1% = divide by 100. So 15% of 200 = 20 + 10 = 30.\n\nPercentage change = (new − old) ÷ old × 100. From 50 to 60: (60 − 50) ÷ 50 × 100 = 20% increase.",
+"answer": "Per cent means out of 100.",
+"options": [
+"Muslim League session in Lahore, 22 to 24 March 1940.",
+"A précis is a short summary in your own words.",
+"Per cent means out of 100.",
+"Powered by the Sun."
+],
+"order": [],
+"data": {
+"budget": 28,
+"title": "Percentages made easy"
+},
+"lesson": "l008",
+"source": ""
+},
+{
+"id": "pc-l009",
+"level": 3,
+"prompt": "The Constituent Assembly adopted Pakistan's first constitution on 29 February 1956. It was enforced on 23 March 1956.\n\nMain features: the country was named the Islamic Republic of Pakistan; it set up a parliamentary form of government; parliament had only one house, the National Assembly (unicameral); and it followed the principle of parity between East Pakistan and West Pakistan.\n\nIt did not last long. On 7 October 1958, President Iskander Mirza abrogated the constitution and imposed martial law.",
+"answer": "Adopted 29 Feb 1956; enforced 23 Mar 1956.",
+"options": [
+"Per cent means out of 100.",
+"Muslim League session in Lahore, 22 to 24 March 1940.",
+"Adopted 29 Feb 1956; enforced 23 Mar 1956.",
+"Singular subject, singular verb; plural subject, plural verb."
+],
+"order": [],
+"data": {
+"budget": 26,
+"title": "The Constitution of 1956"
+},
+"lesson": "l009",
+"source": ""
+},
+{
+"id": "pc-l010",
+"level": 2,
+"prompt": "The water cycle is powered by energy from the Sun.\n\n1) Evaporation: the Sun heats water, which turns into vapour (a gas).\n2) Transpiration: plants release water vapour into the air.\n3) Condensation: the vapour cools and forms tiny liquid droplets, making clouds.\n4) Precipitation: droplets join, grow and fall as rain, snow or hail.\n\nThe water then runs off into rivers or soaks into the ground (infiltration), and the cycle starts again.",
+"answer": "Powered by the Sun.",
+"options": [
+"Adopted 29 Feb 1956; enforced 23 Mar 1956.",
+"Muslim League session in Lahore, 22 to 24 March 1940.",
+"Powered by the Sun.",
+"15 minutes a day, at most three stories."
+],
+"order": [],
+"data": {
+"budget": 24,
+"title": "The water cycle"
+},
+"lesson": "l010",
+"source": ""
+}
+]
+}

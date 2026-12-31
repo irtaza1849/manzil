@@ -203,7 +203,7 @@ fun NewsScreen(app: AppController, courseId: String?, day: Int) {
             Text("No news yet", style = MaterialTheme.typography.headlineSmall)
             Text("Today's news downloads by itself when the phone is online. It is written fresh each day from Pakistani and world headlines, with a link to every original story.", style = MaterialTheme.typography.bodyLarge)
             Row(horizontalArrangement = Arrangement.spacedBy(sp.s)) {
-                OutlinedButton(onClick = { SyncWorker.now(context, false) }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Download now") }
+                OutlinedButton(onClick = { SyncWorker.now(context, force = true) }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Download now") }
                 TextButton(onClick = { reload++ }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Refresh") }
             }
         } else {
@@ -213,7 +213,7 @@ fun NewsScreen(app: AppController, courseId: String?, day: Int) {
             news.national.forEach { NewsCard(it) }
             if (news.international.isNotEmpty()) Text("World", style = MaterialTheme.typography.headlineSmall)
             news.international.forEach { NewsCard(it) }
-            TextButton(onClick = { SyncWorker.now(context, false); reload++ }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Check for newer news") }
+            TextButton(onClick = { SyncWorker.now(context, force = true); reload++ }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Check for newer news") }
         }
         if (courseId != null) {
             Button(onClick = { app.repo.markPart(courseId, day, "news"); app.back() }, modifier = Modifier.fillMaxWidth().heightIn(min = sp.minTouch)) { Text("Mark news done") }

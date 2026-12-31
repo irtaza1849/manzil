@@ -121,7 +121,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         val app = application as ManzilApp
         val controller = AppController(app.repo)
-        SyncWorker.now(this, app.repo.settings.wifiOnly)
+        SyncWorker.now(this, force = false)
 
         setContent {
             @Suppress("UNUSED_EXPRESSION") controller.themeVersion

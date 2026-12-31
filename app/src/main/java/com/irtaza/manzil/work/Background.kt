@@ -80,7 +80,9 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
         var ok = true
         runCatching { Sync.news(applicationContext) }.onFailure { ok = false }
         val cm = applicationContext.getSystemService(android.net.ConnectivityManager::class.java)
-        if (!repo.settings.wifiOnly || cm?.isActiveNetworkMetered == false) {
+        // A tap on "Check now" (force) downloads on any connection; background checks respect Wi-Fi only.
+        val force = inputData.getBoolean("force", false)
+        if (force || !repo.settings.wifiOnly || cm?.isActiveNetworkMetered == false) {
             runCatching {
                 val r = Sync.content(repo)
                 repo.settings.lastSyncNote = r.message
@@ -100,11 +102,13 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
             )
         }
 
-        fun now(context: Context, wifiOnly: Boolean) {
+        /** force = the user asked (any connection, replaces a waiting check); false = the quiet check at app start. */
+        fun now(context: Context, force: Boolean) {
             val c = Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()
             WorkManager.getInstance(context).enqueueUniqueWork(
-                "sync-now", ExistingWorkPolicy.KEEP,
-                OneTimeWorkRequestBuilder<SyncWorker>().setConstraints(c).build(),
+                "sync-now", if (force) ExistingWorkPolicy.REPLACE else ExistingWorkPolicy.KEEP,
+                OneTimeWorkRequestBuilder<SyncWorker>().setConstraints(c)
+                    .setInputData(androidx.work.workDataOf("force" to force)).build(),
             )
         }
     }

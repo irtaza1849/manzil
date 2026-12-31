@@ -163,8 +163,10 @@ fun SettingsScreen(app: AppController) {
             if (s.lastSync == 0L) "Not downloaded yet." else "Last checked: " + DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT).format(Date(s.lastSync)),
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
+        Text("Lessons: content version ${repo.contentVersion}" + (if (s.lastSyncNote.isNotBlank()) " · ${s.lastSyncNote}" else ""),
+            style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         OutlinedButton(onClick = {
-            SyncWorker.now(context, false)
+            SyncWorker.now(context, force = true)
             message = "Checking for new lessons and news now."
         }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Check now (any internet)") }
 

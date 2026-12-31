@@ -100,13 +100,6 @@
 "context": "The COLREGs exist to prevent collisions at sea."
 },
 {
-"word": "compliance",
-"urdu": "تعمیل / پابندی",
-"roman": "taameel / paabandi",
-"meaning": "Following the COLREGs or approved alternative compliance procedures (such as under 33 CFR Part 81 and Part 89).",
-"context": "Alternative compliance covers vessels of special construction or purpose."
-},
-{
 "word": "concise",
 "urdu": "مختصر",
 "roman": "",
@@ -182,13 +175,6 @@
 "roman": "",
 "meaning": "To leave the main subject",
 "context": ""
-},
-{
-"word": "draught",
-"urdu": "پانی میں ڈوبا ہوا حصہ (ڈرافٹ)",
-"roman": "paani mein dooba hua hissa (draft)",
-"meaning": "The international COLREGs spelling for 'draft', referenced in Rule 28 for vessels constrained by their draught.",
-"context": "Rule 28 deals with vessels constrained by their draught (CBD)."
 },
 {
 "word": "editorial",
@@ -275,13 +261,6 @@
 "context": ""
 },
 {
-"word": "look-out",
-"urdu": "نگرانی / دیکھ بھال",
-"roman": "nigraani / dekh bhaal",
-"meaning": "Keeping watch at sea by all available means, including audible, visual, and marine radar means (Rule 5).",
-"context": "Rule 5 requires a proper look-out in any condition of visibility."
-},
-{
 "word": "LUCID",
 "urdu": "واضح",
 "roman": "",
@@ -301,13 +280,6 @@
 "roman": "harkat ya rukh badalna",
 "meaning": "To move or change course skillfully, especially to keep out of the way of another vessel.",
 "context": "A vessel not under command is unable to maneuver as required by the COLREGs (Rule 3(f))."
-},
-{
-"word": "manoeuvre",
-"urdu": "جہاز کا رخ اور چال بدلنا",
-"roman": "jahaaz ka rukh aur chaal badalna",
-"meaning": "Controlling or changing a vessel's movement; referenced in Rule 3 and Rule 27 for vessels restricted in their ability to manoeuvre.",
-"context": "Rule 27 covers vessels restricted in their ability to manoeuvre (RAM)."
 },
 {
 "word": "MERIT",
@@ -448,13 +420,6 @@
 "roman": "",
 "meaning": "Not enough; hard to find",
 "context": ""
-},
-{
-"word": "seamanship",
-"urdu": "بحری مہارت",
-"roman": "bahri mahaarat",
-"meaning": "Practical skill and good judgment at sea required of all navigators under Rule 2 when applying the COLREGs.",
-"context": "Rule 2 requires navigators to exercise good seamanship."
 },
 {
 "word": "seaplane",

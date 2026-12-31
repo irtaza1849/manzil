@@ -252,7 +252,7 @@
     "advanced"
    ],
    "priority": 6,
-   "enabled": false,
+   "enabled": true,
    "disclaimer": "",
    "modules": []
   },
@@ -269,7 +269,7 @@
     "advanced"
    ],
    "priority": 6,
-   "enabled": false,
+   "enabled": true,
    "disclaimer": "",
    "modules": []
   },
@@ -286,7 +286,7 @@
     "advanced"
    ],
    "priority": 6,
-   "enabled": false,
+   "enabled": true,
    "disclaimer": "",
    "modules": []
   },
@@ -388,7 +388,7 @@
     "advanced"
    ],
    "priority": 6,
-   "enabled": false,
+   "enabled": true,
    "disclaimer": "",
    "modules": []
   },
@@ -575,7 +575,7 @@
     "advanced"
    ],
    "priority": 6,
-   "enabled": false,
+   "enabled": true,
    "disclaimer": "",
    "modules": []
   },
@@ -847,7 +847,7 @@
     "advanced"
    ],
    "priority": 6,
-   "enabled": false,
+   "enabled": true,
    "disclaimer": "",
    "modules": []
   },
@@ -966,7 +966,7 @@
     "advanced"
    ],
    "priority": 6,
-   "enabled": false,
+   "enabled": true,
    "disclaimer": "",
    "modules": []
   },
@@ -993,8 +993,7 @@
      "lessons": [
       "ror-b001",
       "ror-b002",
-      "ror-b004",
-      "ror-b005"
+      "ror-b004"
      ]
     }
    ]

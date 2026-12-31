@@ -26,28 +26,82 @@ def clean(key: str) -> str:
     return key
 
 
+MAX_KEYS = 6
+
+
+def _slot(n: int) -> str:
+    return USER if n == 0 else f"{USER}-{n + 1}"      # key 1 keeps its old name, so old installs still work
+
+
+def all_keys() -> list[str]:
+    out = []
+    for n in range(MAX_KEYS):
+        k = keyring.get_password(SERVICE, _slot(n))
+        if k and k not in out:
+            out.append(k)
+    return out
+
+
+def _write(keys: list[str]) -> None:
+    for n in range(MAX_KEYS):
+        if n < len(keys):
+            keyring.set_password(SERVICE, _slot(n), keys[n])
+        else:
+            try:
+                keyring.delete_password(SERVICE, _slot(n))
+            except PasswordDeleteError:
+                pass
+
+
 def get() -> str:
-    return keyring.get_password(SERVICE, USER) or ""
+    """The first key: the one the phone QR code and the GitHub news job use."""
+    ks = all_keys()
+    return ks[0] if ks else ""
 
 
 def has() -> bool:
-    return bool(get())
+    return bool(all_keys())
+
+
+def hints() -> list[str]:
+    return [f"•••• {k[-4:]}" for k in all_keys()]
 
 
 def hint() -> str:
-    k = get()
-    return f"•••• {k[-4:]}" if k else "No key yet"
+    h = hints()
+    if not h:
+        return "No key yet"
+    return h[0] + (f" + {len(h) - 1} more" if len(h) > 1 else "")
 
 
 def save(key: str) -> None:
-    keyring.set_password(SERVICE, USER, clean(key))
+    """Replaces the first key (kept for older code and tests)."""
+    ks = all_keys()
+    k = clean(key)
+    _write([k] + [x for x in ks[1:] if x != k])
+
+
+def add(key: str) -> int:
+    """Adds a key at the end. Returns how many keys there are now."""
+    k = clean(key)
+    ks = all_keys()
+    if k in ks:
+        raise ValueError("That key is already saved.")
+    if len(ks) >= MAX_KEYS:
+        raise ValueError(f"Up to {MAX_KEYS} keys can be saved. Remove one first.")
+    _write(ks + [k])
+    return len(ks) + 1
+
+
+def remove(index: int) -> None:
+    ks = all_keys()
+    if not 0 <= index < len(ks):
+        raise ValueError("No such key.")
+    _write(ks[:index] + ks[index + 1:])
 
 
 def forget() -> None:
-    try:
-        keyring.delete_password(SERVICE, USER)
-    except PasswordDeleteError:
-        pass
+    _write([])
 
 
 def push_to_github(key: str | None = None) -> str:

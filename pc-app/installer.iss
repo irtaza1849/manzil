@@ -1,6 +1,6 @@
 ﻿; Manzil Studio installer (Inno Setup 7). Build with build.ps1.
 #define AppName "Manzil Studio"
-#define AppVersion "2.0.1"
+#define AppVersion "2.0.2"
 
 [Setup]
 AppId={{6F2B7C1E-4E8A-4C1B-9D57-6A1E5C0B3F21}

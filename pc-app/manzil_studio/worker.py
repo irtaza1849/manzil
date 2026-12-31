@@ -23,7 +23,7 @@ class Worker:
     def __init__(self, settings: Settings | None = None, store: Store | None = None, gemini_factory=None):
         self.s = settings or Settings.load()
         self.store = store or Store(home_dir() / "studio.db")
-        self.gemini_factory = gemini_factory or (lambda: Gemini(keys.get(), self.s.model, self.store,
+        self.gemini_factory = gemini_factory or (lambda: Gemini(keys.all_keys(), self.s.model, self.store,
                                                                 self.s.rpm, self.s.rpd))
         self.status, self.detail = "Idle", ""
         self.current: dict | None = None
@@ -85,6 +85,7 @@ class Worker:
         self.current = job
         self.set_status(KIND_STATUS[job["kind"]], job["key"])
         self.pipeline.ai = self.gemini_factory()          # picks up a new key or model at once
+        self.pipeline.ai.job = job["key"]                 # a half-done task stays with its key
         try:
             self.pipeline.handle(job)
             self.store.finish(job["id"])
@@ -118,6 +119,7 @@ class Worker:
         paused = self.s.paused and self.current is None
         return {"status": "Paused" if paused else self.status,
                 "detail": "Paused. Press Resume to continue." if paused else self.detail, "counts": self.store.counts(),
-                "callsToday": self.store.calls_since(86400), "rpd": self.s.rpd, "rpm": self.s.rpm,
+                "callsToday": self.store.calls_since(86400), "rpd": self.s.rpd * max(1, len(keys.all_keys())),
+                "keyHints": keys.hints(), "rpm": self.s.rpm,
                 "paused": self.s.paused, "key": keys.hint(), "model": self.s.model,
                 "time": time.time()}

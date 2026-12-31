@@ -47,6 +47,8 @@ class Store:
         self.db = sqlite3.connect(self.path, check_same_thread=False, isolation_level=None, timeout=30)
         self.db.row_factory = sqlite3.Row
         self.db.executescript(SCHEMA)
+        if "who" not in [r[1] for r in self.db.execute("PRAGMA table_info(calls)")]:
+            self.db.execute("ALTER TABLE calls ADD COLUMN who TEXT NOT NULL DEFAULT ''")   # which key (a short hash)
         self._fts = self._try_fts()
 
     def _try_fts(self) -> bool:
@@ -123,6 +125,7 @@ class Store:
         assert state in ("done", "failed", "quarantined")
         with self._lock:
             self.db.execute("UPDATE jobs SET state=?, error=?, updated=? WHERE id=?", (state, error[:2000], time.time(), job_id))
+            self.db.execute("DELETE FROM kv WHERE k = 'jobkey:' || (SELECT key FROM jobs WHERE id=?)", (job_id,))
 
     def retry_later(self, job_id: int, delay: float, error: str = "", count_attempt: bool = True) -> None:
         with self._lock:
@@ -161,18 +164,23 @@ class Store:
             self.db.execute("DELETE FROM jobs WHERE key=? AND state!='running'", (key,))
 
     # ------------------------------------------------------------ quota
-    def record_call(self) -> None:
+    def record_call(self, who: str = "") -> None:
         with self._lock:
             now = time.time()
-            self.db.execute("INSERT INTO calls VALUES(?)", (now,))
+            self.db.execute("INSERT INTO calls(ts, who) VALUES(?, ?)", (now, who))
             self.db.execute("DELETE FROM calls WHERE ts < ?", (now - 2 * 86400,))
 
-    def calls_since(self, seconds: float) -> int:
-        return self.db.execute("SELECT COUNT(*) FROM calls WHERE ts >= ?", (time.time() - seconds,)).fetchone()[0]
+    def calls_since(self, seconds: float, who: str | None = None) -> int:
+        q, a = "SELECT COUNT(*) FROM calls WHERE ts >= ?", [time.time() - seconds]
+        if who is not None:
+            q, a = q + " AND who = ?", a + [who]
+        return self.db.execute(q, a).fetchone()[0]
 
-    def oldest_call_since(self, seconds: float) -> float | None:
-        r = self.db.execute("SELECT MIN(ts) FROM calls WHERE ts >= ?", (time.time() - seconds,)).fetchone()
-        return r[0]
+    def oldest_call_since(self, seconds: float, who: str | None = None) -> float | None:
+        q, a = "SELECT MIN(ts) FROM calls WHERE ts >= ?", [time.time() - seconds]
+        if who is not None:
+            q, a = q + " AND who = ?", a + [who]
+        return self.db.execute(q, a).fetchone()[0]
 
     # ------------------------------------------------------------ sources
     def add_source(self, sid: str, kind: str, title: str, url: str, subject: str, chunks: list[str]) -> int:

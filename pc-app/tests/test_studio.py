@@ -481,3 +481,68 @@ def test_github_token_problems_are_explained():
     gh = GitHub("github_pat_" + "y" * 30, transport=httpx.MockTransport(lambda r: httpx.Response(401)))
     with pytest.raises(GitHubProblem, match="refused the token"):
         gh.check()
+
+
+# ---------------------------------------------------------------- several keys
+def test_several_keys_are_stored_in_order(home):
+    from manzil_studio import keys
+    a, b, c = "FAKE_A" + "a" * 24, "FAKE_B" + "b" * 24, "FAKE_C" + "c" * 24
+    assert keys.add(a) == 1 and keys.add(b) == 2 and keys.add(c) == 3
+    with pytest.raises(ValueError):
+        keys.add(b)                                     # no duplicates
+    assert keys.all_keys() == [a, b, c] and keys.get() == a
+    assert keys.hint() == "•••• aaaa + 2 more"
+    keys.remove(0)
+    assert keys.all_keys() == [b, c] and keys.get() == b    # key 2 becomes key 1
+    keys.forget()
+    assert keys.all_keys() == []
+
+
+def _quota_transport(used_up: set, seen: list):
+    def t(url, body, headers):
+        k = headers["x-goog-api-key"]
+        seen.append(k[:6])
+        if k in used_up:
+            return 429, {"error": {"message": "quota", "details": [{"retryDelay": "3600s"}]}}
+        return 200, {"candidates": [{"content": {"parts": [{"text": "{}"}]}}]}
+    return t
+
+
+def test_next_key_takes_over_when_one_is_used_up(store):
+    a, b = "FAKE_A" + "a" * 24, "FAKE_B" + "b" * 24
+    seen = []
+    g = Gemini([a, b], "m", store, rpm=60, rpd=2, transport=_quota_transport(set(), seen), sleep=lambda s: None)
+    for _ in range(4):
+        g.ask("x")
+    assert seen == ["FAKE_A", "FAKE_A", "FAKE_B", "FAKE_B"]      # rpd counts for each key
+    with pytest.raises(QuotaWait):
+        g.ask("x")                                               # every key rests now
+    seen.clear()
+    g2 = Gemini([a, b], "m", Store(":memory:"), transport=_quota_transport({a}, seen), sleep=lambda s: None)
+    g2.ask("x")                                                  # Google says key A is used up
+    assert seen == ["FAKE_A", "FAKE_B"]
+
+
+def test_half_done_task_waits_for_its_own_key_while_next_task_uses_another(store):
+    a, b = "FAKE_A" + "a" * 24, "FAKE_B" + "b" * 24
+    used_up, seen = set(), []
+    t = _quota_transport(used_up, seen)
+    g = Gemini([a, b], "m", store, transport=t, sleep=lambda s: None)
+    g.job = "lesson:one"
+    g.ask("step 1")                                              # task one started on key A
+    used_up.add(a)                                               # then key A runs out
+    with pytest.raises(QuotaWait, match="this task waits"):
+        g.ask("step 2")
+    g2 = Gemini([a, b], "m", store, transport=t, sleep=lambda s: None)
+    g2.job = "lesson:two"
+    seen.clear()
+    g2.ask("step 1")                                             # the next task goes to key B
+    assert seen == ["FAKE_B"]
+    g3 = Gemini([a, b], "m", store, transport=t, sleep=lambda s: None)
+    g3.job = "lesson:one"
+    with pytest.raises(QuotaWait):                               # still waiting for key A, not moved to B
+        g3.ask("step 2")
+    store.enqueue("draft_lesson", "lesson:one", {})
+    jid = store.db.execute("SELECT id FROM jobs WHERE key='lesson:one'").fetchone()[0]
+    store.finish(jid)
+    assert store.get("jobkey:lesson:one") is None                # finished tasks forget their key

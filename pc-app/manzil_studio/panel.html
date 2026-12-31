@@ -125,11 +125,12 @@ label{font-size:13px;color:var(--muted)}
 </section>
 
 <section id="settings" class="hidden">
-  <div class="card"><h2>Gemini key</h2>
-    <p>Current: <b id="keyHint">—</b></p>
-    <div class="row"><input id="keyInput" type="password" placeholder="Paste your key here" style="flex:1;min-width:280px" autocomplete="off">
-      <button class="btn" id="keySave">Save key</button><button class="btn danger" id="keyForget">Remove</button></div>
-    <p class="muted">Paste once. It is kept in Windows Credential Manager and sent to GitHub for the daily news. It is never put in any file or build. Get a free key at aistudio.google.com/apikey.</p>
+  <div class="card"><h2>Gemini keys</h2>
+    <table id="keyList"></table>
+    <div class="row" style="margin-top:8px"><input id="keyInput" type="password" placeholder="Paste a key here" style="flex:1;min-width:280px" autocomplete="off">
+      <button class="btn" id="keySave">Add key</button></div>
+    <p class="muted">You can add up to 6 keys. Studio uses key 1 first; when a key reaches its daily limit, new tasks go to the next key. A task that a key already started waits for that same key. Key 1 is also the one sent to GitHub and to your phone. Extra keys only help if each comes from a different Google Cloud project, because Google's free limits apply per project.</p>
+    <p class="muted">Keys are kept in Windows Credential Manager, never in any file or build. Get a free key at aistudio.google.com/apikey.</p>
     <h2 style="margin-top:16px">Give the key to your phone</h2>
     <p class="muted">On the phone: Settings, Get key from PC, then point the camera at this code. Hide it again when done.</p>
     <button class="btn ghost" id="qrBtn">Show code for my phone</button>
@@ -150,7 +151,7 @@ label{font-size:13px;color:var(--muted)}
     <div class="grid">
       <label>Model<br><input id="sModel"></label>
       <label>Requests a minute<br><input id="sRpm" type="number"></label>
-      <label>Requests a day<br><input id="sRpd" type="number"></label>
+      <label>Requests a day (each key)<br><input id="sRpd" type="number"></label>
       <label>New lessons a day<br><input id="sLpd" type="number"></label>
       <label>Rewrites before holding back<br><input id="sRew" type="number"></label>
       <label>Upload every (minutes)<br><input id="sEvery" type="number"></label>
@@ -187,7 +188,8 @@ async function refresh(){ try{S=await api('/api/state');}catch(e){$('#statusText
   $('#ghStatus').textContent=g.viaGit?'Uploads with Git from the project folder on this PC':g.connected?
     ('Connected'+(g.waiting?` · ${g.waiting} files waiting to upload`:'')):('Not connected'+(g.waiting?` · ${g.waiting} files waiting to upload`:''));
   $('#ghSteps').style.display=(g.connected||g.viaGit)?'none':'block';
-  const st=S.settings; $('#keyHint').textContent=S.key; $('#sModel').value=st.model; $('#sRpm').value=st.rpm; $('#sRpd').value=st.rpd; $('#sLpd').value=st.lessons_per_day;
+  const kh=S.keyHints||[]; $('#keyList').innerHTML=kh.length?kh.map((h,i)=>`<tr><td>Key ${i+1}${i===0?' (phone and news)':''}</td><td><b>${esc(h)}</b></td><td><button class="btn small danger" onclick="removeKey(${i})">Remove</button></td></tr>`).join(''):'<tr><td class="muted">No key yet. Get a free key at aistudio.google.com/apikey.</td></tr>';
+  const st=S.settings; $('#sModel').value=st.model; $('#sRpm').value=st.rpm; $('#sRpd').value=st.rpd; $('#sLpd').value=st.lessons_per_day;
   $('#sRew').value=st.max_rewrites; $('#sEvery').value=st.publish_every_min; $('#sAuto').checked=st.auto_publish; $('#sStart').checked=S.autostart; $('#repoPath').textContent='Project folder: '+st.repo;}
 $('#pauseBtn').onclick=()=>act('/api/pause',{paused:!S?.paused}).then(refresh);
 $('#publishBtn').onclick=()=>act('/api/publish',{}).then(refresh);
@@ -242,8 +244,8 @@ async function loadHeld(){const d=await api('/api/held'); $('#heldTable').innerH
 // ---------------- key and settings
 $('#ghSave').onclick=async()=>{const k=$('#ghInput').value; $('#ghInput').value=''; try{await act('/api/github',{token:k});}catch(e){} refresh();};
 $('#ghForget').onclick=async()=>{if(confirm('Remove the GitHub token from this PC? Lessons will stop going to phones.')){await act('/api/github',null,'DELETE'); refresh();}};
-$('#keySave').onclick=async()=>{const k=$('#keyInput').value; $('#keyInput').value=''; await act('/api/key',{key:k}); refresh();};
-$('#keyForget').onclick=async()=>{if(confirm('Remove the key from this PC?')){await act('/api/key',undefined,'DELETE'); refresh();}};
+$('#keySave').onclick=async()=>{const k=$('#keyInput').value; $('#keyInput').value=''; try{await act('/api/key',{key:k});}catch(e){} refresh();};
+async function removeKey(i){if(confirm(`Remove key ${i+1} from this PC?`)){try{await act('/api/key/remove',{index:i});}catch(e){} refresh();}}
 $('#qrBtn').onclick=async()=>{const q=$('#qr'); if(q.style.display==='block'){q.style.display='none';URL.revokeObjectURL($('#qrImg').src);$('#qrBtn').textContent='Show code for my phone';return;}
   const b=await api('/api/key/qr'); $('#qrImg').src=URL.createObjectURL(b); q.style.display='block'; $('#qrBtn').textContent='Hide code';
   setTimeout(()=>{if(q.style.display==='block')$('#qrBtn').click();},120000);};

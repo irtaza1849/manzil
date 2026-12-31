@@ -57,7 +57,8 @@ def create_app(worker: Worker) -> FastAPI:
     # ---------------------------------------------------------------- panel
     @app.get("/", response_class=HTMLResponse)
     def panel():
-        return PANEL.read_text("utf-8").replace("{{VERSION}}", APP_VERSION)
+        return HTMLResponse(PANEL.read_text("utf-8").replace("{{VERSION}}", APP_VERSION),
+                            headers={"Cache-Control": "no-store"})      # after an update, never show an old panel
 
     @app.get("/api/state")
     def state():
@@ -344,24 +345,47 @@ def create_app(worker: Worker) -> FastAPI:
         return ok("GitHub token removed from this PC.")
 
     # ---------------------------------------------------------------- key and settings
-    @app.post("/api/key")
-    def save_key(d: dict = Body(...)):
-        try:
-            keys.save(str(d.get("key", "")))
-        except ValueError as e:
-            bad(str(e))
-        msgs = ["Key saved on this PC."]
+    def _first_key_to_github(msgs: list) -> None:
+        if not keys.has():
+            return
         try:
             msgs.append(keys.push_to_github())
         except RuntimeError as e:
             msgs.append(f"GitHub not updated: {e}")
+
+    def _wake_waiting_jobs() -> None:      # a new key can take over work that waited for the limit
+        store.db.execute("UPDATE jobs SET not_before=0 WHERE state='queued' AND error LIKE '%limit%'")
         worker.poke()
+
+    @app.post("/api/key")
+    def add_key(d: dict = Body(...)):
+        try:
+            n = keys.add(str(d.get("key", "")))
+        except ValueError as e:
+            bad(str(e))
+        msgs = ["Key saved on this PC." if n == 1 else
+                f"Key {n} saved. Studio uses the next key when one reaches its daily limit."]
+        if n == 1:                               # the phone and the news job use the first key
+            _first_key_to_github(msgs)
+        _wake_waiting_jobs()
+        return ok(" ".join(msgs), hint=keys.hint())
+
+    @app.post("/api/key/remove")
+    def remove_key(d: dict = Body(...)):
+        try:
+            i = int(d.get("index", -1))
+            keys.remove(i)
+        except (ValueError, TypeError) as e:
+            bad(str(e))
+        msgs = ["Key removed from this PC."]
+        if i == 0:
+            _first_key_to_github(msgs)
         return ok(" ".join(msgs), hint=keys.hint())
 
     @app.delete("/api/key")
     def forget_key():
         keys.forget()
-        return ok("Key removed from this PC.")
+        return ok("All keys removed from this PC.")
 
     @app.get("/api/key/qr")
     def key_qr():

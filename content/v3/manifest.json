@@ -1,13 +1,13 @@
 {
 "schema": 3,
-"version": 6,
+"version": 7,
 "minAppVersion": 3,
-"created": "2026-12-31T19:48:18+00:00",
+"created": "2026-12-31T19:55:48+00:00",
 "files": [
 {
 "path": "catalog.json",
-"sha256": "0d4601c0aedf8e91c5ef4a61d69954c39d4fe37c76649554833c0e8221ebed0e",
-"size": 26427
+"sha256": "0a2def484858191f22579dbb8f8a301c6784bdc151cc1103650dfec91d5f2a69",
+"size": 26445
 },
 {
 "path": "colregs.json",
@@ -16,8 +16,8 @@
 },
 {
 "path": "dictionary.json",
-"sha256": "a2eb3a9f104a4b20fc55a9997665c8e90ee15c9196a72ab3d25ed7df5ac5e7a8",
-"size": 6705
+"sha256": "1e7166b870fb6910bd3e16b05bb18827d735b296487e10f693c24b6e1a2b09d9",
+"size": 11704
 },
 {
 "path": "lessons/l001.json",
@@ -83,6 +83,11 @@
 "path": "lessons/ror-b004.json",
 "sha256": "267dc0c26769701dacf782deb7fc21e94eaee74efdf62708eac131499632b4d5",
 "size": 18073
+},
+{
+"path": "lessons/ror-b005.json",
+"sha256": "872173cf834d3e51e4a0a25f1851c42b0e0b04f3f0b42b2fab2eb9d8c92741b1",
+"size": 14849
 },
 {
 "path": "media/0ecc4c5e17fff683.jpg",
@@ -166,8 +171,8 @@
 },
 {
 "path": "packs/lexicon.json",
-"sha256": "66df9e246d35ec4cb3d529b9ce94089cb991f42ee88d42a0bb8749df8d37f4a7",
-"size": 16103
+"sha256": "c59f0d11d7cf8c1056f712b02af7954dfabb19106971a8451bee3f09a0625718",
+"size": 28769
 },
 {
 "path": "packs/navmath.json",
@@ -181,18 +186,18 @@
 },
 {
 "path": "packs/palace.json",
-"sha256": "2cb5010d7dc5fc958838fd0adee9db0052e79ca52c585bc033629c5f5042bb37",
-"size": 6663
+"sha256": "13476ba31257e57a352e7055725c1eff79acdc209b51f754e0c6004929d5ec72",
+"size": 7587
 },
 {
 "path": "packs/precis.json",
-"sha256": "f4da4461b1692d90a23a0acb5e80f05afdd07e1dd031ad3e1f8bc4c439cb9768",
-"size": 15177
+"sha256": "bac22bcccb1ac00974c73b0d5916d9dfa30d9aa68accea9b7a828cf568b280dd",
+"size": 17278
 },
 {
 "path": "packs/rapidfire.json",
-"sha256": "acf2b409afb7e92d8049e0fc712d0ebc09bb75566a69e8b8c18b646974952815",
-"size": 25379
+"sha256": "6eb00db18337e8ff806187e0b9d8971e6e4dcd36e853c4c179dbf2ff8b89d41b",
+"size": 28469
 },
 {
 "path": "packs/spotter.json",
@@ -211,8 +216,13 @@
 }
 ],
 "changed": [
+"catalog.json",
 "dictionary.json",
-"packs/lexicon.json"
+"lessons/ror-b005.json",
+"packs/lexicon.json",
+"packs/palace.json",
+"packs/precis.json",
+"packs/rapidfire.json"
 ],
 "removed": []
 }

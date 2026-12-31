@@ -214,6 +214,23 @@
 "data": {},
 "lesson": "ror-b004",
 "source": ""
+},
+{
+"id": "mp-ror-b005",
+"level": 2,
+"prompt": "Special Status and Visibility Definitions",
+"answer": "",
+"options": [],
+"order": [
+"Rule 3 (Part A) sets out general definitions for the rest of the rules, including power-driven vessels, sailing vessels, NUC, and RAM.",
+"Rule 27 covers NUC and RAM vessels, Rule 28 covers CBD vessels, and Rule 35 covers sound signals in restricted visibility.",
+"Under Rule 22, minimum light visibility ranges vary with vessel length; for vessels over 50 m, masthead lights are 6 miles and sidelights, sternlight, towing lights, and all-round lights are 3 miles.",
+"Rules 4 to 6 apply in any condition of visibility, requiring a proper lookout by all available means and a safe speed.",
+"These excerpts do not include the full verbatim Rule 3 wording for NUC, RAM, CBD, length, breadth, in sight of one another, or restricted visibility."
+],
+"data": {},
+"lesson": "ror-b005",
+"source": ""
 }
 ]
 }

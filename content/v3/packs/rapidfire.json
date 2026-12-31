@@ -1162,6 +1162,106 @@
 },
 "lesson": "ror-b004",
 "source": ""
+},
+{
+"id": "rf-ror-b005-0",
+"level": 1,
+"prompt": "Which rule in Part A sets out general definitions such as 'not under command' and 'vessel restricted in her ability to manoeuvre'?",
+"answer": "Rule 3",
+"options": [
+"Rule 1",
+"Rule 2",
+"Rule 3",
+"Rule 4"
+],
+"order": [],
+"data": {
+"why": "Rule 3 – General Definitions sets out key definitions that apply to terms in the rest of the rules, including 'power-driven vessels', 'sailing vessels', 'not under command', and 'vessel restricted in her ability to manoeuvre'.",
+"title": "Special Status and Visibility Definitions",
+"section": "navy"
+},
+"lesson": "ror-b005",
+"source": ""
+},
+{
+"id": "rf-ror-b005-1",
+"level": 2,
+"prompt": "Under Rule 22, for a vessel greater than 50 metres in length, what are the minimum visibility ranges for masthead lights and sidelights?",
+"answer": "6 miles for masthead lights and 3 miles for sidelights",
+"options": [
+"6 miles for masthead lights and 3 miles for sidelights",
+"3 miles for masthead lights and 6 miles for sidelights",
+"6 miles for both masthead lights and sidelights",
+"3 miles for both masthead lights and sidelights"
+],
+"order": [],
+"data": {
+"why": "For vessels greater than 50 metres in length, Rule 22 specifies 6 miles for masthead lights and 3 miles for sidelights (as well as 3 miles each for the sternlight, towing lights, and an all-round light).",
+"title": "Special Status and Visibility Definitions",
+"section": "navy"
+},
+"lesson": "ror-b005",
+"source": ""
+},
+{
+"id": "rf-ror-b005-2",
+"level": 3,
+"prompt": "Which rule in Part C (Lights and Shapes) specifically covers Vessels Constrained by Their Draught (Draft)?",
+"answer": "Rule 28",
+"options": [
+"Rule 25",
+"Rule 27",
+"Rule 28",
+"Rule 30"
+],
+"order": [],
+"data": {
+"why": "Rule 28 covers Vessels Constrained by Their Draught (spelled 'Draft' in the USCG handbook).",
+"title": "Special Status and Visibility Definitions",
+"section": "navy"
+},
+"lesson": "ror-b005",
+"source": ""
+},
+{
+"id": "rf-ror-b005-3",
+"level": 4,
+"prompt": "According to Rule 5, what must be used to keep a proper lookout at sea?",
+"answer": "All available means, including audible, visual, and marine radar means",
+"options": [
+"Visual means only during daylight hours",
+"Marine radar only when visibility drops",
+"All available means, including audible, visual, and marine radar means",
+"Sound signals listed in Rule 35"
+],
+"order": [],
+"data": {
+"why": "Rule 5 states that keeping a proper lookout involves all available means, including audible means, visual means, and the use of marine radar.",
+"title": "Special Status and Visibility Definitions",
+"section": "navy"
+},
+"lesson": "ror-b005",
+"source": ""
+},
+{
+"id": "rf-ror-b005-4",
+"level": 1,
+"prompt": "Which rule in Part D covers Sound Signals in Restricted Visibility?",
+"answer": "Rule 35",
+"options": [
+"Rule 32",
+"Rule 33",
+"Rule 34",
+"Rule 35"
+],
+"order": [],
+"data": {
+"why": "Under Part D (Sound and Light Signals), Rule 35 is titled Sound Signals in Restricted Visibility.",
+"title": "Special Status and Visibility Definitions",
+"section": "navy"
+},
+"lesson": "ror-b005",
+"source": ""
 }
 ]
 }

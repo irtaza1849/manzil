@@ -114,7 +114,7 @@ class Pipeline:
         from .catalog import normalise
         cat = normalise(cat)
         tmp = self.v3 / "catalog.json.tmp"
-        tmp.write_text(json.dumps(cat, ensure_ascii=False, indent=1), "utf-8")
+        tmp.write_text(json.dumps(cat, ensure_ascii=False, indent=1), "utf-8", newline="\n")
         tmp.replace(self.v3 / "catalog.json")
 
     def subject(self, sid: str, cat: dict | None = None) -> dict:
@@ -362,7 +362,7 @@ class Pipeline:
         path = self.v3 / "lessons" / f"{lesson['id']}.json"
         path.parent.mkdir(parents=True, exist_ok=True)
         tmp = path.with_suffix(".tmp")
-        tmp.write_text(json.dumps(lesson, ensure_ascii=False, indent=1), "utf-8")
+        tmp.write_text(json.dumps(lesson, ensure_ascii=False, indent=1), "utf-8", newline="\n")
         tmp.replace(path)
         row = self.store.plan_row(lesson["id"]) or {"module": lesson["module"], "module_title": lesson["module"],
                                                     "level": lesson["level"]}

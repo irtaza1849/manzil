@@ -52,7 +52,7 @@ def build_manifest(v3: Path, now: str | None = None) -> tuple[dict, bool]:
                                  "files": files, "changed": changed, "removed": removed})
     data = m.model_dump(by_alias=True)
     tmp = mf.with_suffix(".tmp")
-    tmp.write_text(json.dumps(data, indent=0), "utf-8")
+    tmp.write_text(json.dumps(data, indent=0), "utf-8", newline="\n")
     tmp.replace(mf)
     return data, True
 

@@ -336,3 +336,16 @@ def test_no_console_gets_a_log_file(home, monkeypatch):
         assert (home_dir() / "studio.log").is_file()
     finally:
         sys.stdout.close()
+
+
+def test_content_files_use_lf_so_hashes_match_github(tmp_path):
+    """Phones check every file's SHA-256. Git stores LF, so Studio must write LF on Windows too,
+    or every download would be rejected as damaged."""
+    from manzil_studio import catalog, packs, publisher
+    v3 = tmp_path / "v3"
+    catalog.seed_v3(tmp_path)
+    packs.compile_all(v3)
+    publisher.build_manifest(v3)
+    files = [p for p in v3.rglob("*.json")]
+    assert files
+    assert not [p.name for p in files if b"\r" in p.read_bytes()]

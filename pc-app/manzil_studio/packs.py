@@ -372,8 +372,8 @@ def compile_all(v3: Path, log=lambda m: None) -> list[str]:
 
 def _write(path: Path, data: dict) -> None:
     text = json.dumps(data, ensure_ascii=False, indent=0, sort_keys=False)
-    if path.is_file() and path.read_text("utf-8") == text:
+    if path.is_file() and path.read_bytes() == text.encode("utf-8"):   # bytes: line endings count
         return
     tmp = path.with_suffix(".tmp")
-    tmp.write_text(text, "utf-8")
+    tmp.write_text(text, "utf-8", newline="\n")
     tmp.replace(path)

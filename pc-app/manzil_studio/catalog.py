@@ -195,7 +195,7 @@ def seed_v3(content_dir: Path) -> list[str]:
     cat_file = v3 / "catalog.json"
     if not cat_file.is_file():
         cat = default_catalog()
-        cat_file.write_text(json.dumps(cat, ensure_ascii=False, indent=1), "utf-8")
+        cat_file.write_text(json.dumps(cat, ensure_ascii=False, indent=1), "utf-8", newline="\n")
         notes.append("Catalog created.")
     cat = json.loads(cat_file.read_text("utf-8"))
     subs = {s["id"]: s for s in cat["subjects"]}
@@ -208,7 +208,7 @@ def seed_v3(content_dir: Path) -> list[str]:
         except Exception as e:  # noqa: BLE001
             notes.append(f"{f.name} not converted: {e}")
             continue
-        out.write_text(json.dumps(lesson, ensure_ascii=False, indent=1), "utf-8")
+        out.write_text(json.dumps(lesson, ensure_ascii=False, indent=1), "utf-8", newline="\n")
         s = subs.get(lesson["subject"])
         if s is not None:
             mods = s.setdefault("modules", [])
@@ -219,5 +219,5 @@ def seed_v3(content_dir: Path) -> list[str]:
             if lesson["id"] not in mod["lessons"]:
                 mod["lessons"].append(lesson["id"])
         notes.append(f"{f.name} converted.")
-    cat_file.write_text(json.dumps(normalise(cat), ensure_ascii=False, indent=1), "utf-8")
+    cat_file.write_text(json.dumps(normalise(cat), ensure_ascii=False, indent=1), "utf-8", newline="\n")
     return notes

@@ -1,0 +1,4 @@
+# Content files are checked byte for byte (SHA-256 in content/v3/manifest.json) by the phone.
+# Git must never change their line endings.
+content/v3/** -text
+news/** -text

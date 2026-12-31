@@ -1,8 +1,8 @@
 {
 "schema": 3,
-"version": 5,
+"version": 6,
 "minAppVersion": 3,
-"created": "2026-12-31T19:31:29+00:00",
+"created": "2026-12-31T19:48:18+00:00",
 "files": [
 {
 "path": "catalog.json",
@@ -16,8 +16,8 @@
 },
 {
 "path": "dictionary.json",
-"sha256": "66fc2667bac467f2453dd9c1e7ce1e89534f99ab554bb78994e70c121b65908b",
-"size": 10127
+"sha256": "a2eb3a9f104a4b20fc55a9997665c8e90ee15c9196a72ab3d25ed7df5ac5e7a8",
+"size": 6705
 },
 {
 "path": "lessons/l001.json",
@@ -166,8 +166,8 @@
 },
 {
 "path": "packs/lexicon.json",
-"sha256": "4d33922d59d6c86f19bd76b8fbc004cf78b91c7d4f38fa06bde34a181afe4280",
-"size": 24838
+"sha256": "66df9e246d35ec4cb3d529b9ce94089cb991f42ee88d42a0bb8749df8d37f4a7",
+"size": 16103
 },
 {
 "path": "packs/navmath.json",
@@ -211,29 +211,8 @@
 }
 ],
 "changed": [
-"catalog.json",
 "dictionary.json",
-"lessons/ror-b001.json",
-"lessons/ror-b002.json",
-"lessons/ror-b004.json",
-"media/0ecc4c5e17fff683.jpg",
-"media/1ddab3284d4f1f05.jpg",
-"media/308dc2919221b959.jpg",
-"media/32c69688a4601e8b.jpg",
-"media/3b00c8d85459f35b.jpg",
-"media/6ea9246e33d82643.jpg",
-"media/7cb02c6bc74fd27e.png",
-"media/876ecd0dea2aa411.png",
-"media/b4cbd9eb19913b26.jpg",
-"media/bb4b9521691d5e0f.png",
-"media/c15ceccad171c977.png",
-"media/ea9387b1c9b6d0ae.jpg",
-"media/f08afa4a1c2b4183.jpg",
-"packs/lexicon.json",
-"packs/palace.json",
-"packs/precis.json",
-"packs/rapidfire.json",
-"packs/timeline.json"
+"packs/lexicon.json"
 ],
 "removed": []
 }

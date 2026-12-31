@@ -2,24 +2,10 @@
 "schema": 3,
 "words": [
 {
-"word": "ABATE",
-"urdu": "کم ہونا",
-"roman": "",
-"meaning": "To become less strong",
-"context": ""
-},
-{
 "word": "abrogated",
 "urdu": "منسوخ",
 "roman": "",
 "meaning": "Officially cancelled.",
-"context": ""
-},
-{
-"word": "ACUMEN",
-"urdu": "فہم",
-"roman": "",
-"meaning": "Skill in making good judgements",
 "context": ""
 },
 {
@@ -51,31 +37,10 @@
 "context": "A vessel engaged in fishing uses nets, lines, trawls, or other fishing apparatus which restrict maneuverability (Rule 3(d))."
 },
 {
-"word": "BENIGN",
-"urdu": "بے ضرر",
-"roman": "",
-"meaning": "Gentle and kind; not harmful",
-"context": ""
-},
-{
 "word": "bias",
 "urdu": "جانبداری",
 "roman": "",
 "meaning": "Leaning unfairly to one side.",
-"context": ""
-},
-{
-"word": "BOLSTER",
-"urdu": "تقویت دینا",
-"roman": "",
-"meaning": "To support or strengthen",
-"context": ""
-},
-{
-"word": "CANDID",
-"urdu": "صاف گو",
-"roman": "",
-"meaning": "Honest and direct",
 "context": ""
 },
 {
@@ -142,20 +107,6 @@
 "context": "Rule 1(c) allows special rules for vessels proceeding under convoy."
 },
 {
-"word": "CURTAIL",
-"urdu": "کم کرنا",
-"roman": "",
-"meaning": "To reduce or limit",
-"context": ""
-},
-{
-"word": "DEARTH",
-"urdu": "قلت",
-"roman": "",
-"meaning": "A shortage of something",
-"context": ""
-},
-{
 "word": "Demarcation",
 "urdu": "حد بندی",
 "roman": "Had-bandi",
@@ -170,31 +121,10 @@
 "context": "In the U.S. handbook, waters outside the demarcation lines are COLREGS Waters."
 },
 {
-"word": "DIGRESS",
-"urdu": "موضوع سے ہٹنا",
-"roman": "",
-"meaning": "To leave the main subject",
-"context": ""
-},
-{
 "word": "editorial",
 "urdu": "اداریہ",
 "roman": "",
 "meaning": "A newspaper's own opinion article.",
-"context": ""
-},
-{
-"word": "EMINENT",
-"urdu": "ممتاز",
-"roman": "",
-"meaning": "Famous and respected",
-"context": ""
-},
-{
-"word": "ERADICATE",
-"urdu": "جڑ سے ختم کرنا",
-"roman": "",
-"meaning": "To remove completely",
 "context": ""
 },
 {
@@ -212,60 +142,11 @@
 "context": "A vessel not under command cannot maneuver through some exceptional circumstance (Rule 3(f))."
 },
 {
-"word": "FERVENT",
-"urdu": "پرجوش",
-"roman": "",
-"meaning": "Showing strong feeling",
-"context": ""
-},
-{
-"word": "FRUGAL",
-"urdu": "کفایت شعار",
-"roman": "",
-"meaning": "Careful not to waste money",
-"context": ""
-},
-{
-"word": "GRAVE",
-"urdu": "سنگین",
-"roman": "",
-"meaning": "Very serious",
-"context": ""
-},
-{
 "word": "high seas",
 "urdu": "کھلے سمندر",
 "roman": "khulay samandar",
 "meaning": "Open ocean waters outside harbors, rivers, and inland waters.",
 "context": "Rule 1(a) applies to all vessels upon the high seas and connected navigable waters."
-},
-{
-"word": "HOSTILE",
-"urdu": "دشمنانہ",
-"roman": "",
-"meaning": "Unfriendly; showing opposition",
-"context": ""
-},
-{
-"word": "IMPEDE",
-"urdu": "رکاوٹ ڈالنا",
-"roman": "",
-"meaning": "To slow down or block",
-"context": ""
-},
-{
-"word": "JUDICIOUS",
-"urdu": "دانشمندانہ",
-"roman": "",
-"meaning": "Showing good judgement",
-"context": ""
-},
-{
-"word": "LUCID",
-"urdu": "واضح",
-"roman": "",
-"meaning": "Clear and easy to understand",
-"context": ""
 },
 {
 "word": "majority",
@@ -282,20 +163,6 @@
 "context": "A vessel not under command is unable to maneuver as required by the COLREGs (Rule 3(f))."
 },
 {
-"word": "MERIT",
-"urdu": "خوبی",
-"roman": "",
-"meaning": "The quality of deserving praise",
-"context": ""
-},
-{
-"word": "MITIGATE",
-"urdu": "کم کرنا",
-"roman": "",
-"meaning": "To make less severe",
-"context": ""
-},
-{
 "word": "navigable",
 "urdu": "جہاز رانی کے قابل",
 "roman": "jahaz raani ke qaabil",
@@ -303,24 +170,10 @@
 "context": "Rule 1(a) covers connected waters navigable by seagoing vessels."
 },
 {
-"word": "NOVICE",
-"urdu": "نو آموز",
-"roman": "",
-"meaning": "A beginner",
-"context": ""
-},
-{
 "word": "nucleus",
 "urdu": "مرکزہ",
 "roman": "",
 "meaning": "The part of a cell that holds its chromosomes.",
-"context": ""
-},
-{
-"word": "OBSOLETE",
-"urdu": "متروک",
-"roman": "",
-"meaning": "No longer used; out of date",
 "context": ""
 },
 {
@@ -345,13 +198,6 @@
 "context": ""
 },
 {
-"word": "PRAGMATIC",
-"urdu": "عملی",
-"roman": "",
-"meaning": "Practical and realistic",
-"context": ""
-},
-{
 "word": "precipitation",
 "urdu": "بارش",
 "roman": "",
@@ -366,13 +212,6 @@
 "context": "A power-driven vessel is any vessel propelled by machinery (Rule 3(b))."
 },
 {
-"word": "PRUDENT",
-"urdu": "محتاط",
-"roman": "",
-"meaning": "Wise and careful about the future",
-"context": ""
-},
-{
 "word": "précis",
 "urdu": "خلاصہ",
 "roman": "",
@@ -385,13 +224,6 @@
 "roman": "Tauseeq karna",
 "meaning": "To formally approve and make a treaty legally binding for a country.",
 "context": "Vessels flying the flags of states that ratify the treaty are bound to the Rules."
-},
-{
-"word": "RECTIFY",
-"urdu": "درست کرنا",
-"roman": "",
-"meaning": "To put right; correct",
-"context": ""
 },
 {
 "word": "resolution",
@@ -415,13 +247,6 @@
 "context": "Rule 1(b) mentions roadsteads among the areas where special local rules may apply."
 },
 {
-"word": "SCARCE",
-"urdu": "نایاب",
-"roman": "",
-"meaning": "Not enough; hard to find",
-"context": ""
-},
-{
 "word": "seaplane",
 "urdu": "سمندری طیارہ",
 "roman": "samandari tayyara",
@@ -443,45 +268,10 @@
 "context": ""
 },
 {
-"word": "TEDIOUS",
-"urdu": "اکتا دینے والا",
-"roman": "",
-"meaning": "Long and boring",
-"context": ""
-},
-{
 "word": "unicameral",
 "urdu": "یک ایوانی",
 "roman": "",
 "meaning": "Having only one house of parliament.",
-"context": ""
-},
-{
-"word": "UNIFY",
-"urdu": "متحد کرنا",
-"roman": "",
-"meaning": "To bring together as one",
-"context": ""
-},
-{
-"word": "VALID",
-"urdu": "درست",
-"roman": "",
-"meaning": "Acceptable; legally or logically sound",
-"context": ""
-},
-{
-"word": "WANE",
-"urdu": "گھٹنا",
-"roman": "",
-"meaning": "To become smaller or weaker",
-"context": ""
-},
-{
-"word": "ZEAL",
-"urdu": "جوش",
-"roman": "",
-"meaning": "Great energy for a cause",
 "context": ""
 }
 ]

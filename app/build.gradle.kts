@@ -14,10 +14,10 @@ android {
 
     defaultConfig {
         applicationId = "com.irtaza.manzil"
-        minSdk = 24
+        minSdk = 26
         targetSdk = 37
-        versionCode = 2
-        versionName = "1.0.0"
+        versionCode = 3
+        versionName = "3.0.0"
     }
 
     // Same key as version 0.1.0 (the standard Android debug key), so updates install over it and keep progress.
@@ -80,4 +80,11 @@ dependencies {
     implementation("androidx.room:room-runtime:2.8.5")
     implementation("androidx.room:room-ktx:2.8.5")
     ksp("androidx.room:room-compiler:2.8.5")
+
+    // Reads the key QR shown by Manzil Studio (core only: no camera library, the phone's camera app takes the photo).
+    implementation("com.google.zxing:core:3.5.3")
+
+    testImplementation("junit:junit:4.13.2")
+    // Android's org.json is a stub in JVM unit tests, so the real one is used there.
+    testImplementation("org.json:json:20240303")
 }

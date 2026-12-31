@@ -26,6 +26,20 @@ object Http {
         }
     }
 
+    fun getBytes(url: String, timeoutMs: Int = 30_000): ByteArray {
+        val c = URL(url).openConnection() as HttpURLConnection
+        c.connectTimeout = timeoutMs
+        c.readTimeout = timeoutMs
+        c.setRequestProperty("User-Agent", "Manzil-Android")
+        try {
+            val code = c.responseCode
+            if (code !in 200..299) throw HttpError(code, "HTTP $code")
+            return c.inputStream.use { it.readBytes() }
+        } finally {
+            c.disconnect()
+        }
+    }
+
     fun postJson(url: String, body: String, headers: Map<String, String>, timeoutMs: Int = 90_000): String {
         val c = URL(url).openConnection() as HttpURLConnection
         c.requestMethod = "POST"
@@ -107,70 +121,26 @@ Do not invent facts. If unsure about a fact, put it in "facts" with "Needs revie
     }
 }
 
-/** Downloads new lessons and the daily news from the public GitHub repository. */
+/** Downloads content (through [ContentStore]) and the daily news from the public GitHub repository. */
 object Sync {
     const val BASE = "https://raw.githubusercontent.com/irtaza1849/manzil/main"
 
-    /** Returns the number of new or updated files saved. Every file is checked before it is saved. */
-    fun content(context: Context): Int {
-        val dir = ContentLoader.downloadedDir(context)
-        val indexText = Http.get("$BASE/content/index.json")
-        val index = ContentLoader.parseIndex(JSONObject(indexText))
-        val local = runCatching { ContentLoader.index(context) }.getOrNull()
-        var saved = 0
-        val known = local?.lessons?.map { it.id }?.toSet() ?: emptySet()
-        for (info in index.lessons) {
-            val path = "lessons/${info.id}.json"
-            if (info.id in known && ContentLoader.exists(context, path) && (local?.version ?: 0) >= index.version) continue
-            val text = runCatching { Http.get("$BASE/content/$path") }.getOrNull() ?: continue
-            if (runCatching { ContentLoader.parseLesson(JSONObject(text)) }.isFailure) continue
-            File(dir, path).apply { parentFile?.mkdirs() }.writeText(text); saved++
-        }
-        for (c in index.courses) {
-            val text = runCatching { Http.get("$BASE/content/courses/$c.json") }.getOrNull() ?: continue
-            if (runCatching { JSONObject(text).getInt("days") }.isFailure) continue
-            File(dir, "courses/$c.json").apply { parentFile?.mkdirs() }.writeText(text)
-        }
-        runCatching { Http.get("$BASE/content/vocab.json") }.getOrNull()?.let { t ->
-            if (runCatching { JSONObject(t).getJSONArray("words") }.isSuccess) File(dir, "vocab.json").writeText(t)
-        }
-        // Save the index last, so a half-finished download never points at missing lessons.
-        File(dir, "index.json").apply { parentFile?.mkdirs() }.writeText(indexText)
-        return saved
-    }
+    fun content(repo: Repository): SyncResult = repo.store.sync()
 
     fun newsFile(context: Context) = File(context.filesDir, "news/latest.json")
 
     /** False when there is no news file yet (the daily job has not run). */
     fun news(context: Context): Boolean {
         val text = try { Http.get("$BASE/news/latest.json") } catch (e: HttpError) { if (e.code == 404) return false else throw e }
-        News.parse(JSONObject(text)) // throws if bad
-        newsFile(context).apply { parentFile?.mkdirs() }.writeText(text)
+        Parse.news(JSONObject(text)) // throws if bad
+        val f = newsFile(context).apply { parentFile?.mkdirs() }
+        val tmp = File(f.parentFile, "latest.tmp")
+        tmp.writeText(text)
+        if (!tmp.renameTo(f)) { f.delete(); tmp.renameTo(f) }
         return true
     }
 }
 
-data class NewsItem(
-    val title: String, val summary: String, val why: String, val terms: List<String>,
-    val question: String, val source: String, val link: String, val date: String,
-)
-
-data class NewsDay(val date: String, val national: List<NewsItem>, val international: List<NewsItem>)
-
 object News {
-    fun parse(o: JSONObject): NewsDay {
-        fun items(a: JSONArray?): List<NewsItem> = if (a == null) emptyList() else List(a.length()) { i ->
-            val x = a.getJSONObject(i)
-            NewsItem(
-                x.getString("title"), x.optString("summary"), x.optString("why"),
-                x.optJSONArray("terms")?.let { t -> List(t.length()) { t.getString(it) } } ?: emptyList(),
-                x.optString("question"), x.optString("source"), x.optString("link"), x.optString("date"),
-            )
-        }
-        return NewsDay(o.getString("date"), items(o.optJSONArray("national")), items(o.optJSONArray("international")))
-    }
-
-    fun load(context: Context): NewsDay? = runCatching {
-        parse(JSONObject(Sync.newsFile(context).readText()))
-    }.getOrNull()
+    fun load(context: Context): NewsDay? = runCatching { Parse.news(JSONObject(Sync.newsFile(context).readText())) }.getOrNull()
 }

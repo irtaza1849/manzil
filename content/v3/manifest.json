@@ -1,8 +1,8 @@
 {
 "schema": 3,
-"version": 2,
+"version": 3,
 "minAppVersion": 3,
-"created": "2026-12-31T17:03:34+00:00",
+"created": "2026-12-31T17:37:07+00:00",
 "files": [
 {
 "path": "catalog.json",
@@ -96,8 +96,8 @@
 },
 {
 "path": "packs/nightwatch.json",
-"sha256": "20ca008a8511e263e4d8c5e5cfa9b1eafb494a597a60b5fb2fec6b3bb5034dab",
-"size": 79702
+"sha256": "829655327dc5b5fb7153addc9627ca53d137d2293c9549fe83e980d0fdd0e4f4",
+"size": 87303
 },
 {
 "path": "packs/palace.json",
@@ -131,7 +131,7 @@
 }
 ],
 "changed": [
-"catalog.json"
+"packs/nightwatch.json"
 ],
 "removed": []
 }

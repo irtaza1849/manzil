@@ -2,7 +2,29 @@
 
 New session: read this file and Manzil-plan.md first. Update this file after every piece of work.
 
-## Now
+## Now (31 December 2026): version 3.0.0 built and tested
+The owner gave two full build specs (saved in docs/specs/android-app-spec.md and docs/specs/studio-spec.md) and these decisions:
+- Navy is a separate section with 11 subjects; ROR most important, Indian Orbit second. Multiple Navy courses.
+- Manzil Studio is fully automatic, starts with Windows, runs in the background; manual add/edit of books, files, links, subjects and courses stays as an option, with no code changes needed.
+- Choice C: lessons publish automatically with no review marks. A silent fact-check gate stays: failing lessons are rewritten, then held back on the PC ("Held back" tab), never published.
+- Key entry must be easy and never in any build: paste once in Studio (Windows Credential Manager, pushed to the GitHub secret automatically); phone gets it by scanning the QR code Studio shows ("Show code for my phone"). The QR path needs no password; typing a key by hand stays behind the password.
+
+Done:
+- Manzil Studio 2.0 (pc-app/manzil_studio, commit 3a83bdb): Python 3.13 (D:\Irtaza\softwares\Python313, venv D:\Irtaza\softwares\studio313). FastAPI panel on 127.0.0.1:47615 with token, tray icon, start with Windows, SQLite job queue (resumes after crash), quota-aware Gemini client, ingestion (PDF, Word, text, links, Wikipedia), Wikimedia photos via the en.wikipedia API (commons.wikimedia.org does not resolve on this PC), planner, writer, critic gate, quarantine, 12 game pack compilers, COLREGs rule table, delta manifest publisher. Installer: pc-app/installer-output/ManzilStudio-Setup-2.0.0.exe (build with pc-app/build.ps1).
+- Content format v3 in content/v3 (catalog.json, lessons, packs, colregs.json, dictionary.json, manifest.json, now version 3). 1.0 files (content/index.json, content/lessons) are kept unchanged for 1.0 phones.
+- Android 3.0.0 (versionCode 3, minSdk 26): CSS/Navy switch on Home, subjects by level, courses of four kinds (fixed, ladder, cycle, revision) from the catalog, 9-step lessons (recall before reveal, picture carousel with zoom, 5 activity types: order, match, label, gap, fix), Urdu dictionary bottom sheet (Nastaliq, roman, meaning, context), exact resume (step, question, scroll), Bridge night mode (turn a ship, lights and arcs from the rule table, day shapes, sound signals), photo gallery per subject, 12 games with levels (80% to move up), revision with ease (fast correct answers skip a box), My mistakes log, notes export (Markdown and JSON), topic/weekly tests and 30-minute timed mocks with time per question and weak topics, sepia and high-contrast themes, "Get key from PC" QR reader (ZXing core). Content updates: atomic SHA-256 checked sync with rollback (ContentStore). Database v3 (auto-migration from v2).
+- release/Manzil-3.0.0.apk.
+
+Tested by Claude (31 December 2026):
+- Android unit tests: 29 pass (spaced intervals and ease, planner for all course kinds, content sync: damaged file, bad catalog, newer-app content, rollback to previous and to bundled content, keeps 2 versions, path escape, QR payload parsing).
+- Emulator (Android 16): 1.0.0 with progress (1 lesson done, 1 lesson at step 3, 9 revision questions) upgraded to 3.0.0 over the top: all kept; lesson reopened at step 3. Picture step, order activity and Check, quiz wrong answer -> My mistakes. Navy section and its courses. Bridge night mode head-on and starboard views (green on the left when head-on: correct). Night-Watch game played to the result screen. Revision answer moves the box. Sepia theme. QR key: a FAKE key QR made by Studio's own code, read from a picture, saved with no password (shown as ••••qqqq). No crashes in the log.
+- Studio: 18 tests pass, 1 skipped (UNCLOS text not downloaded). Built exe started with no console, panel and status answered, requests without the token refused. Found and fixed: with no console the panel never started (uvicorn logging); output now goes to studio.log.
+- Fixed after testing: Night-Watch question asked "which side" but answers named only the vessel (now "What is it?", the side is explained after); short category names in Bridge mode.
+Not tested: the real Gemini path anywhere (no key on this PC; Claude must not use the owner's key), the tray icon menu by hand, a phone camera photo of a real screen QR, Android 11 with 3.0, a real phone with 3.0, the Studio installer install/uninstall for 2.0.
+Not done from the spec: biometric lock and DataStore (settings stay in SharedPreferences; key in Android Keystore).
+**Next for the owner:** 1) install ManzilStudio-Setup-2.0.0.exe, open "Key and settings", paste the Gemini key once (it also goes to the GitHub secret); 2) on the phone install Manzil-3.0.0.apk over the old app, then Settings -> "Get key from PC (scan QR)"; 3) leave the PC on: Studio writes lessons by itself, starting with ROR.
+
+## Before (27 December 2026)
 Version 1.0.0 is built, tested on emulators and published (27 December 2026).
 - Phone app: release/Manzil-1.0.0.apk, also on GitHub release v1.0.0. Installs over 0.1.0 and keeps progress.
 - PC app "Manzil Studio": pc-app/ (source), pc-app/installer/ManzilStudio-Setup-1.0.0.exe, also on the release.

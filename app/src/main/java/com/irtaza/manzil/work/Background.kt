@@ -69,22 +69,31 @@ object Notify {
     }
 }
 
-/** Downloads new lessons (Wi-Fi only by default) and today's news. Runs daily and when the app opens. */
+/**
+ * Downloads news on any connection (it is tiny), and new content when allowed
+ * (Wi-Fi only by default). Runs twice a day and when the app opens.
+ */
 class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result = withContext(Dispatchers.IO) {
         val app = applicationContext as ManzilApp
+        val repo = app.repo
         var ok = true
         runCatching { Sync.news(applicationContext) }.onFailure { ok = false }
-        runCatching {
-            if (Sync.content(applicationContext) >= 0) withContext(Dispatchers.Main) { app.repo.reloadContent() }
-        }.onFailure { ok = false }
-        if (ok) app.repo.settings.lastSync = System.currentTimeMillis()
+        val cm = applicationContext.getSystemService(android.net.ConnectivityManager::class.java)
+        if (!repo.settings.wifiOnly || cm?.isActiveNetworkMetered == false) {
+            runCatching {
+                val r = Sync.content(repo)
+                repo.settings.lastSyncNote = r.message
+                if (r.downloaded > 0 || r.reused > 0) withContext(Dispatchers.Main) { repo.reloadContent() }
+            }.onFailure { ok = false; repo.settings.lastSyncNote = "Could not update: ${it.message ?: "no connection"}" }
+        }
+        if (ok) repo.settings.lastSync = System.currentTimeMillis()
         if (ok) Result.success() else Result.retry()
     }
 
     companion object {
         fun schedule(context: Context, wifiOnly: Boolean) {
-            val c = Constraints.Builder().setRequiredNetworkType(if (wifiOnly) NetworkType.UNMETERED else NetworkType.CONNECTED).build()
+            val c = Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()
             WorkManager.getInstance(context).enqueueUniquePeriodicWork(
                 "sync", ExistingPeriodicWorkPolicy.UPDATE,
                 PeriodicWorkRequestBuilder<SyncWorker>(12, TimeUnit.HOURS).setConstraints(c).build(),
@@ -92,7 +101,7 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
         }
 
         fun now(context: Context, wifiOnly: Boolean) {
-            val c = Constraints.Builder().setRequiredNetworkType(if (wifiOnly) NetworkType.UNMETERED else NetworkType.CONNECTED).build()
+            val c = Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()
             WorkManager.getInstance(context).enqueueUniqueWork(
                 "sync-now", ExistingWorkPolicy.KEEP,
                 OneTimeWorkRequestBuilder<SyncWorker>().setConstraints(c).build(),

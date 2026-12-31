@@ -34,6 +34,9 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.foundation.text.KeyboardOptions
 import com.irtaza.manzil.AppController
 import com.irtaza.manzil.Screen
+import com.irtaza.manzil.data.KeyQr
+import androidx.core.content.FileProvider
+import java.io.File
 import com.irtaza.manzil.ui.theme.LocalSpacing
 import com.irtaza.manzil.work.CheckWorker
 import com.irtaza.manzil.work.Reminder
@@ -81,13 +84,52 @@ fun SettingsScreen(app: AppController) {
     }
 
     var keyDialog by remember { mutableStateOf(false) }
+    var qrFile by remember { mutableStateOf<File?>(null) }
+
+    // "Get key from PC": the QR path needs no password (see KeyQr). The photo is deleted straight after reading.
+    fun useQr(read: suspend () -> String?) {
+        scope.launch {
+            val text = runCatching { withContext(Dispatchers.Default) { read() } }.getOrNull()
+            qrFile?.delete()
+            val p = KeyQr.parse(text)
+            message = when {
+                p == null && text == null -> "No QR code found. Hold the phone steady, fill the photo with the QR, and try again."
+                p == null -> "That QR is not a Manzil key."
+                else -> {
+                    s.saveApiKey(p.key)
+                    if (p.model.isNotBlank()) s.model = p.model
+                    CheckWorker.enqueue(context)
+                    "Key saved from the PC (${s.apiKeyHint})."
+                }
+            }
+            tick++
+        }
+    }
+    val qrPhoto = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
+        val f = qrFile
+        if (ok && f != null) useQr { KeyQr.read(f) } else f?.delete()
+    }
+    val qrPick = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri ->
+        if (uri != null) useQr {
+            context.contentResolver.openInputStream(uri)?.use { input ->
+                val f = File(context.cacheDir, "key-qr-pick.jpg")
+                f.outputStream().use { input.copyTo(it) }
+                KeyQr.read(f).also { f.delete() }
+            }
+        }
+    }
 
     Page(app, "Settings") {
         if (message.isNotBlank()) SmallNote(message)
 
         Text("Theme", style = MaterialTheme.typography.titleMedium)
         Row(horizontalArrangement = Arrangement.spacedBy(sp.s)) {
-            listOf("system" to "Phone setting", "light" to "Light", "dark" to "Dark").forEach { (v, label) ->
+            listOf("system" to "Phone", "light" to "Light", "dark" to "Dark").forEach { (v, label) ->
+                FilterChip(selected = s.theme == v, onClick = { s.theme = v; app.themeVersion++; tick++ }, label = { Text(label) })
+            }
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(sp.s)) {
+            listOf("sepia" to "Sepia (easy reading)", "contrast" to "High contrast").forEach { (v, label) ->
                 FilterChip(selected = s.theme == v, onClick = { s.theme = v; app.themeVersion++; tick++ }, label = { Text(label) })
             }
         }
@@ -135,10 +177,18 @@ fun SettingsScreen(app: AppController) {
 
         Text("Writing check (Gemini)", style = MaterialTheme.typography.titleMedium)
         Text("Key: ${s.apiKeyHint} · Model: ${s.model}", style = MaterialTheme.typography.bodyMedium)
-        Button(onClick = { keyDialog = true }, modifier = Modifier.heightIn(min = sp.minTouch)) {
-            Text(if (s.hasApiKey) "Change API key" else "Add API key")
+        Button(onClick = {
+            val f = File(File(context.filesDir, "photos").apply { mkdirs() }, "key-qr.jpg")
+            qrFile = f
+            val uri = FileProvider.getUriForFile(context, context.packageName + ".files", f)
+            runCatching { qrPhoto.launch(uri) }.onFailure { message = "No camera app found. Use \"QR from a picture\" instead." }
+        }, modifier = Modifier.fillMaxWidth().heightIn(min = sp.minTouch)) { Text("Get key from PC (scan QR)") }
+        Text("In Manzil Studio on the PC open \"Key and settings\", press \"Show code for my phone\", then photograph the screen.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Row(horizontalArrangement = Arrangement.spacedBy(sp.s)) {
+            OutlinedButton(onClick = { qrPick.launch("image/*") }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("QR from a picture") }
+            TextButton(onClick = { keyDialog = true }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("Type the key (needs password)") }
         }
-        Text("The key is kept encrypted on this phone only. Get a free key at aistudio.google.com/apikey.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text("The key is kept encrypted on this phone only.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
 
         TextButton(onClick = { app.open(Screen.About) }, modifier = Modifier.heightIn(min = sp.minTouch)) { Text("About Manzil") }
     }

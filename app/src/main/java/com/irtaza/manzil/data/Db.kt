@@ -1,6 +1,8 @@
 package com.irtaza.manzil.data
 
 import androidx.room.AutoMigration
+import androidx.room.ColumnInfo
+import androidx.room.Insert
 import androidx.room.Dao
 import androidx.room.Database
 import androidx.room.Entity
@@ -22,6 +24,9 @@ data class ProgressEntity(
     val stateJson: String,
     val completed: Boolean,
     val updatedAt: Long,
+    @ColumnInfo(defaultValue = "") val moduleId: String = "",
+    /** Scroll position inside the open step, so resume is exact. */
+    @ColumnInfo(defaultValue = "0") val scrollOffset: Int = 0,
 )
 
 /** Which screen was open, so the app reopens exactly where the user left. */
@@ -31,6 +36,8 @@ data class AppStateEntity(
     val screen: String,
     val courseId: String?,
     val lessonId: String?,
+    /** Section shown on the home screen (css or navy). */
+    @ColumnInfo(defaultValue = "css") val section: String = "css",
 )
 
 /** A course the user has started. Several can run at once. */
@@ -46,6 +53,21 @@ data class ReviewEntity(
     val dueDay: Long,
     val misses: Int,
     val updatedAt: Long,
+    /** SM-2 style ease x100 (see Scheduler). */
+    @ColumnInfo(defaultValue = "250") val ease: Int = 250,
+)
+
+/** "My Mistakes": every wrong answer, append-only. Never edited or deleted by updates. */
+@Entity(tableName = "mistake_log")
+data class MistakeEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val at: Long,
+    val courseId: String,
+    val lessonId: String,
+    val question: String,
+    val chosen: String,
+    val correct: String,
+    val why: String,
 )
 
 /** Personal notes: kind is "keypoints", "mistakes" or "highlights". Never overwritten by updates. */
@@ -116,6 +138,9 @@ interface ManzilDao {
     @Query("SELECT * FROM hw_job WHERE status IN ('queued_ocr','queued_mark','needs_key')") suspend fun pendingJobs(): List<HwJobEntity>
     @Query("DELETE FROM hw_job WHERE id = :id") suspend fun deleteJob(id: Long)
 
+    @Insert suspend fun addMistake(m: MistakeEntity): Long
+    @Query("SELECT * FROM mistake_log ORDER BY at DESC") suspend fun mistakes(): List<MistakeEntity>
+
     @Upsert suspend fun upsertDayPart(d: DayPartEntity)
     @Query("SELECT * FROM day_part") suspend fun dayParts(): List<DayPartEntity>
 }
@@ -124,10 +149,11 @@ interface ManzilDao {
     entities = [
         ProgressEntity::class, AppStateEntity::class, EnrollmentEntity::class, ReviewEntity::class,
         NoteEntity::class, GameStatEntity::class, TestResultEntity::class, HwJobEntity::class, DayPartEntity::class,
+        MistakeEntity::class,
     ],
-    version = 2,
+    version = 3,
     exportSchema = true,
-    autoMigrations = [AutoMigration(from = 1, to = 2)],
+    autoMigrations = [AutoMigration(from = 1, to = 2), AutoMigration(from = 2, to = 3)],
 )
 abstract class ManzilDb : RoomDatabase() {
     abstract fun dao(): ManzilDao

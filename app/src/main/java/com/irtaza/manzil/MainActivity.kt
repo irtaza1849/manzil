@@ -20,6 +20,9 @@ import androidx.compose.ui.Modifier
 import com.irtaza.manzil.data.AppStateEntity
 import com.irtaza.manzil.data.Repository
 import com.irtaza.manzil.ui.AboutScreen
+import com.irtaza.manzil.ui.BridgeScreen
+import com.irtaza.manzil.ui.GalleryScreen
+import com.irtaza.manzil.ui.SubjectScreen
 import com.irtaza.manzil.ui.CoursesScreen
 import com.irtaza.manzil.ui.DayScreen
 import com.irtaza.manzil.ui.GameScreen
@@ -39,7 +42,10 @@ import com.irtaza.manzil.work.SyncWorker
 
 sealed interface Screen {
     data object Home : Screen
-    data object Courses : Screen
+    data class Courses(val section: String) : Screen
+    data class Subject(val subjectId: String) : Screen
+    data class Gallery(val subjectId: String) : Screen
+    data object Bridge : Screen
     data class Road(val courseId: String) : Screen
     data class Day(val courseId: String, val day: Int) : Screen
     data class Lesson(val courseId: String, val lessonId: String) : Screen
@@ -62,11 +68,16 @@ class AppController(val repo: Repository) {
     var themeVersion by mutableStateOf(0)
 
     init {
+        // Reopen the lesson exactly where it was left (step, question and scroll come from its saved progress).
         val s = repo.savedState
         if (s?.screen == "lesson" && s.courseId != null && s.lessonId != null && repo.lesson(s.lessonId) != null) {
             val course = repo.course(s.courseId)
-            val day = course?.let { c -> (1..c.days).firstOrNull { repo.lessonsForDay(c, it).contains(s.lessonId) } }
-            if (course != null && day != null) stack.add(Screen.Day(course.id, day))
+            if (s.courseId.startsWith("subject:")) stack.add(Screen.Subject(s.courseId.removePrefix("subject:")))
+            else if (course != null) {
+                val planner = repo.planner
+                val day = (1..course.days).firstOrNull { planner.lessonsForDay(course, it).contains(s.lessonId) }
+                if (day != null) stack.add(Screen.Day(course.id, day))
+            }
             stack.add(Screen.Lesson(s.courseId, s.lessonId))
         }
     }
@@ -98,8 +109,8 @@ class AppController(val repo: Repository) {
     private fun persist() {
         val t = top
         repo.saveState(
-            if (t is Screen.Lesson) AppStateEntity(screen = "lesson", courseId = t.courseId, lessonId = t.lessonId)
-            else AppStateEntity(screen = "home", courseId = null, lessonId = null)
+            if (t is Screen.Lesson) AppStateEntity(screen = "lesson", courseId = t.courseId, lessonId = t.lessonId, section = repo.settings.section)
+            else AppStateEntity(screen = "home", courseId = null, lessonId = null, section = repo.settings.section)
         )
     }
 }
@@ -114,9 +125,11 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             @Suppress("UNUSED_EXPRESSION") controller.themeVersion
-            val dark = when (app.repo.settings.theme) {
-                "light" -> false
+            val theme = app.repo.settings.theme
+            val dark = when (theme) {
+                "light", "sepia" -> false
                 "dark" -> true
+                "contrast" -> false
                 else -> isSystemInDarkTheme()
             }
             // The app's own theme choice also decides the status bar icon colour.
@@ -124,13 +137,16 @@ class MainActivity : ComponentActivity() {
                 val style = if (dark) SystemBarStyle.dark(Color.TRANSPARENT) else SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
                 enableEdgeToEdge(statusBarStyle = style, navigationBarStyle = style)
             }
-            ManzilTheme(dark = dark) {
+            ManzilTheme(dark = dark, style = theme) {
                 // Surface (not a plain Box) so every text gets the right colour for light or dark.
                 Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
                     BackHandler(enabled = controller.stack.size > 1) { controller.back() }
                     when (val s = controller.top) {
                         Screen.Home -> HomeScreen(controller)
-                        Screen.Courses -> CoursesScreen(controller)
+                        is Screen.Courses -> CoursesScreen(controller, s.section)
+                        is Screen.Subject -> SubjectScreen(controller, s.subjectId)
+                        is Screen.Gallery -> GalleryScreen(controller, s.subjectId)
+                        Screen.Bridge -> BridgeScreen(controller)
                         is Screen.Road -> RoadScreen(controller, s.courseId)
                         is Screen.Day -> DayScreen(controller, s.courseId, s.day)
                         is Screen.Lesson -> LessonScreen(controller, s.courseId, s.lessonId)

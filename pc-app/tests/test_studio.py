@@ -317,3 +317,22 @@ def test_catalog_file_has_every_field(repo):
         assert {"enabled", "priority", "modules", "disclaimer"} <= s.keys()
     for c in cat["courses"]:
         assert {"subjects", "levels", "plan", "writingEvery"} <= c.keys()
+
+
+def test_no_console_gets_a_log_file(home, monkeypatch):
+    """The installed exe has no console (stdout/stderr are None); uvicorn's logging then crashes
+    and the panel never opens. serve() must give it a log file first."""
+    import sys
+    from manzil_studio import __main__ as entry
+    from manzil_studio.config import home_dir
+    monkeypatch.setattr(sys, "stdout", None)
+    monkeypatch.setattr(sys, "stderr", None)
+    entry._console_streams()
+    try:
+        assert sys.stdout is not None and sys.stderr is not None
+        import logging.config
+        import uvicorn.config
+        logging.config.dictConfig(uvicorn.config.LOGGING_CONFIG)   # the call that failed before
+        assert (home_dir() / "studio.log").is_file()
+    finally:
+        sys.stdout.close()

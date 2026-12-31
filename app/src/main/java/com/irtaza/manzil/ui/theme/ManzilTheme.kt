@@ -91,6 +91,23 @@ private val DarkColors = darkColorScheme(
     error = Color(0xFFF0A08F),
 )
 
+/** Warm paper tones for long reading. */
+private val SepiaColors = LightColors.copy(
+    background = Color(0xFFF3E9D2), surface = Color(0xFFF8F0DC), onBackground = Color(0xFF3B2F20), onSurface = Color(0xFF3B2F20),
+    surfaceVariant = Color(0xFFE8DABB), onSurfaceVariant = Color(0xFF5A4A33), primary = Color(0xFF5B4120), onPrimary = Color(0xFFF8F0DC),
+    primaryContainer = Color(0xFFE6D3AE), onPrimaryContainer = Color(0xFF3B2F20), outlineVariant = Color(0xFFD9C8A4),
+    surfaceContainerLow = Color(0xFFF5EBD5), surfaceContainer = Color(0xFFEDE1C6),
+)
+
+/** Maximum contrast: pure black on white, strong borders. */
+private val HighContrastColors = lightColorScheme(
+    primary = Color(0xFF00381F), onPrimary = Color.White, primaryContainer = Color(0xFFB9F0CF), onPrimaryContainer = Color.Black,
+    secondary = Color.Black, onSecondary = Color.White, tertiary = Color(0xFF6B4E00), onTertiary = Color.White,
+    background = Color.White, onBackground = Color.Black, surface = Color.White, onSurface = Color.Black,
+    surfaceVariant = Color(0xFFEDEDED), onSurfaceVariant = Color.Black, outline = Color.Black, outlineVariant = Color(0xFF4D4D4D),
+    secondaryContainer = Color(0xFFE6E6E6), onSecondaryContainer = Color.Black, error = Color(0xFF9B0000),
+)
+
 private val Body = FontFamily.Default
 
 /** Urdu in Nastaliq (Noto Nastaliq Urdu, SIL Open Font License). */
@@ -138,13 +155,18 @@ val LocalSpacing = staticCompositionLocalOf { Spacing() }
 val LocalMotion = staticCompositionLocalOf { Motion() }
 
 @Composable
-fun ManzilTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
+fun ManzilTheme(dark: Boolean = isSystemInDarkTheme(), style: String = "", content: @Composable () -> Unit) {
     androidx.compose.runtime.CompositionLocalProvider(
         LocalSpacing provides Spacing(),
         LocalMotion provides Motion(),
     ) {
         MaterialTheme(
-            colorScheme = if (dark) DarkColors else LightColors,
+            colorScheme = when {
+                style == "sepia" -> SepiaColors
+                style == "contrast" -> HighContrastColors
+                dark -> DarkColors
+                else -> LightColors
+            },
             typography = ManzilTypography,
             shapes = ManzilShapes,
             content = content,

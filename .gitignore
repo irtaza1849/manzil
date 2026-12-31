@@ -18,3 +18,4 @@ pc-app/dist/
 pc-app/installer-output/
 __pycache__/
 *.pyc
+pc-app/*.spec

@@ -14,7 +14,7 @@ import time
 import webbrowser
 from pathlib import Path
 
-from .config import APP_NAME, Settings
+from .config import APP_NAME, Settings, home_dir
 
 
 def _port_busy(port: int) -> bool:
@@ -27,7 +27,20 @@ def panel_url(s: Settings) -> str:
     return f"http://127.0.0.1:{s.port}/#t={s.token}"
 
 
+def _console_streams() -> None:
+    """The installed program has no console, so sys.stdout/stderr are None and uvicorn's
+    log setup fails inside its thread (the panel then never opens). Send output to a log file."""
+    if sys.stdout is not None and sys.stderr is not None:
+        return
+    log = open(home_dir() / "studio.log", "a", encoding="utf-8", buffering=1)
+    if sys.stdout is None:
+        sys.stdout = log
+    if sys.stderr is None:
+        sys.stderr = log
+
+
 def serve(background: bool) -> None:
+    _console_streams()
     s = Settings.load()
     if _port_busy(s.port):            # already running: just show it
         if not background:

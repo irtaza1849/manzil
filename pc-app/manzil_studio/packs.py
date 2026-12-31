@@ -123,10 +123,12 @@ def pack_nightwatch() -> dict:
                 continue    # ambiguous by lights alone: only used at the hardest levels, with all answers accepted
             pool = [n for n in names if n not in same]
             items.append({"id": f"nw-{v['id']}-{rel}", "level": rng.randint(lo, hi),
-                          "prompt": f"At night you see: {colregs.describe(seen)}. What is it, and which side of it do you see?",
+                          "prompt": f"At night you see: {colregs.describe(seen)}. What is it?",
                           "answer": v["name"], "options": _distractors(rng, v["name"], pool, 3),
                           "data": {"vessel": v["id"], "rel": rel, "aspect": colregs.aspect_name(rel),
-                                   "accept": same, "rule": v["rule"]}, "source": "COLREGs " + v["rule"]})
+                                   "accept": same, "rule": v["rule"],
+                                   "why": f"You were looking at her {colregs.aspect_name(rel)}. {v['name']}: {v['rule']}."},
+                          "source": "COLREGs " + v["rule"]})
     for s in colregs.SITUATIONS:
         items.append({"id": f"nw-sit-{s['id']}", "level": 4, "prompt": f"Situation: {s['id']}. What must be done?",
                       "answer": s["action"], "options": _distractors(rng, s["action"],

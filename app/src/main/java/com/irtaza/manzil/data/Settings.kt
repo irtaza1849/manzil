@@ -47,6 +47,14 @@ class Settings(context: Context) {
         get() = prefs.getLong("last_sync", 0)
         set(v) = prefs.edit().putLong("last_sync", v).apply()
 
+    var lastSyncNote: String
+        get() = prefs.getString("last_sync_note", "") ?: ""
+        set(v) = prefs.edit().putString("last_sync_note", v).apply()
+
+    var section: String
+        get() = prefs.getString("section", "css") ?: "css"
+        set(v) = prefs.edit().putString("section", v).apply()
+
     var wifiOnly: Boolean
         get() = prefs.getBoolean("wifi_only", true)
         set(v) = prefs.edit().putBoolean("wifi_only", v).apply()

@@ -14,7 +14,8 @@ import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -170,18 +171,22 @@ fun GlossaryText(text: String, glossary: List<GlossaryWord>, style: TextStyle = 
         }
     }
     Text(annotated, style = style)
-    shown?.let { g ->
-        AlertDialog(
-            onDismissRequest = { shown = null },
-            confirmButton = { TextButton(onClick = { shown = null }) { Text("OK") } },
-            title = { Text(g.word) },
-            text = {
-                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    UrduText(g.urdu)
-                    if (g.meaning.isNotBlank()) Text(g.meaning, style = MaterialTheme.typography.bodyMedium)
-                }
-            },
-        )
+    shown?.let { g -> WordSheet(g) { shown = null } }
+}
+
+/** Bottom sheet with the Urdu meaning in Nastaliq, the roman spelling, meaning and a context note. Works offline. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun WordSheet(g: GlossaryWord, onClose: () -> Unit) {
+    ModalBottomSheet(onDismissRequest = onClose) {
+        Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(bottom = 32.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text(g.word, style = MaterialTheme.typography.headlineSmall)
+            if (g.urdu.isNotBlank()) UrduText(g.urdu, size = 28)
+            if (g.roman.isNotBlank()) Text(g.roman, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+            if (g.meaning.isNotBlank()) Text(g.meaning, style = MaterialTheme.typography.bodyLarge)
+            if (g.context.isNotBlank()) Text(g.context, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            TextButton(onClick = onClose, modifier = Modifier.align(Alignment.End)) { Text("Close") }
+        }
     }
 }
 

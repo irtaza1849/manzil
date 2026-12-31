@@ -39,6 +39,20 @@ def _console_streams() -> None:
         sys.stderr = log
 
 
+def _startup_failed() -> None:
+    import traceback
+    log = home_dir() / "studio.log"
+    with log.open("a", encoding="utf-8") as f:
+        f.write(f"\n--- {time.ctime()} start-up failed ---\n{traceback.format_exc()}")
+    msg = ("Manzil Studio could not start.\n\n"
+           f"Details were saved in:\n{log}\n\nRestart the PC and try again. If it still fails, send that file to the owner.")
+    if sys.platform == "win32":
+        import ctypes
+        ctypes.windll.user32.MessageBoxW(None, msg, APP_NAME, 0x10)
+    else:
+        print(msg, file=sys.stderr)
+
+
 def serve(background: bool) -> None:
     _console_streams()
     s = Settings.load()
@@ -125,7 +139,11 @@ def cli(argv: list[str]) -> int:
     lk.add_argument("subject")
     a = p.parse_args(argv)
     if a.cmd is None:
-        serve(a.background)
+        try:
+            serve(a.background)
+        except Exception:  # noqa: BLE001 - never show a raw traceback: log it and explain
+            _startup_failed()
+            return 1
         return 0
     from .worker import Worker
     w = Worker()

@@ -349,3 +349,135 @@ def test_content_files_use_lf_so_hashes_match_github(tmp_path):
     files = [p for p in v3.rglob("*.json")]
     assert files
     assert not [p.name for p in files if b"\r" in p.read_bytes()]
+
+
+# ---------------------------------------------------------------- install on another PC
+def _fresh_settings(monkeypatch):
+    """A PC with no Manzil project folder and no Git: like the owner's second PC."""
+    import os
+    import manzil_studio.config as config
+    monkeypatch.setattr(config, "guess_repo", lambda: "")
+    monkeypatch.chdir(os.environ["SystemRoot"] if os.name == "nt" else "/")   # a folder we may not write to
+    s = config.Settings.load()
+    assert not s.uses_project
+    return s
+
+
+def test_fresh_pc_starts_offline_with_bundled_content(home, monkeypatch):
+    from manzil_studio.worker import Worker
+    s = _fresh_settings(monkeypatch)
+    assert s.content_dir.is_absolute() and str(home) in str(s.content_dir)
+    w = Worker(s)                                       # crashed here before ("Access is denied: 'content'")
+    assert (s.content_dir / "v3" / "catalog.json").is_file()
+    assert w.pipeline.catalog()["subjects"]
+
+
+def test_fresh_pc_copies_published_content_from_github(home, monkeypatch):
+    import hashlib
+    from manzil_studio import workspace
+    s = _fresh_settings(monkeypatch)
+    files = {"catalog.json": b'{"sections":[]}', "packs/x.json": b"[1]"}
+    manifest = json.dumps({"version": 7, "files": [{"path": p, "size": len(b), "sha256": hashlib.sha256(b).hexdigest()}
+                                                  for p, b in files.items()]}).encode()
+    served = {workspace.RAW + "manifest.json": manifest, **{workspace.RAW + p: b for p, b in files.items()}}
+    workspace.ensure(s, get=served.__getitem__)
+    v3 = s.content_dir / "v3"
+    assert (v3 / "packs" / "x.json").read_bytes() == b"[1]"
+    assert json.loads((v3 / "manifest.json").read_text())["version"] == 7
+    # a damaged download is refused and nothing half-written is left
+    import shutil
+    shutil.rmtree(v3)
+    served[workspace.RAW + "packs/x.json"] = b"[2]"
+    with pytest.raises(ValueError):
+        workspace.download(v3, served.__getitem__)
+    assert not v3.exists() or not (v3 / "catalog.json").exists()
+
+
+class FakeGitHub:
+    def __init__(self, fail=False):
+        self.fail, self.calls = fail, []
+
+    def publish(self, files, removed, message):
+        if self.fail:
+            from manzil_studio.github import GitHubProblem
+            raise GitHubProblem("offline")
+        self.calls.append((sorted(files), removed, message))
+
+
+def test_upload_without_git_uses_github_token_and_remembers_failures(home, monkeypatch):
+    from manzil_studio import publisher, workspace
+    s = _fresh_settings(monkeypatch)
+    workspace.ensure(s)                                  # starter content (network is blocked)
+    v3 = s.content_dir / "v3"
+    publisher.build_manifest(v3)
+    (v3 / "lessons").mkdir(exist_ok=True)
+    (v3 / "lessons" / "new.json").write_text("{}", "utf-8")
+    msg = publisher.publish(s)                           # not connected: kept on the PC
+    assert "Connect GitHub" in msg
+    with pytest.raises(RuntimeError):
+        publisher.publish(s, gh_factory=lambda: FakeGitHub(fail=True))
+    gh = FakeGitHub()
+    assert "Published" in publisher.publish(s, gh_factory=lambda: gh)   # nothing changed since, still uploads
+    paths = gh.calls[0][0]
+    assert "content/v3/lessons/new.json" in paths and "content/v3/manifest.json" in paths
+    assert publisher.publish(s, gh_factory=lambda: gh) == "Nothing new to publish."
+
+
+def test_github_client_commit_secret_variable_and_news():
+    import base64
+    import httpx
+    from nacl import encoding, public
+    from manzil_studio.github import GitHub
+    priv = public.PrivateKey.generate()
+    seen, secrets_, variables = [], {}, {}
+
+    def handler(req: httpx.Request):
+        p, m = req.url.path, req.method
+        seen.append((m, p))
+        body = json.loads(req.content) if req.content else {}
+        if p.endswith("/git/blobs"):
+            return httpx.Response(201, json={"sha": "blob" + str(len(seen))})
+        if p.endswith("/git/ref/heads/main"):
+            return httpx.Response(200, json={"object": {"sha": "head1"}})
+        if "/git/commits/" in p:
+            return httpx.Response(200, json={"tree": {"sha": "tree0"}})
+        if p.endswith("/git/trees"):
+            assert body["base_tree"] == "tree0" and {e["path"] for e in body["tree"]} == {"content/v3/a.json", "content/v3/old.json"}
+            return httpx.Response(201, json={"sha": "tree1"})
+        if p.endswith("/git/commits"):
+            assert body["parents"] == ["head1"]
+            return httpx.Response(201, json={"sha": "commit1"})
+        if p.endswith("/git/refs/heads/main"):
+            return httpx.Response(200, json={})
+        if p.endswith("/secrets/public-key"):
+            return httpx.Response(200, json={"key": priv.public_key.encode(encoding.Base64Encoder()).decode(), "key_id": "k1"})
+        if "/secrets/" in p and m == "PUT":
+            secrets_[p.rsplit("/", 1)[1]] = public.SealedBox(priv).decrypt(base64.b64decode(body["encrypted_value"])).decode()
+            return httpx.Response(201)
+        if "/variables/" in p and m == "PATCH":
+            return httpx.Response(404)
+        if p.endswith("/variables") and m == "POST":
+            variables[body["name"]] = body["value"]
+            return httpx.Response(201)
+        if p.endswith("/dispatches"):
+            return httpx.Response(204)
+        return httpx.Response(500)
+
+    gh = GitHub("github_pat_" + "x" * 30, transport=httpx.MockTransport(handler))
+    assert gh.publish({"content/v3/a.json": b"{}"}, ["content/v3/old.json"], "test") == "commit1"
+    gh.set_secret("GEMINI_API_KEY", "FAKE-test-value")
+    assert secrets_ == {"GEMINI_API_KEY": "FAKE-test-value"}     # only GitHub's key can read it
+    gh.set_variable("GEMINI_MODEL", "gemini-helium")
+    assert variables == {"GEMINI_MODEL": "gemini-helium"}
+    gh.run_workflow("news.yml")
+    assert ("POST", "/repos/irtaza1849/manzil/actions/workflows/news.yml/dispatches") in seen
+
+
+def test_github_token_problems_are_explained():
+    import httpx
+    from manzil_studio.github import GitHub, GitHubProblem, clean
+    with pytest.raises(ValueError):
+        clean("not a token")
+    gh = GitHub("github_pat_" + "y" * 30, transport=httpx.MockTransport(lambda r: httpx.Response(401)))
+    with pytest.raises(GitHubProblem, match="refused the token"):
+        gh.check()

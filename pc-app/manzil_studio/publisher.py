@@ -57,27 +57,71 @@ def build_manifest(v3: Path, now: str | None = None) -> tuple[dict, bool]:
     return data, True
 
 
-def publish(settings: Settings, log=lambda m: None, push: bool = True) -> str:
+PENDING = "pending-upload.json"
+
+
+def _pending_file() -> Path:
+    from .config import home_dir
+    return home_dir() / PENDING
+
+
+def _load_pending() -> dict:
+    f = _pending_file()
+    try:
+        return json.loads(f.read_text("utf-8")) if f.is_file() else {"changed": [], "removed": []}
+    except ValueError:
+        return {"changed": [], "removed": []}
+
+
+def _save_pending(p: dict) -> None:
+    f = _pending_file()
+    if not p["changed"] and not p["removed"]:
+        f.unlink(missing_ok=True)
+        return
+    tmp = f.with_suffix(".tmp")
+    tmp.write_text(json.dumps(p), "utf-8")
+    tmp.replace(f)
+
+
+def publish(settings: Settings, log=lambda m: None, push: bool = True, gh_factory=None) -> str:
+    """Upload new content. On the owner's PC (Git project folder) this uses Git; on any other PC
+    it uses the GitHub token over HTTPS. Files waiting for upload are remembered on disk, so a
+    failed or offline upload is retried later instead of being forgotten."""
     v3 = settings.content_dir / "v3"
     m, changed = build_manifest(v3)
-    if not changed:
+    pending = _load_pending()
+    if changed:
+        pending["changed"] = sorted(set(pending["changed"]) | set(m["changed"]) | {"manifest.json"})
+        pending["removed"] = sorted((set(pending["removed"]) | set(m["removed"])) - set(pending["changed"]))
+        _save_pending(pending)
+    if not pending["changed"] and not pending["removed"]:
         return "Nothing new to publish."
-    git = git_path()
-    if not git:
-        return f"Content version {m['version']} saved on this PC. Git was not found, so it was not uploaded."
-    repo = settings.repo
-    code, out = run([git, "add", "content"], cwd=repo)
-    if code != 0:
-        raise RuntimeError(out)
-    msg = f"Content version {m['version']}: {len(m['changed'])} files changed"
-    code, out = run([git, "commit", "-m", msg, "--", "content"], cwd=repo)
-    if code != 0 and "nothing to commit" not in out:
-        raise RuntimeError(out)
-    if push:
-        code, out = run([git, "pull", "--rebase", "--autostash"], cwd=repo, timeout=300)
+    msg = f"Content version {m['version']}: {len(pending['changed'])} files changed"
+    git = git_path() if settings.uses_project else None
+    if git:
+        repo = settings.repo
+        code, out = run([git, "add", "content"], cwd=repo)
         if code != 0:
-            log("Pull before upload failed: " + out[:300])
-        code, out = run([git, "push"], cwd=repo, timeout=300)
-        if code != 0:
-            raise RuntimeError("Saved on this PC, but upload failed: " + out[:400])
-    return f"Published content version {m['version']} ({len(m['changed'])} files changed)."
+            raise RuntimeError(out)
+        code, out = run([git, "commit", "-m", msg, "--", "content"], cwd=repo)
+        if code != 0 and "nothing to commit" not in out:
+            raise RuntimeError(out)
+        if push:
+            code, out = run([git, "pull", "--rebase", "--autostash"], cwd=repo, timeout=300)
+            if code != 0:
+                log("Pull before upload failed: " + out[:300])
+            code, out = run([git, "push"], cwd=repo, timeout=300)
+            if code != 0:
+                raise RuntimeError("Saved on this PC, but upload failed: " + out[:400])
+    else:
+        from . import github
+        if not push:
+            return f"Content version {m['version']} saved on this PC."
+        if gh_factory is None and not github.has():
+            return (f"Content version {m['version']} saved on this PC. Connect GitHub in Key and settings "
+                    "to send it to phones.")
+        gh = gh_factory() if gh_factory else github.GitHub()
+        files = {f"content/v3/{p}": (v3 / p).read_bytes() for p in pending["changed"] if (v3 / p).is_file()}
+        gh.publish(files, [f"content/v3/{p}" for p in pending["removed"]], msg)
+    _save_pending({"changed": [], "removed": []})
+    return f"Published content version {m['version']} ({len(pending['changed'])} files changed)."

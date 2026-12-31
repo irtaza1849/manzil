@@ -985,7 +985,18 @@
    "priority": 1,
    "enabled": true,
    "disclaimer": "For study only. Not for real navigation: always use official, current publications at sea.",
-   "modules": []
+   "modules": [
+    {
+     "id": "ror-b-m01",
+     "title": "Introduction and General Rules",
+     "level": "basic",
+     "lessons": [
+      "ror-b001",
+      "ror-b002",
+      "ror-b004"
+     ]
+    }
+   ]
   },
   {
    "id": "indian-orbit",

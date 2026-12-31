@@ -51,13 +51,16 @@ def forget() -> None:
 
 
 def push_to_github(key: str | None = None) -> str:
-    """Updates the repository secret used by the daily news job."""
+    """Updates the repository secret used by the daily news job (GitHub token, else GitHub CLI)."""
     k = key or get()
     if not k:
         raise RuntimeError("No key saved yet.")
+    from . import github
+    if github.has():
+        return github.GitHub().set_secret("GEMINI_API_KEY", k)
     gh = gh_path()
     if not gh:
-        raise RuntimeError("GitHub CLI was not found, so the GitHub secret was not changed.")
+        raise RuntimeError("Connect GitHub (below) so the news job can use the key too.")
     code, out = run([gh, "secret", "set", "GEMINI_API_KEY", "--repo", REPO_SLUG], stdin=k)
     if code != 0:
         raise RuntimeError(out or "GitHub refused the secret.")
@@ -65,13 +68,29 @@ def push_to_github(key: str | None = None) -> str:
 
 
 def push_model_to_github(model: str) -> str:
+    from . import github
+    if github.has():
+        return github.GitHub().set_variable("GEMINI_MODEL", model)
     gh = gh_path()
     if not gh:
-        raise RuntimeError("GitHub CLI was not found.")
+        raise RuntimeError("Connect GitHub so the news job uses the same model.")
     code, out = run([gh, "variable", "set", "GEMINI_MODEL", "--repo", REPO_SLUG, "--body", model])
     if code != 0:
         raise RuntimeError(out or "GitHub refused the variable.")
     return "GitHub model setting updated."
+
+
+def start_news() -> str:
+    from . import github
+    if github.has():
+        return github.GitHub().run_workflow("news.yml")
+    gh = gh_path()
+    if not gh:
+        raise RuntimeError("Connect GitHub in Key and settings first.")
+    code, out = run([gh, "workflow", "run", "news.yml", "--repo", REPO_SLUG])
+    if code != 0:
+        raise RuntimeError(out or "GitHub did not start the job.")
+    return "News job started on GitHub. Phones get it in a few minutes."
 
 
 def qr_payload(model: str) -> str:

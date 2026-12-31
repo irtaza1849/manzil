@@ -1,0 +1,359 @@
+{
+ "schema": 3,
+ "id": "ror-b001",
+ "subject": "ror",
+ "module": "ror-b-m01",
+ "level": "basic",
+ "title": "What Are the COLREGs?",
+ "minutes": 6,
+ "goal": "Understand the purpose, history, structure, and 1972 international agreement behind the Rules of the Road at sea.",
+ "recall": [
+  {
+   "prompt": "Why do ships from different countries need one shared set of rules when sharing the open sea?",
+   "answer": "So every vessel follows the same expectations and can determine another vessel's type and relative angle to help avoid collisions."
+  },
+  {
+   "prompt": "If you stand on board a ship facing forward, which side is starboard and which side is port?",
+   "answer": "Starboard is the right side, and port is the left side."
+  }
+ ],
+ "idea": "At sea, ships from many nations share the same open waters. To prevent collisions between two or more vessels, mariners rely on the International Regulations for Preventing Collisions at Sea, 1972—commonly called the COLREGs or \"rules of the road.\"\n\nThe 72 COLREGS were developed by the Inter-Governmental Maritime Consultative Organization (IMCO), which was renamed the International Maritime Organization (IMO) in May 1982. The treaty was adopted at London on 20 October 1972 and entered into force on 15 July 1977. It was designed to update and replace the Collision Regulations of 1960, particularly regarding Traffic Separation Schemes (TSS) after the first one was introduced in the Strait of Dover in 1967.\n\nThe rules grew from decades of earlier cooperation, including minor changes in 1910, a 1935 informal agreement to reference turns by the rudder, 1948 SOLAS recommendations recognizing radar, and further recommendations at a 1960 SOLAS Conference in London.\n\nAs of 2022, there are 41 Rules and four annexes in force. The 72 COLREGS apply outside demarcation lines, while inland waters may use separate local rules aligned closely with international standards.",
+ "visual": {
+  "layout": "carousel",
+  "figures": [
+   {
+    "kind": "timeline",
+    "caption": "Key milestones leading to the 1972 COLREGs and later IMO amendments.",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "items": [
+      {
+       "date": "1910",
+       "text": "Minor changes made at the Brussels Maritime Conference."
+      },
+      {
+       "date": "1929",
+       "text": "Rule changes proposed at the SOLAS Conference, but never ratified."
+      },
+      {
+       "date": "1935",
+       "text": "Maritime nations informally agree to reference turn direction by the rudder instead of the helm or tiller."
+      },
+      {
+       "date": "1948",
+       "text": "SOLAS Conference makes recommendations including recognition of radar (ratified 1952, effective 1954)."
+      },
+      {
+       "date": "1960",
+       "text": "Further recommendations made by a SOLAS Conference in London (effective 1965)."
+      },
+      {
+       "date": "1967",
+       "text": "First Traffic Separation Scheme (TSS) introduced in the Strait of Dover."
+      },
+      {
+       "date": "1972",
+       "text": "72 COLREGS adopted as an IMO convention in London on 20 October 1972."
+      },
+      {
+       "date": "1977",
+       "text": "72 COLREGS enter into force on 15 July 1977."
+      },
+      {
+       "date": "1983",
+       "text": "55 IMO amendments (adopted November 1981) become effective on 1 June 1983."
+      },
+      {
+       "date": "1989",
+       "text": "9 more IMO amendments become effective on 19 November 1989."
+      }
+     ]
+    }
+   },
+   {
+    "kind": "colregs",
+    "caption": "Sailing vessel seen from ahead: green starboard sidelight (right side facing forward) and red port sidelight (left side), each shining from dead ahead to 2 points (22.5°) abaft the beam.",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "sailing",
+     "aspect": "bow"
+    }
+   },
+   {
+    "kind": "colregs",
+    "caption": "Sailing vessel seen from astern: a white light shines from astern to 2 points abaft the beam on both sides.",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "sailing",
+     "aspect": "stern"
+    }
+   },
+   {
+    "kind": "colregs",
+    "caption": "Small power-driven vessel (under 12 metres / 39 ft) seen from ahead: may carry a single all-round white light in place of the two or three white lights carried by larger vessels, plus red and green navigation lights.",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "power-under12",
+     "aspect": "bow"
+    }
+   },
+   {
+    "kind": "table",
+    "caption": "Examples of international and regional navigation rules mentioned in the sources.",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "head": [
+      "Jurisdiction / Region",
+      "Applicable Rules",
+      "Key Detail"
+     ],
+     "rows": [
+      [
+       "International (IMO)",
+       "72 COLREGS",
+       "41 Rules and 4 annexes as of 2022; ratified by 155 states (98.7% of world merchant fleet tonnage) as of June 2013."
+      ],
+      [
+       "United States",
+       "72 COLREGS & Inland Rules",
+       "COLREGS Demarcation Lines separate COLREGS waters (outside) from Inland Rules waters (inside)."
+      ],
+      [
+       "Continental Europe (inland)",
+       "CEVNI",
+       "European Code for Navigation on Inland Waters applies in most of continental Europe."
+      ],
+      [
+       "Singapore",
+       "Merchant Shipping (Prevention of Collisions at Sea) Regulations",
+       "Applies to territorial waters; enacted 1983, revised and reissued 25 March 1992."
+      ],
+      [
+       "United Kingdom",
+       "Merchant Shipping (Distress Signals and Prevention of Collisions) Regulations 1996",
+       "Provided by the MCA and conveyed through mandatory Merchant Shipping Notices (MSNs)."
+      ],
+      [
+       "Marshall Islands",
+       "Chapter 22.11.4 & Maritime Act Section 150",
+       "Chapter 22.11.4 requires compliance with amended 1972 COLREGs; Section 150 covers lights, shapes, and sound signalling equipment."
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "image",
+    "caption": "Marcas diurnas para embarcaciones según el Reglamento Internacional para Prevenir Abordajes",
+    "image": "media/7cb02c6bc74fd27e.png",
+    "credit": "Claudio Elias, via Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMarcasDiurnas.PNG",
+    "spec": {
+     "cached": "2026-12-31",
+     "taken": "2008-04"
+    }
+   },
+   {
+    "kind": "image",
+    "caption": "Trafic separation scheme.",
+    "image": "media/b4cbd9eb19913b26.jpg",
+    "credit": "Unknown author, via Wikimedia Commons",
+    "licence": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chart1.jpg",
+    "spec": {
+     "cached": "2026-12-31",
+     "taken": ""
+    }
+   },
+   {
+    "kind": "image",
+    "caption": "Opening of the 108th session of the IMO Maritime Safety Committee (MSC 108) (15-5-2024).",
+    "image": "media/ea9387b1c9b6d0ae.jpg",
+    "credit": "imo.un, via Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:108th_session_of_the_International_Maritime_Organization_(IMO)_Maritime_Safety_Committee_(MSC_108)_on_15_May_2024_-_4.jpg",
+    "spec": {
+     "cached": "2026-12-31",
+     "taken": "2024-05-15 14:37:07"
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kind": "order",
+  "prompt": "Put these milestones in the history of the COLREGs in the correct chronological order (earliest to latest).",
+  "items": [
+   "1910 Brussels Maritime Conference makes minor changes to the rules",
+   "1935 informal agreement references turn direction by the rudder instead of the helm or tiller",
+   "1948 SOLAS recommendations, including recognition of radar, become effective in 1954",
+   "1967 first Traffic Separation Scheme is introduced in the Strait of Dover",
+   "1972 COLREGs convention is adopted in London and enters into force on 15 July 1977"
+  ],
+  "pairs": [],
+  "text": "",
+  "answers": [],
+  "figure": null
+ },
+ "example": "Imagine a learner from Pakistan training to stand night watch at sea on an international voyage. As of June 2013, 155 states representing 98.7% of the world's merchant fleet tonnage had ratified the 1972 COLREGs, meaning ships on international waters outside demarcation lines operate under one shared framework. When the watchkeeper sees lights at night, COLREGs lighting rules help identify each vessel's type and relative angle to judge whether there is a danger of collision. Both sailing vessels and power-driven vessels carry red port sidelights, green starboard sidelights, and a white sternlight. The difference is that power-driven vessels also carry one or two white masthead lights (depending on length, with the aft light higher than the forward one when two are carried)—while a small power-driven vessel under 12 metres (39 ft) may carry a single all-round white light in place of those two or three white lights, along with its red and green navigation lights. When ships move into domestic waters governed by local rules—such as inside US demarcation lines, Singapore's territorial waters, or UK waters under MCA regulations—national laws align those local rules with international standards.",
+ "quiz": [
+  {
+   "q": "When did the 1972 COLREGs enter into force?",
+   "options": [
+    "20 October 1972",
+    "15 July 1977",
+    "1 June 1983",
+    "19 November 1989"
+   ],
+   "answer": 1,
+   "why": "The convention was adopted on 20 October 1972 and entered into force on 15 July 1977."
+  },
+  {
+   "q": "Which development in 1967 particularly motivated updating the Collision Regulations of 1960?",
+   "options": [
+    "The first recognition of radar at sea",
+    "The introduction of the first Traffic Separation Scheme in the Strait of Dover",
+    "The renaming of IMCO to IMO",
+    "The publication of CEVNI for European inland waters"
+   ],
+   "answer": 1,
+   "why": "The 1972 COLREGs updated and replaced the 1960 regulations, particularly regarding Traffic Separation Schemes (TSS) after the first one began in the Strait of Dover in 1967."
+  },
+  {
+   "q": "What is the purpose of COLREGs Demarcation Lines?",
+   "options": [
+    "To mark the boundary between red and green navigation lights",
+    "To separate inland waters using local rules from outside waters using the 72 COLREGS",
+    "To divide merchant fleets by country tonnage",
+    "To separate sailing vessels from power-driven vessels"
+   ],
+   "answer": 1,
+   "why": "Waters inside the demarcation lines are Inland Rules waters, while waters outside the lines are COLREGS waters."
+  },
+  {
+   "q": "What was the Inter-Governmental Maritime Consultative Organization (IMCO) renamed in May 1982?",
+   "options": [
+    "Maritime and Coastguard Agency (MCA)",
+    "International Maritime Organization (IMO)",
+    "European Code for Navigation on Inland Waters (CEVNI)",
+    "Safety of Life at Sea (SOLAS)"
+   ],
+   "answer": 1,
+   "why": "IMCO developed the 72 COLREGS and was renamed the International Maritime Organization (IMO) in May 1982."
+  },
+  {
+   "q": "In addition to red and green navigation lights, what white light may a small power-driven vessel under 12 metres (39 ft) carry instead of the two or three white lights carried by larger vessels?",
+   "options": [
+    "Two masthead lights with the forward one higher",
+    "A single all-round white light",
+    "Only a white sternlight",
+    "No white lights at all"
+   ],
+   "answer": 1,
+   "why": "Small power-driven vessels under 12 metres (39 ft) may carry a single all-round white light along with red and green navigation lights."
+  }
+ ],
+ "summary": [
+  "The 72 COLREGS are the international \"rules of the road\" designed to prevent collisions between two or more vessels at sea.",
+  "Developed by IMCO (renamed IMO in May 1982), the convention was adopted on 20 October 1972 and entered into force on 15 July 1977.",
+  "They replaced the Collision Regulations of 1960, particularly to address Traffic Separation Schemes after the first TSS in the Strait of Dover in 1967.",
+  "As of 2022, there are 41 Rules and four annexes in force, and demarcation lines separate outside COLREGS waters from inland rule waters."
+ ],
+ "sources": [
+  {
+   "id": "web:b9752c05b869#214",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "web:b9752c05b869#162",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "web:b9752c05b869#5",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "web:b9752c05b869#215",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "wiki:beda5d2a0506#0",
+   "title": "Wikipedia: International Regulations for Preventing Collisions at Sea",
+   "url": "https://en.wikipedia.org/wiki/International_Regulations_for_Preventing_Collisions_at_Sea"
+  },
+  {
+   "id": "wiki:beda5d2a0506#11",
+   "title": "Wikipedia: International Regulations for Preventing Collisions at Sea",
+   "url": "https://en.wikipedia.org/wiki/International_Regulations_for_Preventing_Collisions_at_Sea"
+  },
+  {
+   "id": "wiki:beda5d2a0506#14",
+   "title": "Wikipedia: International Regulations for Preventing Collisions at Sea",
+   "url": "https://en.wikipedia.org/wiki/International_Regulations_for_Preventing_Collisions_at_Sea"
+  },
+  {
+   "id": "wiki:adc492135f98#2",
+   "title": "Wikipedia: Navigation light",
+   "url": "https://en.wikipedia.org/wiki/Navigation_light"
+  }
+ ],
+ "deeper": "The formal text of the 72 COLREGS was done at London on 20 October 1972, rectified by the Proces-Verbal of 1 December 1973, and amended over time. Earlier, rule changes proposed at the 1929 S.O.L.A.S. conference were never ratified, while 1948 S.O.L.A.S. recommendations (including recognizing radar) were ratified in 1952 and took effect in 1954. Further recommendations from a 1960 London SOLAS Conference became effective in 1965. After the 1972 convention entered into force, IMO adopted 55 amendments in November 1981 (effective 1 June 1983) and 9 more amendments (effective 19 November 1989).\n\nStates apply these rules through national laws. For Marshall Islands waters and ships, Chapter 22.11.4 requires compliance with the 1972 COLREGs, as amended, while Section 150 of the Maritime Act encompasses the fitting and provision of navigation lights, shapes, and sound signalling equipment. Singapore's territorial waters use its 1983 Merchant Shipping Regulations (revised 25 March 1992). The UK Maritime and Coastguard Agency provides the 1996 regulations via mandatory Merchant Shipping Notices (MSNs). The United States adopted the 72 COLREGS in 1977 (proclaimed by President Gerald R. Ford) and published separate Inland Rules under the Inland Navigational Rules Act of 1980 (Pub. L. 96-591).\n\nUnder US Coast Guard regulations, a vessel of special construction or purpose that cannot fully comply with light, shape, or sound signal rules without interfering with its special function may apply in writing to the Chief of the Marine Safety Division of its Coast Guard District Office for a Certificate of Alternative Compliance, staying as close as possible to the rules.",
+ "examQuestion": "Explain why the 1972 COLREGs were created, name the organization that developed and amended them, state the dates they were adopted and entered into force, and explain how demarcation lines divide COLREGS waters from inland waters.",
+ "glossary": [
+  {
+   "word": "Collision",
+   "urdu": "تصادم",
+   "roman": "Tasadum",
+   "meaning": "A crash or impact between two or more vessels.",
+   "context": "The COLREGs exist to prevent collisions at sea."
+  },
+  {
+   "word": "Convention",
+   "urdu": "معاہدہ",
+   "roman": "Muahida",
+   "meaning": "A formal international treaty agreed between states.",
+   "context": "The 72 COLREGS were adopted as an IMO convention in London on 20 October 1972."
+  },
+  {
+   "word": "Demarcation",
+   "urdu": "حد بندی",
+   "roman": "Had-bandi",
+   "meaning": "The fixing of a boundary line separating two areas.",
+   "context": "COLREGS Demarcation Lines divide Inland Rules waters from COLREGS waters."
+  },
+  {
+   "word": "Ratify",
+   "urdu": "توثیق کرنا",
+   "roman": "Tauseeq karna",
+   "meaning": "To formally approve and make a treaty legally binding for a country.",
+   "context": "Vessels flying the flags of states that ratify the treaty are bound to the Rules."
+  },
+  {
+   "word": "Amendment",
+   "urdu": "ترمیم",
+   "roman": "Tarmeem",
+   "meaning": "A formal change or addition made to a law or regulation.",
+   "context": "IMO adopted 55 amendments in November 1981 and 9 more effective in November 1989."
+  }
+ ],
+ "disclaimer": "For study only. Not for real navigation: always use official, current publications at sea.",
+ "updated": "2026-12-31"
+}

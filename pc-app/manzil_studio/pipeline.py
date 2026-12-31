@@ -102,6 +102,8 @@ class Pipeline:
         self.s, self.store, self.ai = settings, store, gemini
         self.log = log or (lambda m: store.note(m))
         self.v3 = settings.content_dir / "v3"
+        from .workspace import ensure
+        ensure(settings, self.log)
         if not (self.v3 / "catalog.json").is_file():
             for n in seed_v3(settings.content_dir):
                 self.log(n)

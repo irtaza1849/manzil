@@ -49,6 +49,12 @@ def home(tmp_path, monkeypatch):
     monkeypatch.setattr(publisher, "git_path", lambda: None)
     import manzil_studio.autostart as autostart
     monkeypatch.setattr(autostart, "set_on", lambda on: None)
+    # No real network: only httpx.MockTransport (fake GitHub/Gemini) may answer.
+    import httpx
+
+    def no_network(self, request):
+        raise httpx.ConnectError(f"tests must not use the network ({request.url.host})")
+    monkeypatch.setattr(httpx.HTTPTransport, "handle_request", no_network)
     return h
 
 
@@ -56,6 +62,7 @@ def home(tmp_path, monkeypatch):
 def repo(tmp_path):
     r = tmp_path / "repo"
     (r / "content").mkdir(parents=True)
+    (r / ".git").mkdir()          # looks like the owner's Git checkout (git itself is blocked below)
     shutil.copytree(ROOT / "content" / "lessons", r / "content" / "lessons")
     shutil.copy(ROOT / "content" / "vocab.json", r / "content" / "vocab.json")
     return r

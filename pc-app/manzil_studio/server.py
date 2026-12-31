@@ -68,6 +68,12 @@ def create_app(worker: Worker) -> FastAPI:
             j.pop("payload", None)
             j.pop("checkpoint", None)
         snap["autostart"] = autostart.is_on()
+        from . import github
+        from .publisher import _load_pending
+        pend = _load_pending()
+        snap["github"] = {"connected": github.has(), "viaGit": s.uses_project,
+                          "where": str(s.content_dir), "waiting": len(pend["changed"]) + len(pend["removed"]),
+                          "newTokenUrl": github.NEW_TOKEN_URL}
         snap["settings"] = {k: getattr(s, k) for k in ("model", "rpm", "rpd", "auto_publish", "publish_every_min",
                                                        "max_rewrites", "lessons_per_day", "repo")}
         return snap
@@ -306,14 +312,36 @@ def create_app(worker: Worker) -> FastAPI:
 
     @app.post("/api/news")
     def news_now():
-        from .config import REPO_SLUG, gh_path, run
-        gh = gh_path()
-        if not gh:
-            bad("GitHub CLI was not found.")
-        code, out = run([gh, "workflow", "run", "news.yml", "--repo", REPO_SLUG])
-        if code != 0:
-            bad(out)
-        return ok("News job started on GitHub. Phones get it in a few minutes.")
+        try:
+            return ok(keys.start_news())
+        except RuntimeError as e:
+            bad(str(e))
+
+    # ---------------------------------------------------------------- GitHub connection
+    @app.post("/api/github")
+    def save_github(d: dict = Body(...)):
+        from . import github
+        try:
+            token = github.clean(str(d.get("token", "")))
+            msg = github.GitHub(token).check()
+        except (ValueError, RuntimeError) as e:
+            bad(str(e))
+        github.save(token)
+        msgs = [msg]
+        if keys.has():                                  # the news job needs the Gemini key too
+            try:
+                msgs.append(keys.push_to_github())
+            except RuntimeError as e:
+                msgs.append(f"Secret not updated: {e}")
+        store.enqueue("pack_release", "release", {}, priority=0, replace_done=True)
+        worker.poke()
+        return ok(" ".join(msgs))
+
+    @app.delete("/api/github")
+    def forget_github():
+        from . import github
+        github.forget()
+        return ok("GitHub token removed from this PC.")
 
     # ---------------------------------------------------------------- key and settings
     @app.post("/api/key")

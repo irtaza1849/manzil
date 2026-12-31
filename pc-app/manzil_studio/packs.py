@@ -344,7 +344,9 @@ def _finish(p: dict) -> dict:
 def compile_all(v3: Path, log=lambda m: None) -> list[str]:
     lessons = load_lessons(v3)
     vocab_file = v3.parent / "vocab.json"
-    vocab = json.loads(vocab_file.read_text("utf-8")) if vocab_file.is_file() else []
+    if not vocab_file.is_file():                 # never publish a smaller word game by mistake
+        raise FileNotFoundError(f"{vocab_file} is missing, so the word game cannot be built.")
+    vocab = json.loads(vocab_file.read_text("utf-8"))
     if isinstance(vocab, dict):
         vocab = vocab.get("words", [])
     packs = [pack_timeline(lessons), pack_lexicon(lessons, vocab), pack_navmath(), pack_palace(lessons),

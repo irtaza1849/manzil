@@ -10,7 +10,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 APP_NAME = "Manzil Studio"
-APP_VERSION = "2.0.5"
+APP_VERSION = "2.0.6"
 REPO_SLUG = "irtaza1849/manzil"
 DEFAULT_MODEL = "gemini-helium"
 NO_WINDOW = 0x08000000 if os.name == "nt" else 0   # no console windows flashing

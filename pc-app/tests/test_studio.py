@@ -1,4 +1,5 @@
 import json
+import shutil
 import os
 import re
 from pathlib import Path
@@ -344,6 +345,7 @@ def test_content_files_use_lf_so_hashes_match_github(tmp_path):
     from manzil_studio import catalog, packs, publisher
     v3 = tmp_path / "v3"
     catalog.seed_v3(tmp_path)
+    shutil.copy(Path(__file__).resolve().parents[2] / "content" / "vocab.json", tmp_path / "vocab.json")
     packs.compile_all(v3)
     publisher.build_manifest(v3)
     files = [p for p in v3.rglob("*.json")]
@@ -370,6 +372,7 @@ def test_fresh_pc_starts_offline_with_bundled_content(home, monkeypatch):
     w = Worker(s)                                       # crashed here before ("Access is denied: 'content'")
     assert (s.content_dir / "v3" / "catalog.json").is_file()
     assert w.pipeline.catalog()["subjects"]
+    assert (s.content_dir / "vocab.json").is_file()      # the word game's list comes along too
 
 
 def test_fresh_pc_copies_published_content_from_github(home, monkeypatch):

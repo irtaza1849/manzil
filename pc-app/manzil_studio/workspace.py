@@ -53,9 +53,31 @@ def download(v3: Path, get=None) -> int:
     return m["version"]
 
 
+def ensure_vocab(settings: Settings, log=lambda m: None, get=None) -> None:
+    """content/vocab.json (the word list for the word game) sits next to v3, so fetch it too."""
+    f = settings.content_dir / "vocab.json"
+    if f.is_file():
+        return
+    f.parent.mkdir(parents=True, exist_ok=True)
+    get = get or (lambda url: httpx.get(url, timeout=60, follow_redirects=True).raise_for_status().content)
+    try:
+        data = get(RAW.replace("content/v3/", "content/") + "vocab.json")
+        json.loads(data)
+        f.write_bytes(data)
+        return
+    except Exception:  # noqa: BLE001 - offline: use the copy inside the program
+        pass
+    starter = bundled_starter()
+    if starter and (starter.parent / "vocab.json").is_file():
+        shutil.copy(starter.parent / "vocab.json", f)
+    else:
+        log("The word list (vocab.json) is missing; the word game will use lesson words only.")
+
+
 def ensure(settings: Settings, log=lambda m: None, get=None) -> None:
     if settings.uses_project:          # the owner's Git folder is the source; nothing to fetch
         return
+    ensure_vocab(settings, log, get)
     v3 = settings.content_dir / "v3"
     if (v3 / "catalog.json").is_file():
         return

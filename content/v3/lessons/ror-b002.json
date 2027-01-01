@@ -4,58 +4,144 @@
  "subject": "ror",
  "module": "ror-b-m01",
  "level": "basic",
- "title": "Where the Rules Apply",
+ "title": "Where the Rules Apply (Rule 1)",
  "minutes": 6,
- "goal": "Understand where COLREGs apply under Rule 1, how special local rules work, and what additional signals governments may authorize.",
+ "goal": "Explain which waters fall under the 72 COLREGS, how demarcation lines separate them from Inland Rules Waters, and how national administrations fit local rules alongside the international convention.",
  "recall": [
   {
-   "prompt": "What do the letters COLREGs stand for?",
-   "answer": "International Regulations for Preventing Collisions at Sea (the 1972 edition is referenced in these sources)."
+   "prompt": "Why do ships from different countries need one shared set of rules to avoid collisions at sea?",
+   "answer": "So vessels meeting on open international waters follow the same predictable steering, light, and signal rules regardless of which country's flag they fly."
   },
   {
-   "prompt": "Think about a ship travelling from the open ocean into a connected river or harbor. Should collision-prevention rules apply only on the open ocean, or in connected waters as well?",
-   "answer": "They apply in both: on the high seas and in connected waters such as harbors, rivers, lakes, and inland waterways navigable by seagoing vessels."
+   "prompt": "Inside a harbor or river, do you think traffic and hazards are identical to the open ocean?",
+   "answer": "No—harbors and rivers are narrower and closer to shore, so authorities often separate inland waters from open-sea waters when assigning navigation rules."
   }
  ],
- "idea": "Every vessel at sea needs to know which rules govern it. Rule 1 of the International Regulations for Preventing Collisions at Sea (COLREGs) answers that question in three short parts.\n\nUnder Rule 1(a), the Rules apply to all vessels upon the high seas and in all waters connected with them that seagoing vessels can navigate.\n\nUnder Rule 1(b), the Rules do not interfere with special local rules made by an appropriate authority for roadsteads, harbors, rivers, lakes, or inland waterways connected with the high seas and navigable by seagoing vessels. Those special rules must conform as closely as possible to the international Rules. In the United States handbook, demarcation lines divide Inland Rules Waters inside the lines from COLREGS Waters outside.\n\nUnder Rule 1(c), the Rules also allow the Government of any State to make special rules for additional station or signal lights, shapes, or whistle signals. These cover ships of war and vessels proceeding under convoy, and—for lights or shapes—fishing vessels engaged in fishing as a fleet. So far as possible, these signals must not be mistaken for any authorized COLREGs light, shape, or signal.",
+ "idea": "Before you learn steering rules or navigation lights, you must know where the rules apply. Rule 1 of the International Regulations for Preventing Collisions at Sea, 1972 (72 COLREGS) states that the COLREGs should be complied with by all vessels on the \"high seas.\"\n\nTo separate international rules from local harbor rules, authorities establish COLREGS Demarcation Lines. Under § 80.01, waters outside these lines are COLREGS Waters, where the 72 COLREGS apply. Waters inside (shoreward of) the lines are Inland Rules Waters, where local Inland Navigation Rules apply instead.\n\nEach country that signs the IMO convention must adopt COLREG laws and name a national administration to enforce them on its vessels. That administration may also enact modifications for waters under its national jurisdiction, provided those changes are not inconsistent with the COLREGs.\n\nStill, demarcation lines do not always push COLREGS far offshore. In several listed U.S. areas—such as all the sounds, bays, harbors, and inlets of Alaska (§ 80.1705) and all waters of Puget Sound and adjacent waters (§ 80.1395)—the 72 COLREGS apply directly.",
  "visual": {
   "layout": "carousel",
   "figures": [
    {
     "kind": "table",
-    "caption": "Summary of International Rule 1: Application",
+    "caption": "Demarcation Rules and Listed 72 COLREGS Waters (§ 80.01, § 80.105, §§ 80.1385–80.1395, § 80.1490, § 80.1495, § 80.1705)",
     "image": "",
     "credit": "",
     "licence": "",
     "sourceUrl": "",
     "spec": {
      "head": [
-      "Part",
-      "Scope and Authority",
-      "Key Condition"
+      "Section",
+      "Water Area",
+      "Which Rules Apply"
      ],
      "rows": [
       [
-       "Rule 1(a)",
-       "All vessels on the high seas and connected waters navigable by seagoing vessels",
-       "Applies universally in those waters"
+       "§ 80.01(b)",
+       "Waters outside demarcation lines",
+       "COLREGS Waters (72 COLREGS)"
       ],
       [
-       "Rule 1(b)",
-       "Special rules by an appropriate authority for roadsteads, harbors, rivers, lakes, or connected inland waterways",
-       "Must conform as closely as possible to the international Rules"
+       "§ 80.01(b)",
+       "Waters inside demarcation lines",
+       "Inland Rules Waters (Inland Navigation Rules)"
       ],
       [
-       "Rule 1(c)",
-       "Government of any State: extra lights, shapes, or whistle signals for warships and convoys; extra lights or shapes for fishing vessels in a fleet",
-       "So far as possible, must not be mistaken for any authorized light, shape, or signal"
+       "§ 80.105",
+       "Harbors, bays, and inlets of east coast of Maine (Calais to Bald Head at Cape Small)",
+       "72 COLREGS"
+      ],
+      [
+       "§ 80.1385",
+       "All waters of the Strait of Juan de Fuca",
+       "72 COLREGS"
+      ],
+      [
+       "§ 80.1390",
+       "All waters of the Haro Strait and Strait of Georgia",
+       "72 COLREGS"
+      ],
+      [
+       "§ 80.1395",
+       "All waters of Puget Sound and adjacent waters (incl. Lake Union, Lake Washington, Hood Canal, tributaries)",
+       "72 COLREGS"
+      ],
+      [
+       "§ 80.1490",
+       "Apra Harbor, Guam (line from westernmost extremity of Orote Island to westernmost extremity of Glass Breakwater)",
+       "Demarcation line separating Inland and COLREGS waters"
+      ],
+      [
+       "§ 80.1495",
+       "Bays, harbors, lagoons, and waters surrounding listed U.S. Pacific Island Possessions",
+       "72 COLREGS"
+      ],
+      [
+       "§ 80.1705",
+       "All the sounds, bays, harbors, and inlets of Alaska",
+       "72 COLREGS"
       ]
      ]
     }
    },
    {
+    "kind": "timeline",
+    "caption": "Key Milestones of the 72 COLREGS and National Adoption",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "items": [
+      {
+       "date": "1972",
+       "text": "Convention on the International Regulations for Preventing Collisions at Sea formalized"
+      },
+      {
+       "date": "1977",
+       "text": "U.S. Congress adopted 72 COLREGS as the International Navigational Rules Act of 1977; South Korea ratified the COLREGs"
+      },
+      {
+       "date": "Jul 15, 1977",
+       "text": "72 COLREGS became effective"
+      },
+      {
+       "date": "Nov 1981",
+       "text": "IMO Assembly adopted 55 amendments to the 72 COLREGS"
+      },
+      {
+       "date": "May 1982",
+       "text": "IMCO renamed the International Maritime Organization (IMO)"
+      },
+      {
+       "date": "Jun 1, 1983",
+       "text": "55 amendments became effective"
+      },
+      {
+       "date": "1986",
+       "text": "South Korea enacted enforcing legislation under the Korea Marine Traffic Safety Act"
+      },
+      {
+       "date": "Nov 19, 1989",
+       "text": "9 more IMO amendments became effective"
+      }
+     ]
+    }
+   },
+   {
     "kind": "colregs",
-    "caption": "Vessel not under command making way (Rule 27(a)): two all-round red lights in a vertical line, plus sidelights and a sternlight. Extra Rule 1(c) signals must not be mistaken for authorized lights like these.",
+    "caption": "Vessel not under command—not making way: two all-round red lights in a vertical line. Explicitly labeled 'Same for Inland' under Rule 27.",
+    "image": "",
+    "credit": "",
+    "licence": "",
+    "sourceUrl": "",
+    "spec": {
+     "vessel": "nuc-stopped",
+     "aspect": "all"
+    }
+   },
+   {
+    "kind": "colregs",
+    "caption": "International Rule 27(a)(i) and (iii) (bow view): vessel not under command making way shows two all-round red lights vertically plus sidelights (and a sternlight).",
     "image": "",
     "credit": "",
     "licence": "",
@@ -67,60 +153,13 @@
    },
    {
     "kind": "dayshape",
-    "caption": "Day shape for a vessel not under command (Rule 27(a)): two balls or similar shapes in a vertical line. Any extra government shapes under Rule 1(c) must not be mistaken for authorized shapes.",
+    "caption": "International Rule 27(a)(ii): vessel not under command exhibits two balls or similar shapes in a vertical line where they can best be seen.",
     "image": "",
     "credit": "",
     "licence": "",
     "sourceUrl": "",
     "spec": {
      "vessel": "nuc"
-    }
-   },
-   {
-    "kind": "colregs",
-    "caption": "Fishing vessel example: Rule 26 covers lights and shapes for fishing vessels, and Rule 1(c) allows governments to set additional station or signal lights or shapes for fishing vessels engaged in fishing as a fleet.",
-    "image": "",
-    "credit": "",
-    "licence": "",
-    "sourceUrl": "",
-    "spec": {
-     "vessel": "fishing",
-     "aspect": "port"
-    }
-   },
-   {
-    "kind": "dayshape",
-    "caption": "Fishing vessel day shape example: under Rule 26(e), a vessel not engaged in fishing shall not exhibit fishing lights or shapes—only those prescribed for a vessel of her length.",
-    "image": "",
-    "credit": "",
-    "licence": "",
-    "sourceUrl": "",
-    "spec": {
-     "vessel": "fishing"
-    }
-   },
-   {
-    "kind": "table",
-    "caption": "Demarcation Lines (U.S. Handbook, 33 CFR § 80.01)",
-    "image": "",
-    "credit": "",
-    "licence": "",
-    "sourceUrl": "",
-    "spec": {
-     "head": [
-      "Position Relative to Line",
-      "Applicable Rules"
-     ],
-     "rows": [
-      [
-       "Inside the lines of demarcation",
-       "Inland Rules Waters (Inland Navigation Rules)"
-      ],
-      [
-       "Outside the lines of demarcation",
-       "COLREGS Waters (72 COLREGS)"
-      ]
-     ]
     }
    },
    {
@@ -131,7 +170,7 @@
     "licence": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:AMarcasDiurnas.PNG",
     "spec": {
-     "cached": "2026-12-31",
+     "cached": "2027-01-01",
      "taken": "2008-04"
     }
    },
@@ -143,102 +182,123 @@
     "licence": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chart1.jpg",
     "spec": {
-     "cached": "2026-12-31",
+     "cached": "2027-01-01",
      "taken": ""
+    }
+   },
+   {
+    "kind": "image",
+    "caption": "Opening of the 108th session of the IMO Maritime Safety Committee (MSC 108) (15-5-2024).",
+    "image": "media/ea9387b1c9b6d0ae.jpg",
+    "credit": "imo.un, via Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:108th_session_of_the_International_Maritime_Organization_(IMO)_Maritime_Safety_Committee_(MSC_108)_on_15_May_2024_-_4.jpg",
+    "spec": {
+     "cached": "2027-01-01",
+     "taken": "2024-05-15 14:37:07"
     }
    }
   ]
  },
  "activity": {
   "kind": "match",
-  "prompt": "Match each rule or term on the left to the correct scope or condition on the right.",
+  "prompt": "Match each legal term or rule with its correct description from the lesson.",
   "items": [
-   "Rule 1(a)",
-   "Rule 1(b)",
-   "Rule 1(c) — ships of war and convoys",
-   "Rule 1(c) — fishing vessels as a fleet",
-   "Demarcation lines (33 CFR § 80.01)"
+   "Waters outside COLREGS Demarcation Lines (§ 80.01(b))",
+   "Waters inside (shoreward of) demarcation lines (§ 80.01(b))",
+   "Rule 1 — Application",
+   "National administration modifications"
   ],
   "pairs": [
-   "All vessels on the high seas and connected waters navigable by seagoing vessels",
-   "Special local rules for roadsteads, harbors, rivers, lakes, or inland waterways, conforming as closely as possible",
-   "Additional station or signal lights, shapes, or whistle signals made by a State's Government",
-   "Additional station or signal lights or shapes (not whistle signals) made by a State's Government",
-   "Separate Inland Rules Waters inside the lines from COLREGS Waters outside the lines"
+   "COLREGS Waters (72 COLREGS apply)",
+   "Inland Rules Waters (Inland Navigation Rules apply)",
+   "COLREGs should be complied with by all vessels on the high seas",
+   "Allowed for waters under national jurisdiction only if not inconsistent with the COLREGs"
   ],
   "text": "",
   "answers": [],
   "figure": null
  },
- "example": "Imagine how Rule 1 applies in a Pakistani maritime context. Picture a seagoing cargo ship departing a harbor and heading out onto the high seas. Inside a roadstead, harbor, river, or inland waterway connected with the high seas and navigable by seagoing vessels, Rule 1(b) permits an appropriate authority to enforce special local rules—so long as those rules conform as closely as possible to the international Rules. Once the ship sails upon the high seas, Rule 1(a) requires it to comply with the international COLREGs.\n\nRule 1(c) works in the same practical way. Because it refers to \"the Government of any State,\" a national government—such as Pakistan's—may make special rules for additional station or signal lights, shapes, or whistle signals for its ships of war and vessels proceeding under convoy. Likewise, a State may authorize additional station or signal lights or shapes for fishing vessels engaged in fishing as a fleet. Any extra signal must, so far as possible, be such that mariners cannot mistake it for an authorized COLREGs light, shape, or signal—such as the two vertical red lights of a vessel not under command under Rule 27(a).",
+ "example": "Imagine a Pakistani cadet training to sail aboard a merchant ship leaving a harbor in Pakistan and heading onto the open sea. While the source excerpts do not describe Pakistan's specific national statutes or local demarcation lines, they explain the general global system under which every IMO member country that signs the COLREG convention operates. First, the country must pass laws adopting the convention and designate a national administration to implement and enforce the rules on vessels under its jurisdiction—just as Canada uses Transport Canada and South Korea enacted enforcing legislation under its 1986 Korea Marine Traffic Safety Act. Second, once the ship is on the \"high seas,\" Rule 1 states that the COLREGs should be complied with by all vessels. Closer to shore, national administrations may enact modifications for waters under their national jurisdiction, provided any such modifications are not inconsistent with the COLREGs. That is why a navigator leaving a harbor for open water must always check which rules govern each side of the boundary.",
  "quiz": [
   {
-   "q": "Under Rule 1(a) of the international COLREGs, where do the Rules apply?",
+   "q": "According to Rule 1 in the provided Wikipedia summary, where should the COLREGs be complied with by all vessels?",
    "options": [
-    "Only on the high seas outside every harbor",
-    "Upon the high seas and in all waters connected therewith navigable by seagoing vessels",
-    "Only inside harbors, rivers, and lakes",
-    "Only on waters marked by U.S. demarcation lines"
+    "Only inside rivers and lakes",
+    "On the \"high seas\"",
+    "Only inside commercial harbors",
+    "Only within 1.6 miles of a headland"
    ],
    "answer": 1,
-   "why": "Rule 1(a) states that the Rules apply to all vessels upon the high seas and in all waters connected therewith navigable by seagoing vessels."
+   "why": "Rule 1 - Application states that the COLREGs should be complied with by all vessels on the \"high seas.\""
   },
   {
-   "q": "Which requirement applies to special local rules made under Rule 1(b)?",
+   "q": "According to § 80.01(b), how are waters divided by COLREGS Demarcation Lines?",
    "options": [
-    "They must replace the COLREGs on the high seas",
-    "They must be approved by a fleet of fishing vessels",
-    "They must conform as closely as possible to the international Rules",
-    "They apply only to ships of war and convoys"
+    "Waters inside are COLREGS Waters; waters outside are Inland Rules Waters.",
+    "Both inside and outside waters are exclusively Inland Rules Waters.",
+    "Waters inside are Inland Rules Waters; waters outside are COLREGS Waters.",
+    "Demarcation lines only apply to fishing vessels under Annex II."
    ],
    "answer": 2,
-   "why": "Rule 1(b) allows special local rules for roadsteads, harbors, rivers, lakes, or connected inland waterways, but states they shall conform as closely as possible to the international Rules."
+   "why": "§ 80.01(b) states that waters inside of the lines are Inland Rules Waters, and waters outside the lines are COLREGS Waters."
   },
   {
-   "q": "Under Rule 1(c), what additional signals may a State's Government prescribe for fishing vessels engaged in fishing as a fleet?",
+   "q": "When is a national administration allowed to enact modifications to navigation rules for waters under its national jurisdiction?",
    "options": [
-    "Additional station or signal lights or shapes",
-    "Additional station or signal lights, shapes, or whistle signals",
-    "Permission to omit a lookout",
-    "Whistle signals only"
-   ],
-   "answer": 0,
-   "why": "Rule 1(c) includes whistle signals for ships of war and convoys, but only additional station or signal lights or shapes for fishing vessels engaged in fishing as a fleet."
-  },
-  {
-   "q": "What key safeguard applies to all additional signals authorized under Rule 1(c)?",
-   "options": [
-    "They may only be shown in clear weather",
-    "They must replace standard navigation lights entirely",
-    "They must be brighter than every other light on board",
-    "So far as possible, they must not be mistaken for any light, shape, or signal authorized elsewhere under the Rules"
-   ],
-   "answer": 3,
-   "why": "Rule 1(c) requires that additional station or signal lights, shapes, or whistle signals shall, so far as possible, be such that they cannot be mistaken for any authorized light, shape, or signal."
-  },
-  {
-   "q": "According to 33 CFR § 80.01 in the U.S. handbook, which waters lie inside and outside the lines of demarcation?",
-   "options": [
-    "Inside: COLREGS Waters; Outside: Inland Rules Waters",
-    "Inside: Inland Rules Waters; Outside: COLREGS Waters",
-    "Both inside and outside are exclusively high seas waters",
-    "Inside: warship waters only; Outside: fishing waters only"
+    "Only when the IMO holds a new treaty ratification vote",
+    "Provided that any such modifications are not inconsistent with the COLREGs",
+    "Whenever local vessels are not engaged in fishing",
+    "Only during good visibility under Rule 4"
    ],
    "answer": 1,
-   "why": "33 CFR § 80.01(b) states that waters inside the lines are Inland Rules Waters and waters outside the lines are COLREGS Waters."
+   "why": "Administrations are typically empowered to enact modifications for waters under their national jurisdiction provided the modifications are not inconsistent with the COLREGs."
+  },
+  {
+   "q": "How is the demarcation line defined for Apra Harbor, U.S. Territory of Guam (§ 80.1490)?",
+   "options": [
+    "From the westernmost extremity of Orote Island to the westernmost extremity of Glass Breakwater",
+    "A bearing of 155° true between two above-water river entrance jetties",
+    "All waters shoreward of the Great Lakes International Boundary",
+    "No line exists because all harbors in Guam are Inland Waters under § 80.1495"
+   ],
+   "answer": 0,
+   "why": "§ 80.1490 defines the Apra Harbor line as drawn from the westernmost extremity of Orote Island to the westernmost extremity of Glass Breakwater."
+  },
+  {
+   "q": "In the handbook excerpt covering Rules 26 and 27, which statement is accurately supported?",
+   "options": [
+    "All paragraphs of Rule 27 are explicitly labeled 'Same for Inland' in the excerpt.",
+    "Rule 26(d)–(e) match in both rulebooks, and under Rule 27 a vessel not under command—not making way—is explicitly marked 'Same for Inland.'",
+    "Inland Rules forbid vessels not under command from showing two balls vertically.",
+    "Rule 27(a)(iii) applies only to Inland Waters."
+   ],
+   "answer": 1,
+   "why": "The excerpt shows paragraphs (d) and (e) of Rule 26 matching in both rulebooks and explicitly labels only 'Vessel not under command—not making way' as 'Same for Inland.'"
   }
  ],
  "summary": [
-  "Rule 1(a) applies the COLREGs to all vessels on the high seas and in connected waters navigable by seagoing vessels.",
-  "Rule 1(b) allows special local rules for roadsteads, harbors, rivers, lakes, or connected inland waterways, provided they conform as closely as possible to the international Rules.",
-  "Rule 1(c) allows any State's Government to authorize additional station or signal lights, shapes, or whistle signals for ships of war and convoys, and additional lights or shapes for fishing vessels engaged in fishing as a fleet.",
-  "So far as possible, Rule 1(c) special signals must not be mistaken for any light, shape, or signal authorized elsewhere under the Rules."
+  "Under Rule 1, the COLREGs should be complied with by all vessels on the \"high seas.\"",
+  "Under § 80.01, waters outside COLREGS Demarcation Lines are COLREGS Waters, while waters inside (shoreward of) those lines are Inland Rules Waters.",
+  "The 72 COLREGS apply directly across specific listed areas: all waters of the Strait of Juan de Fuca (§ 80.1385); all waters of the Haro Strait and Strait of Georgia (§ 80.1390); all waters of Puget Sound and adjacent waters, including Lake Union, Lake Washington, Hood Canal, and all tributaries (§ 80.1395); bays, harbors, lagoons, and waters surrounding listed U.S. Pacific Island Possessions (§ 80.1495); and all the sounds, bays, harbors, and inlets of Alaska (§ 80.1705).",
+  "Each signatory IMO member country must adopt COLREG laws, designate a national administration to enforce them, and may enact modifications for waters under its jurisdiction if they are not inconsistent with the COLREGs.",
+  "In the provided handbook excerpt, Rule 26(d)–(e) match in both rulebooks, and under Rule 27 a vessel not under command—not making way—is explicitly marked \"Same for Inland.\""
  ],
  "sources": [
   {
-   "id": "web:b9752c05b869#11",
+   "id": "web:b9752c05b869#162",
    "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
    "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "web:b9752c05b869#5",
+   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
+  },
+  {
+   "id": "wiki:beda5d2a0506#13",
+   "title": "Wikipedia: International Regulations for Preventing Collisions at Sea",
+   "url": "https://en.wikipedia.org/wiki/International_Regulations_for_Preventing_Collisions_at_Sea"
   },
   {
    "id": "wiki:beda5d2a0506#1",
@@ -246,17 +306,12 @@
    "url": "https://en.wikipedia.org/wiki/International_Regulations_for_Preventing_Collisions_at_Sea"
   },
   {
-   "id": "web:b9752c05b869#13",
+   "id": "web:b9752c05b869#201",
    "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
    "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
   },
   {
-   "id": "web:b9752c05b869#23",
-   "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
-   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
-  },
-  {
-   "id": "web:b9752c05b869#162",
+   "id": "web:b9752c05b869#203",
    "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
    "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
   },
@@ -266,50 +321,50 @@
    "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
   },
   {
-   "id": "web:b9752c05b869#218",
+   "id": "web:b9752c05b869#23",
    "title": "USCG Navigation Rules and Regulations Handbook (COLREGs)",
    "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/navrules.pdf"
   }
  ],
- "deeper": "The U.S. Navigation Rules handbook shows how Rule 1 works in practice. Inland Rule 1(b)(i) explicitly states that the Inland Navigational Rules are \"special rules made by an appropriate authority within the meaning of Rule 1(b) of the International Regulations.\" They apply on U.S. inland waters—shoreward of demarcation lines dividing the high seas from harbors, rivers, and other inland waters, plus the U.S. side of the Great Lakes—and to U.S. vessels on Canadian Great Lakes waters where there is no conflict with Canadian law. Yet local arrangements can vary: along the east coast of Maine from Calais to Cape Small, the 72 COLREGS apply even inside harbors, bays, and inlets.\n\nUnder Inland Rule 1(b)(ii), vessels meeting the construction and equipment requirements of the International Regulations are considered compliant with the Inland Rules. Under Inland Rule 1(c), the Secretary of the Navy may make special signal rules for ships of war and convoys, and the Secretary of the Coast Guard's department may do so for fishing fleets; notice must be published in the Federal Register before they take effect as part of the Rules.\n\nRule 1 also opens Part A—General. Next come Rule 2 (allowing departure from the Rules to avoid immediate danger in special circumstances, while requiring good seamanship) and Rule 3 (defining terms such as \"power-driven vessels,\" \"sailing vessels,\" and \"not under command\"). Separately, when a vessel of special construction or purpose holds a Certificate of Alternative Compliance, the certificate or a certified copy must remain on board for inspection, and it terminates if its information or certificate is no longer applicable.",
- "examQuestion": "Explain the scope of Rule 1 of the International Regulations for Preventing Collisions at Sea (COLREGs) by addressing all three parts: (a) where the Rules apply, (b) the conditions attached to special local rules, and (c) what additional government rules are permitted for ships of war/convoys and fishing fleets, including the safeguard that applies to those extra signals.",
+ "deeper": "The 72 COLREGS were developed by the Inter-Governmental Maritime Consultative Organization (IMCO), which was renamed the International Maritime Organization (IMO) in May 1982. The convention became effective on July 15, 1977, and vessels flying the flags of ratifying states are bound to the Rules. President Gerald R. Ford proclaimed them, and the U.S. Congress adopted them as the International Navigational Rules Act of 1977. The IMO later adopted 55 amendments in November 1981 (effective June 1, 1983) and 9 more amendments (effective November 19, 1989).\n\nDemarcation lines are defined using exact coastal landmarks. At the Columbia River Entrance (§ 80.1365), the line runs from the seaward extremity of the Columbia River North Jetty (above water) 155° true to the seaward extremity of the South Jetty (above water). At Grays Harbor (§ 80.1375), it crosses the seaward extremities (above water) of the Grays Harbor Entrance Jetties. At Apra Harbor, Guam (§ 80.1490), it runs from the westernmost extremity of Orote Island to the westernmost extremity of Glass Breakwater. Shoreward of these lines lie Inland Waters, which also include the waters of the Great Lakes on the U.S. side of the International Boundary.\n\nThe handbook places International and Inland rules side by side. In the excerpt provided, Rule 26(d) and (e) match in both rulebooks, covering Annex II additional fishing signals and forbidding vessels not engaged in fishing from exhibiting fishing lights or shapes. Under International Rule 27(a), a vessel not under command exhibits two all-round red lights in a vertical line, two balls or similar shapes in a vertical line, and sidelights plus a sternlight when making way; only the not-making-way display is explicitly marked \"Same for Inland.\" Violating the International Navigation Rules and Regulations carries a civil penalty of not more than $5,000 per violation under 33 U.S.C. 1608.",
+ "examQuestion": "Explain the difference between COLREGS Waters and Inland Rules Waters under § 80.01. Then describe two duties of an IMO member country that signs the COLREG convention and state the condition under which a national administration may modify navigation rules for its own waters.",
  "glossary": [
   {
-   "word": "high seas",
-   "urdu": "کھلے سمندر",
-   "roman": "khulay samandar",
-   "meaning": "Open ocean waters outside harbors, rivers, and inland waters.",
-   "context": "Rule 1(a) applies to all vessels upon the high seas and connected navigable waters."
+   "word": "Demarcation",
+   "urdu": "حد بندی",
+   "roman": "had bandi",
+   "meaning": "Setting or marking a clear boundary line between two areas.",
+   "context": "COLREGS Demarcation Lines separate Inland Rules Waters from COLREGS Waters."
   },
   {
-   "word": "roadstead",
-   "urdu": "لنگر گاہ",
-   "roman": "langar gaah",
-   "meaning": "A sheltered stretch of water near a harbor where ships can lie at anchor.",
-   "context": "Rule 1(b) mentions roadsteads among the areas where special local rules may apply."
+   "word": "Jurisdiction",
+   "urdu": "دائرہ اختیار",
+   "roman": "dairah-e-ikhtiyar",
+   "meaning": "The legal authority a country or agency holds over certain waters or vessels.",
+   "context": "Each national administration enforces COLREGs on vessels under its jurisdiction."
   },
   {
-   "word": "navigable",
-   "urdu": "جہاز رانی کے قابل",
-   "roman": "jahaz raani ke qaabil",
-   "meaning": "Deep and wide enough for vessels to travel through safely.",
-   "context": "Rule 1(a) covers connected waters navigable by seagoing vessels."
+   "word": "Shoreward",
+   "urdu": "ساحل کی طرف",
+   "roman": "sahil ki taraf",
+   "meaning": "Toward the land or shore, away from the open sea.",
+   "context": "Inland Waters lie shoreward of the demarcation lines dividing the high seas from harbors and rivers."
   },
   {
-   "word": "convoy",
-   "urdu": "قافلہ",
-   "roman": "qaafila",
-   "meaning": "A group of ships sailing together under shared protection or coordination.",
-   "context": "Rule 1(c) allows special rules for vessels proceeding under convoy."
+   "word": "Ratify",
+   "urdu": "توثیق کرنا",
+   "roman": "tausiq karna",
+   "meaning": "To formally approve and accept a treaty so it becomes legally binding.",
+   "context": "Vessels flying the flags of states ratifying the 1972 treaty are bound to the 72 COLREGS."
   },
   {
-   "word": "demarcation line",
-   "urdu": "حد بندی کی لکیر",
-   "roman": "hadbandi ki lakeer",
-   "meaning": "A boundary line separating Inland Rules Waters from COLREGS Waters.",
-   "context": "In the U.S. handbook, waters outside the demarcation lines are COLREGS Waters."
+   "word": "Extremity",
+   "urdu": "انتہائی سرا",
+   "roman": "intihai sira",
+   "meaning": "The farthest outer end or tip of a landform, island, or breakwater.",
+   "context": "Apra Harbor's line runs from the westernmost extremity of Orote Island to the westernmost extremity of Glass Breakwater."
   }
  ],
  "disclaimer": "For study only. Not for real navigation: always use official, current publications at sea.",
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

@@ -184,15 +184,16 @@
 },
 {
 "id": "mp-ror-b002",
-"level": 1,
-"prompt": "Where the Rules Apply",
+"level": 2,
+"prompt": "Where the Rules Apply (Rule 1)",
 "answer": "",
 "options": [],
 "order": [
-"Rule 1(a) applies the COLREGs to all vessels on the high seas and in connected waters navigable by seagoing vessels.",
-"Rule 1(b) allows special local rules for roadsteads, harbors, rivers, lakes, or connected inland waterways, provided they conform as closely as possible to the international Rules.",
-"Rule 1(c) allows any State's Government to authorize additional station or signal lights, shapes, or whistle signals for ships of war and convoys, and additional lights or shapes for fishing vessels engaged in fishing as a fleet.",
-"So far as possible, Rule 1(c) special signals must not be mistaken for any light, shape, or signal authorized elsewhere under the Rules."
+"Under Rule 1, the COLREGs should be complied with by all vessels on the \"high seas.\"",
+"Under § 80.01, waters outside COLREGS Demarcation Lines are COLREGS Waters, while waters inside (shoreward of) those lines are Inland Rules Waters.",
+"The 72 COLREGS apply directly across specific listed areas: all waters of the Strait of Juan de Fuca (§ 80.1385); all waters of the Haro Strait and Strait of Georgia (§ 80.1390); all waters of Puget Sound and adjacent waters, including Lake Union, Lake Washington, Hood Canal, and all tributaries (§ 80.1395); bays, harbors, lagoons, and waters surrounding listed U.S. Pacific Island Possessions (§ 80.1495); and all the sounds, bays, harbors, and inlets of Alaska (§ 80.1705).",
+"Each signatory IMO member country must adopt COLREG laws, designate a national administration to enforce them, and may enact modifications for waters under its jurisdiction if they are not inconsistent with the COLREGs.",
+"In the provided handbook excerpt, Rule 26(d)–(e) match in both rulebooks, and under Rule 27 a vessel not under command—not making way—is explicitly marked \"Same for Inland.\""
 ],
 "data": {},
 "lesson": "ror-b002",
@@ -213,23 +214,6 @@
 ],
 "data": {},
 "lesson": "ror-b004",
-"source": ""
-},
-{
-"id": "mp-ror-b005",
-"level": 2,
-"prompt": "Special Status and Visibility Definitions",
-"answer": "",
-"options": [],
-"order": [
-"Rule 3 (Part A) sets out general definitions for the rest of the rules, including power-driven vessels, sailing vessels, NUC, and RAM.",
-"Rule 27 covers NUC and RAM vessels, Rule 28 covers CBD vessels, and Rule 35 covers sound signals in restricted visibility.",
-"Under Rule 22, minimum light visibility ranges vary with vessel length; for vessels over 50 m, masthead lights are 6 miles and sidelights, sternlight, towing lights, and all-round lights are 3 miles.",
-"Rules 4 to 6 apply in any condition of visibility, requiring a proper lookout by all available means and a safe speed.",
-"These excerpts do not include the full verbatim Rule 3 wording for NUC, RAM, CBD, length, breadth, in sight of one another, or restricted visibility."
-],
-"data": {},
-"lesson": "ror-b005",
 "source": ""
 }
 ]

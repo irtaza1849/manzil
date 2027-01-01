@@ -966,18 +966,18 @@
 {
 "id": "rf-ror-b002-0",
 "level": 1,
-"prompt": "Under Rule 1(a) of the international COLREGs, where do the Rules apply?",
-"answer": "Upon the high seas and in all waters connected therewith navigable by seagoing vessels",
+"prompt": "According to Rule 1 in the provided Wikipedia summary, where should the COLREGs be complied with by all vessels?",
+"answer": "On the \"high seas\"",
 "options": [
-"Only on the high seas outside every harbor",
-"Upon the high seas and in all waters connected therewith navigable by seagoing vessels",
-"Only inside harbors, rivers, and lakes",
-"Only on waters marked by U.S. demarcation lines"
+"Only inside rivers and lakes",
+"On the \"high seas\"",
+"Only inside commercial harbors",
+"Only within 1.6 miles of a headland"
 ],
 "order": [],
 "data": {
-"why": "Rule 1(a) states that the Rules apply to all vessels upon the high seas and in all waters connected therewith navigable by seagoing vessels.",
-"title": "Where the Rules Apply",
+"why": "Rule 1 - Application states that the COLREGs should be complied with by all vessels on the \"high seas.\"",
+"title": "Where the Rules Apply (Rule 1)",
 "section": "navy"
 },
 "lesson": "ror-b002",
@@ -986,18 +986,18 @@
 {
 "id": "rf-ror-b002-1",
 "level": 2,
-"prompt": "Which requirement applies to special local rules made under Rule 1(b)?",
-"answer": "They must conform as closely as possible to the international Rules",
+"prompt": "According to § 80.01(b), how are waters divided by COLREGS Demarcation Lines?",
+"answer": "Waters inside are Inland Rules Waters; waters outside are COLREGS Waters.",
 "options": [
-"They must replace the COLREGs on the high seas",
-"They must be approved by a fleet of fishing vessels",
-"They must conform as closely as possible to the international Rules",
-"They apply only to ships of war and convoys"
+"Waters inside are COLREGS Waters; waters outside are Inland Rules Waters.",
+"Both inside and outside waters are exclusively Inland Rules Waters.",
+"Waters inside are Inland Rules Waters; waters outside are COLREGS Waters.",
+"Demarcation lines only apply to fishing vessels under Annex II."
 ],
 "order": [],
 "data": {
-"why": "Rule 1(b) allows special local rules for roadsteads, harbors, rivers, lakes, or connected inland waterways, but states they shall conform as closely as possible to the international Rules.",
-"title": "Where the Rules Apply",
+"why": "§ 80.01(b) states that waters inside of the lines are Inland Rules Waters, and waters outside the lines are COLREGS Waters.",
+"title": "Where the Rules Apply (Rule 1)",
 "section": "navy"
 },
 "lesson": "ror-b002",
@@ -1006,18 +1006,18 @@
 {
 "id": "rf-ror-b002-2",
 "level": 3,
-"prompt": "Under Rule 1(c), what additional signals may a State's Government prescribe for fishing vessels engaged in fishing as a fleet?",
-"answer": "Additional station or signal lights or shapes",
+"prompt": "When is a national administration allowed to enact modifications to navigation rules for waters under its national jurisdiction?",
+"answer": "Provided that any such modifications are not inconsistent with the COLREGs",
 "options": [
-"Additional station or signal lights or shapes",
-"Additional station or signal lights, shapes, or whistle signals",
-"Permission to omit a lookout",
-"Whistle signals only"
+"Only when the IMO holds a new treaty ratification vote",
+"Provided that any such modifications are not inconsistent with the COLREGs",
+"Whenever local vessels are not engaged in fishing",
+"Only during good visibility under Rule 4"
 ],
 "order": [],
 "data": {
-"why": "Rule 1(c) includes whistle signals for ships of war and convoys, but only additional station or signal lights or shapes for fishing vessels engaged in fishing as a fleet.",
-"title": "Where the Rules Apply",
+"why": "Administrations are typically empowered to enact modifications for waters under their national jurisdiction provided the modifications are not inconsistent with the COLREGs.",
+"title": "Where the Rules Apply (Rule 1)",
 "section": "navy"
 },
 "lesson": "ror-b002",
@@ -1026,18 +1026,18 @@
 {
 "id": "rf-ror-b002-3",
 "level": 4,
-"prompt": "What key safeguard applies to all additional signals authorized under Rule 1(c)?",
-"answer": "So far as possible, they must not be mistaken for any light, shape, or signal authorized elsewhere under the Rules",
+"prompt": "How is the demarcation line defined for Apra Harbor, U.S. Territory of Guam (§ 80.1490)?",
+"answer": "From the westernmost extremity of Orote Island to the westernmost extremity of Glass Breakwater",
 "options": [
-"They may only be shown in clear weather",
-"They must replace standard navigation lights entirely",
-"They must be brighter than every other light on board",
-"So far as possible, they must not be mistaken for any light, shape, or signal authorized elsewhere under the Rules"
+"From the westernmost extremity of Orote Island to the westernmost extremity of Glass Breakwater",
+"A bearing of 155° true between two above-water river entrance jetties",
+"All waters shoreward of the Great Lakes International Boundary",
+"No line exists because all harbors in Guam are Inland Waters under § 80.1495"
 ],
 "order": [],
 "data": {
-"why": "Rule 1(c) requires that additional station or signal lights, shapes, or whistle signals shall, so far as possible, be such that they cannot be mistaken for any authorized light, shape, or signal.",
-"title": "Where the Rules Apply",
+"why": "§ 80.1490 defines the Apra Harbor line as drawn from the westernmost extremity of Orote Island to the westernmost extremity of Glass Breakwater.",
+"title": "Where the Rules Apply (Rule 1)",
 "section": "navy"
 },
 "lesson": "ror-b002",
@@ -1046,18 +1046,18 @@
 {
 "id": "rf-ror-b002-4",
 "level": 1,
-"prompt": "According to 33 CFR § 80.01 in the U.S. handbook, which waters lie inside and outside the lines of demarcation?",
-"answer": "Inside: Inland Rules Waters; Outside: COLREGS Waters",
+"prompt": "In the handbook excerpt covering Rules 26 and 27, which statement is accurately supported?",
+"answer": "Rule 26(d)–(e) match in both rulebooks, and under Rule 27 a vessel not under command—not making way—is explicitly marked 'Same for Inland.'",
 "options": [
-"Inside: COLREGS Waters; Outside: Inland Rules Waters",
-"Inside: Inland Rules Waters; Outside: COLREGS Waters",
-"Both inside and outside are exclusively high seas waters",
-"Inside: warship waters only; Outside: fishing waters only"
+"All paragraphs of Rule 27 are explicitly labeled 'Same for Inland' in the excerpt.",
+"Rule 26(d)–(e) match in both rulebooks, and under Rule 27 a vessel not under command—not making way—is explicitly marked 'Same for Inland.'",
+"Inland Rules forbid vessels not under command from showing two balls vertically.",
+"Rule 27(a)(iii) applies only to Inland Waters."
 ],
 "order": [],
 "data": {
-"why": "33 CFR § 80.01(b) states that waters inside the lines are Inland Rules Waters and waters outside the lines are COLREGS Waters.",
-"title": "Where the Rules Apply",
+"why": "The excerpt shows paragraphs (d) and (e) of Rule 26 matching in both rulebooks and explicitly labels only 'Vessel not under command—not making way' as 'Same for Inland.'",
+"title": "Where the Rules Apply (Rule 1)",
 "section": "navy"
 },
 "lesson": "ror-b002",
@@ -1161,106 +1161,6 @@
 "section": "navy"
 },
 "lesson": "ror-b004",
-"source": ""
-},
-{
-"id": "rf-ror-b005-0",
-"level": 1,
-"prompt": "Which rule in Part A sets out general definitions such as 'not under command' and 'vessel restricted in her ability to manoeuvre'?",
-"answer": "Rule 3",
-"options": [
-"Rule 1",
-"Rule 2",
-"Rule 3",
-"Rule 4"
-],
-"order": [],
-"data": {
-"why": "Rule 3 – General Definitions sets out key definitions that apply to terms in the rest of the rules, including 'power-driven vessels', 'sailing vessels', 'not under command', and 'vessel restricted in her ability to manoeuvre'.",
-"title": "Special Status and Visibility Definitions",
-"section": "navy"
-},
-"lesson": "ror-b005",
-"source": ""
-},
-{
-"id": "rf-ror-b005-1",
-"level": 2,
-"prompt": "Under Rule 22, for a vessel greater than 50 metres in length, what are the minimum visibility ranges for masthead lights and sidelights?",
-"answer": "6 miles for masthead lights and 3 miles for sidelights",
-"options": [
-"6 miles for masthead lights and 3 miles for sidelights",
-"3 miles for masthead lights and 6 miles for sidelights",
-"6 miles for both masthead lights and sidelights",
-"3 miles for both masthead lights and sidelights"
-],
-"order": [],
-"data": {
-"why": "For vessels greater than 50 metres in length, Rule 22 specifies 6 miles for masthead lights and 3 miles for sidelights (as well as 3 miles each for the sternlight, towing lights, and an all-round light).",
-"title": "Special Status and Visibility Definitions",
-"section": "navy"
-},
-"lesson": "ror-b005",
-"source": ""
-},
-{
-"id": "rf-ror-b005-2",
-"level": 3,
-"prompt": "Which rule in Part C (Lights and Shapes) specifically covers Vessels Constrained by Their Draught (Draft)?",
-"answer": "Rule 28",
-"options": [
-"Rule 25",
-"Rule 27",
-"Rule 28",
-"Rule 30"
-],
-"order": [],
-"data": {
-"why": "Rule 28 covers Vessels Constrained by Their Draught (spelled 'Draft' in the USCG handbook).",
-"title": "Special Status and Visibility Definitions",
-"section": "navy"
-},
-"lesson": "ror-b005",
-"source": ""
-},
-{
-"id": "rf-ror-b005-3",
-"level": 4,
-"prompt": "According to Rule 5, what must be used to keep a proper lookout at sea?",
-"answer": "All available means, including audible, visual, and marine radar means",
-"options": [
-"Visual means only during daylight hours",
-"Marine radar only when visibility drops",
-"All available means, including audible, visual, and marine radar means",
-"Sound signals listed in Rule 35"
-],
-"order": [],
-"data": {
-"why": "Rule 5 states that keeping a proper lookout involves all available means, including audible means, visual means, and the use of marine radar.",
-"title": "Special Status and Visibility Definitions",
-"section": "navy"
-},
-"lesson": "ror-b005",
-"source": ""
-},
-{
-"id": "rf-ror-b005-4",
-"level": 1,
-"prompt": "Which rule in Part D covers Sound Signals in Restricted Visibility?",
-"answer": "Rule 35",
-"options": [
-"Rule 32",
-"Rule 33",
-"Rule 34",
-"Rule 35"
-],
-"order": [],
-"data": {
-"why": "Under Part D (Sound and Light Signals), Rule 35 is titled Sound Signals in Restricted Visibility.",
-"title": "Special Status and Visibility Definitions",
-"section": "navy"
-},
-"lesson": "ror-b005",
 "source": ""
 }
 ]

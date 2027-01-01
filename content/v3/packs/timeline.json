@@ -336,6 +336,77 @@
 "data": {},
 "lesson": "ror-b001",
 "source": ""
+},
+{
+"id": "tl-ror-b002-1-3",
+"level": 1,
+"prompt": "Put in order (Where the Rules Apply (Rule 1))",
+"answer": "",
+"options": [],
+"order": [
+"Convention on the International Regulations for Preventing Collisions at Sea formalized",
+"U.S. Congress adopted 72 COLREGS as the International Navigational Rules Act of 1977; South Korea ratified the COLREGs",
+"72 COLREGS became effective"
+],
+"data": {
+"dates": [
+"1972",
+"1977",
+"Jul 15, 1977"
+]
+},
+"lesson": "ror-b002",
+"source": ""
+},
+{
+"id": "tl-ror-b002-1-4",
+"level": 4,
+"prompt": "Put in order (Where the Rules Apply (Rule 1))",
+"answer": "",
+"options": [],
+"order": [
+"Convention on the International Regulations for Preventing Collisions at Sea formalized",
+"U.S. Congress adopted 72 COLREGS as the International Navigational Rules Act of 1977; South Korea ratified the COLREGs",
+"72 COLREGS became effective",
+"IMO Assembly adopted 55 amendments to the 72 COLREGS"
+],
+"data": {
+"dates": [
+"1972",
+"1977",
+"Jul 15, 1977",
+"Nov 1981"
+]
+},
+"lesson": "ror-b002",
+"source": ""
+},
+{
+"id": "tl-ror-b002-1-6",
+"level": 7,
+"prompt": "Put in order (Where the Rules Apply (Rule 1))",
+"answer": "",
+"options": [],
+"order": [
+"Convention on the International Regulations for Preventing Collisions at Sea formalized",
+"U.S. Congress adopted 72 COLREGS as the International Navigational Rules Act of 1977; South Korea ratified the COLREGs",
+"72 COLREGS became effective",
+"IMO Assembly adopted 55 amendments to the 72 COLREGS",
+"IMCO renamed the International Maritime Organization (IMO)",
+"55 amendments became effective"
+],
+"data": {
+"dates": [
+"1972",
+"1977",
+"Jul 15, 1977",
+"Nov 1981",
+"May 1982",
+"Jun 1, 1983"
+]
+},
+"lesson": "ror-b002",
+"source": ""
 }
 ]
 }

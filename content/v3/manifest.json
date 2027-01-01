@@ -1,8 +1,8 @@
 {
 "schema": 3,
-"version": 7,
+"version": 8,
 "minAppVersion": 3,
-"created": "2026-12-31T20:04:46+00:00",
+"created": "2027-01-01T06:41:53+00:00",
 "files": [
 {
 "path": "catalog.json",
@@ -16,8 +16,8 @@
 },
 {
 "path": "dictionary.json",
-"sha256": "66fc2667bac467f2453dd9c1e7ce1e89534f99ab554bb78994e70c121b65908b",
-"size": 10127
+"sha256": "95c1f143c318709bbf2f5593a73fb29d41664747f24380e1f8dd61f2bb0b102b",
+"size": 9685
 },
 {
 "path": "lessons/l001.json",
@@ -76,8 +76,8 @@
 },
 {
 "path": "lessons/ror-b002.json",
-"sha256": "2a8220f54063626999059c8ebab77a8940e7d8d0bb0d1989368274db9769cc91",
-"size": 16583
+"sha256": "fd94a2a2e4fc96a4be7d71f2fc3b9b27caca8b47b1b8d1bae49724795882c273",
+"size": 18807
 },
 {
 "path": "lessons/ror-b004.json",
@@ -166,8 +166,8 @@
 },
 {
 "path": "packs/lexicon.json",
-"sha256": "4d33922d59d6c86f19bd76b8fbc004cf78b91c7d4f38fa06bde34a181afe4280",
-"size": 24838
+"sha256": "971cfaef4e019a0075bc90edb33c5bd595bd387e1023c4d73c182369378e1160",
+"size": 24092
 },
 {
 "path": "packs/navmath.json",
@@ -181,18 +181,18 @@
 },
 {
 "path": "packs/palace.json",
-"sha256": "2cb5010d7dc5fc958838fd0adee9db0052e79ca52c585bc033629c5f5042bb37",
-"size": 6663
+"sha256": "eb441792b18c0b7457fa60848f1997c6cb807a273759bdd197cc60b4d5f54a51",
+"size": 7131
 },
 {
 "path": "packs/precis.json",
-"sha256": "f4da4461b1692d90a23a0acb5e80f05afdd07e1dd031ad3e1f8bc4c439cb9768",
-"size": 15177
+"sha256": "76febd4f05a218bc91afdd56030f9e27356e5a3210ca53f177abbadc9bd00a35",
+"size": 14984
 },
 {
 "path": "packs/rapidfire.json",
-"sha256": "acf2b409afb7e92d8049e0fc712d0ebc09bb75566a69e8b8c18b646974952815",
-"size": 25379
+"sha256": "8c3d78541c573afcfee355b44d7b958c74b734ad66ce8b023b657437f72c1a1e",
+"size": 25614
 },
 {
 "path": "packs/spotter.json",
@@ -201,8 +201,8 @@
 },
 {
 "path": "packs/timeline.json",
-"sha256": "cdf14dc9c1c9456fbd35926aade3f2e9d3af9480d30870df77dd1c08304ef8be",
-"size": 6838
+"sha256": "c1ff0831de4ab73fc11abb78c8f37efe030197ce09ee75c8eb69baa318835845",
+"size": 8534
 },
 {
 "path": "packs/treaty.json",
@@ -211,9 +211,13 @@
 }
 ],
 "changed": [
-"catalog.json",
 "dictionary.json",
-"packs/lexicon.json"
+"lessons/ror-b002.json",
+"packs/lexicon.json",
+"packs/palace.json",
+"packs/precis.json",
+"packs/rapidfire.json",
+"packs/timeline.json"
 ],
 "removed": []
 }

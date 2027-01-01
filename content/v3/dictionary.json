@@ -135,13 +135,6 @@
 "context": "The 72 COLREGS were adopted as an IMO convention in London on 20 October 1972."
 },
 {
-"word": "convoy",
-"urdu": "قافلہ",
-"roman": "qaafila",
-"meaning": "A group of ships sailing together under shared protection or coordination.",
-"context": "Rule 1(c) allows special rules for vessels proceeding under convoy."
-},
-{
 "word": "CURTAIL",
 "urdu": "کم کرنا",
 "roman": "",
@@ -161,13 +154,6 @@
 "roman": "Had-bandi",
 "meaning": "The fixing of a boundary line separating two areas.",
 "context": "COLREGS Demarcation Lines divide Inland Rules waters from COLREGS waters."
-},
-{
-"word": "demarcation line",
-"urdu": "حد بندی کی لکیر",
-"roman": "hadbandi ki lakeer",
-"meaning": "A boundary line separating Inland Rules Waters from COLREGS Waters.",
-"context": "In the U.S. handbook, waters outside the demarcation lines are COLREGS Waters."
 },
 {
 "word": "DIGRESS",
@@ -212,6 +198,13 @@
 "context": "A vessel not under command cannot maneuver through some exceptional circumstance (Rule 3(f))."
 },
 {
+"word": "Extremity",
+"urdu": "انتہائی سرا",
+"roman": "intihai sira",
+"meaning": "The farthest outer end or tip of a landform, island, or breakwater.",
+"context": "Apra Harbor's line runs from the westernmost extremity of Orote Island to the westernmost extremity of Glass Breakwater."
+},
+{
 "word": "FERVENT",
 "urdu": "پرجوش",
 "roman": "",
@@ -233,13 +226,6 @@
 "context": ""
 },
 {
-"word": "high seas",
-"urdu": "کھلے سمندر",
-"roman": "khulay samandar",
-"meaning": "Open ocean waters outside harbors, rivers, and inland waters.",
-"context": "Rule 1(a) applies to all vessels upon the high seas and connected navigable waters."
-},
-{
 "word": "HOSTILE",
 "urdu": "دشمنانہ",
 "roman": "",
@@ -259,6 +245,13 @@
 "roman": "",
 "meaning": "Showing good judgement",
 "context": ""
+},
+{
+"word": "Jurisdiction",
+"urdu": "دائرہ اختیار",
+"roman": "dairah-e-ikhtiyar",
+"meaning": "The legal authority a country or agency holds over certain waters or vessels.",
+"context": "Each national administration enforces COLREGs on vessels under its jurisdiction."
 },
 {
 "word": "LUCID",
@@ -294,13 +287,6 @@
 "roman": "",
 "meaning": "To make less severe",
 "context": ""
-},
-{
-"word": "navigable",
-"urdu": "جہاز رانی کے قابل",
-"roman": "jahaz raani ke qaabil",
-"meaning": "Deep and wide enough for vessels to travel through safely.",
-"context": "Rule 1(a) covers connected waters navigable by seagoing vessels."
 },
 {
 "word": "NOVICE",
@@ -408,13 +394,6 @@
 "context": ""
 },
 {
-"word": "roadstead",
-"urdu": "لنگر گاہ",
-"roman": "langar gaah",
-"meaning": "A sheltered stretch of water near a harbor where ships can lie at anchor.",
-"context": "Rule 1(b) mentions roadsteads among the areas where special local rules may apply."
-},
-{
 "word": "SCARCE",
 "urdu": "نایاب",
 "roman": "",
@@ -427,6 +406,13 @@
 "roman": "samandari tayyara",
 "meaning": "An aircraft designed to maneuver on the water.",
 "context": "Rule 3(a) includes seaplanes inside the definition of a vessel."
+},
+{
+"word": "Shoreward",
+"urdu": "ساحل کی طرف",
+"roman": "sahil ki taraf",
+"meaning": "Toward the land or shore, away from the open sea.",
+"context": "Inland Waters lie shoreward of the demarcation lines dividing the high seas from harbors and rivers."
 },
 {
 "word": "singular",

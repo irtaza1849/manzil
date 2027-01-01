@@ -11,10 +11,10 @@
 "prompt": "ABATE",
 "answer": "To become less strong",
 "options": [
-"One person or thing.",
-"To move or change course skillfully, especially to keep out of the way of another vessel.",
-"A newspaper's own opinion article.",
-"To become less strong"
+"Showing strong feeling",
+"The smallest unit of a living thing.",
+"To become less strong",
+"To put right; correct"
 ],
 "order": [],
 "data": {
@@ -29,9 +29,9 @@
 "prompt": "abrogated",
 "answer": "Officially cancelled.",
 "options": [
-"To bring together as one",
-"Wise and careful about the future",
-"To formally approve and make a treaty legally binding for a country.",
+"To become less strong",
+"Joined together into one.",
+"Showing good judgement",
 "Officially cancelled."
 ],
 "order": [],
@@ -48,9 +48,9 @@
 "answer": "Skill in making good judgements",
 "options": [
 "Skill in making good judgements",
-"The basic law of a country.",
-"A boundary line separating Inland Rules Waters from COLREGS Waters.",
-"Acceptable; legally or logically sound"
+"The part of a cell that holds its chromosomes.",
+"A crash or impact between two or more vessels.",
+"Clear and easy to understand"
 ],
 "order": [],
 "data": {
@@ -65,10 +65,10 @@
 "prompt": "address",
 "answer": "A formal speech.",
 "options": [
-"Leaning unfairly to one side.",
+"Short and clear, without extra words.",
 "A formal speech.",
-"Officially cancelled.",
-"A short summary that keeps the main ideas of a passage."
+"Leaning unfairly to one side.",
+"Fully independent, ruling itself."
 ],
 "order": [],
 "data": {
@@ -83,10 +83,10 @@
 "prompt": "amalgamated",
 "answer": "Merged or combined.",
 "options": [
-"To put right; correct",
+"A newspaper's own opinion article.",
 "Merged or combined.",
 "A beginner",
-"Wise and careful about the future"
+"The quality of deserving praise"
 ],
 "order": [],
 "data": {
@@ -101,10 +101,10 @@
 "prompt": "Amendment",
 "answer": "A formal change or addition made to a law or regulation.",
 "options": [
-"To leave the main subject",
-"A shortage of something",
+"To reduce or limit",
+"Careful not to waste money",
 "A formal change or addition made to a law or regulation.",
-"To remove completely"
+"One person or thing."
 ],
 "order": [],
 "data": {
@@ -119,10 +119,10 @@
 "prompt": "apparatus",
 "answer": "Equipment or gear used for a particular task, such as nets or lines for fishing.",
 "options": [
-"To bring together as one",
-"The larger part of a group.",
-"Equipment or gear used for a particular task, such as nets or lines for fishing.",
-"Wise and careful about the future"
+"Unusual and not part of normal working conditions.",
+"A number out of 100.",
+"Water turning into vapour (gas).",
+"Equipment or gear used for a particular task, such as nets or lines for fishing."
 ],
 "order": [],
 "data": {
@@ -137,10 +137,10 @@
 "prompt": "BENIGN",
 "answer": "Gentle and kind; not harmful",
 "options": [
-"An aircraft designed to maneuver on the water.",
-"Officially cancelled.",
-"Gentle and kind; not harmful",
-"A hollow place in a hill or mountain."
+"To move or change course skillfully, especially to keep out of the way of another vessel.",
+"Famous and respected",
+"To become less strong",
+"Gentle and kind; not harmful"
 ],
 "order": [],
 "data": {
@@ -155,10 +155,10 @@
 "prompt": "bias",
 "answer": "Leaning unfairly to one side.",
 "options": [
-"Leaning unfairly to one side.",
-"One person or thing.",
 "Having only one house of parliament.",
-"Water falling from clouds as rain, snow or hail."
+"Leaning unfairly to one side.",
+"Wise and careful about the future",
+"Unfriendly; showing opposition"
 ],
 "order": [],
 "data": {
@@ -173,10 +173,10 @@
 "prompt": "BOLSTER",
 "answer": "To support or strengthen",
 "options": [
-"Short and clear, without extra words.",
-"The smallest unit of a living thing.",
+"A formal decision agreed at a meeting.",
 "To support or strengthen",
-"A message from God to a prophet."
+"To become smaller or weaker",
+"A formal speech."
 ],
 "order": [],
 "data": {
@@ -191,10 +191,10 @@
 "prompt": "CANDID",
 "answer": "Honest and direct",
 "options": [
-"A short summary that keeps the main ideas of a passage.",
-"Showing good judgement",
+"Famous and respected",
+"More than one.",
 "Honest and direct",
-"A formal international treaty agreed between states."
+"A shortage of something"
 ],
 "order": [],
 "data": {
@@ -209,10 +209,10 @@
 "prompt": "cave",
 "answer": "A hollow place in a hill or mountain.",
 "options": [
-"A living thing.",
-"Long and boring",
-"An aircraft designed to maneuver on the water.",
-"A hollow place in a hill or mountain."
+"Water falling from clouds as rain, snow or hail.",
+"Acceptable; legally or logically sound",
+"A hollow place in a hill or mountain.",
+"Driven or pushed forward by a force such as machinery."
 ],
 "order": [],
 "data": {
@@ -227,10 +227,10 @@
 "prompt": "cell",
 "answer": "The smallest unit of a living thing.",
 "options": [
+"A formal international treaty agreed between states.",
 "The smallest unit of a living thing.",
-"A sheltered stretch of water near a harbor where ships can lie at anchor.",
-"A beginner",
-"The basic law of a country."
+"Water falling from clouds as rain, snow or hail.",
+"To move or change course skillfully, especially to keep out of the way of another vessel."
 ],
 "order": [],
 "data": {
@@ -245,10 +245,10 @@
 "prompt": "Collision",
 "answer": "A crash or impact between two or more vessels.",
 "options": [
-"To bring together as one",
 "A crash or impact between two or more vessels.",
-"Honest and direct",
-"Water turning into vapour (gas)."
+"Equipment or gear used for a particular task, such as nets or lines for fishing.",
+"A newspaper's own opinion article.",
+"To move or change course skillfully, especially to keep out of the way of another vessel."
 ],
 "order": [],
 "data": {
@@ -263,10 +263,10 @@
 "prompt": "concise",
 "answer": "Short and clear, without extra words.",
 "options": [
-"The larger part of a group.",
-"A living thing.",
-"Short and clear, without extra words.",
-"To put right; correct"
+"Gentle and kind; not harmful",
+"A formal international treaty agreed between states.",
+"One person or thing.",
+"Short and clear, without extra words."
 ],
 "order": [],
 "data": {
@@ -281,10 +281,10 @@
 "prompt": "condensation",
 "answer": "Vapour turning back into liquid drops.",
 "options": [
-"Vapour turning back into liquid drops.",
-"To put right; correct",
-"Skill in making good judgements",
-"To formally approve and make a treaty legally binding for a country."
+"To become less strong",
+"Unusual and not part of normal working conditions.",
+"Short and clear, without extra words.",
+"Vapour turning back into liquid drops."
 ],
 "order": [],
 "data": {
@@ -299,10 +299,10 @@
 "prompt": "consolidated",
 "answer": "Joined together into one.",
 "options": [
+"Water falling from clouds as rain, snow or hail.",
+"A formal change or addition made to a law or regulation.",
 "Joined together into one.",
-"No longer used; out of date",
-"Showing strong feeling",
-"Driven or pushed forward by a force such as machinery."
+"To bring together as one"
 ],
 "order": [],
 "data": {
@@ -317,10 +317,10 @@
 "prompt": "constitution",
 "answer": "The basic law of a country.",
 "options": [
-"Unfriendly; showing opposition",
-"A formal decision agreed at a meeting.",
+"A formal change or addition made to a law or regulation.",
 "The basic law of a country.",
-"Great energy for a cause"
+"The part of a cell that holds its chromosomes.",
+"To remove completely"
 ],
 "order": [],
 "data": {
@@ -336,9 +336,9 @@
 "answer": "A formal international treaty agreed between states.",
 "options": [
 "A formal international treaty agreed between states.",
-"To bring together as one",
-"Careful not to waste money",
-"The larger part of a group."
+"Vapour turning back into liquid drops.",
+"The quality of deserving praise",
+"No longer used; out of date"
 ],
 "order": [],
 "data": {
@@ -348,33 +348,15 @@
 "source": ""
 },
 {
-"id": "lx-8adca31dd9",
-"level": 4,
-"prompt": "convoy",
-"answer": "A group of ships sailing together under shared protection or coordination.",
-"options": [
-"A group of ships sailing together under shared protection or coordination.",
-"Clear and easy to understand",
-"A formal change or addition made to a law or regulation.",
-"Honest and direct"
-],
-"order": [],
-"data": {
-"urdu": "قافلہ"
-},
-"lesson": "ror-b002",
-"source": ""
-},
-{
 "id": "lx-9fffc7bd35",
 "level": 3,
 "prompt": "CURTAIL",
 "answer": "To reduce or limit",
 "options": [
 "To reduce or limit",
-"To remove completely",
-"To become smaller or weaker",
-"The quality of deserving praise"
+"To bring together as one",
+"Acceptable; legally or logically sound",
+"Leaning unfairly to one side."
 ],
 "order": [],
 "data": {
@@ -389,10 +371,10 @@
 "prompt": "DEARTH",
 "answer": "A shortage of something",
 "options": [
-"Water turning into vapour (gas).",
+"The smallest unit of a living thing.",
 "A shortage of something",
-"Showing strong feeling",
-"Driven or pushed forward by a force such as machinery."
+"A formal decision agreed at a meeting.",
+"Showing strong feeling"
 ],
 "order": [],
 "data": {
@@ -407,10 +389,10 @@
 "prompt": "Demarcation",
 "answer": "The fixing of a boundary line separating two areas.",
 "options": [
-"Fully independent, ruling itself.",
 "The fixing of a boundary line separating two areas.",
-"Honest and direct",
-"A formal decision agreed at a meeting."
+"To bring together as one",
+"To move or change course skillfully, especially to keep out of the way of another vessel.",
+"To formally approve and make a treaty legally binding for a country."
 ],
 "order": [],
 "data": {
@@ -420,33 +402,15 @@
 "source": ""
 },
 {
-"id": "lx-c2682577b0",
-"level": 1,
-"prompt": "demarcation line",
-"answer": "A boundary line separating Inland Rules Waters from COLREGS Waters.",
-"options": [
-"A short summary that keeps the main ideas of a passage.",
-"Water falling from clouds as rain, snow or hail.",
-"Showing strong feeling",
-"A boundary line separating Inland Rules Waters from COLREGS Waters."
-],
-"order": [],
-"data": {
-"urdu": "حد بندی کی لکیر"
-},
-"lesson": "ror-b002",
-"source": ""
-},
-{
 "id": "lx-d556bec86d",
 "level": 3,
 "prompt": "DIGRESS",
 "answer": "To leave the main subject",
 "options": [
-"Showing strong feeling",
 "To leave the main subject",
-"To become smaller or weaker",
-"A living thing."
+"Toward the land or shore, away from the open sea.",
+"Not enough; hard to find",
+"To bring together as one"
 ],
 "order": [],
 "data": {
@@ -461,10 +425,10 @@
 "prompt": "editorial",
 "answer": "A newspaper's own opinion article.",
 "options": [
-"To make less severe",
+"Long and boring",
 "A newspaper's own opinion article.",
-"Practical and realistic",
-"A crash or impact between two or more vessels."
+"To put right; correct",
+"A formal speech."
 ],
 "order": [],
 "data": {
@@ -479,10 +443,10 @@
 "prompt": "EMINENT",
 "answer": "Famous and respected",
 "options": [
-"Having only one house of parliament.",
-"To move or change course skillfully, especially to keep out of the way of another vessel.",
 "Famous and respected",
-"Clear and easy to understand"
+"Skill in making good judgements",
+"The larger part of a group.",
+"To support or strengthen"
 ],
 "order": [],
 "data": {
@@ -497,10 +461,10 @@
 "prompt": "ERADICATE",
 "answer": "To remove completely",
 "options": [
+"One person or thing.",
 "To remove completely",
-"A formal change or addition made to a law or regulation.",
-"Having only one house of parliament.",
-"To bring together as one"
+"Vapour turning back into liquid drops.",
+"A newspaper's own opinion article."
 ],
 "order": [],
 "data": {
@@ -515,10 +479,10 @@
 "prompt": "evaporation",
 "answer": "Water turning into vapour (gas).",
 "options": [
-"Great energy for a cause",
-"Unusual and not part of normal working conditions.",
-"A newspaper's own opinion article.",
-"Water turning into vapour (gas)."
+"Water turning into vapour (gas).",
+"The fixing of a boundary line separating two areas.",
+"A formal change or addition made to a law or regulation.",
+"Short and clear, without extra words."
 ],
 "order": [],
 "data": {
@@ -533,10 +497,10 @@
 "prompt": "exceptional",
 "answer": "Unusual and not part of normal working conditions.",
 "options": [
-"A formal international treaty agreed between states.",
 "Unusual and not part of normal working conditions.",
-"A short summary that keeps the main ideas of a passage.",
-"One person or thing."
+"Equipment or gear used for a particular task, such as nets or lines for fishing.",
+"To reduce or limit",
+"The fixing of a boundary line separating two areas."
 ],
 "order": [],
 "data": {
@@ -546,15 +510,33 @@
 "source": ""
 },
 {
+"id": "lx-b7a93ad5b9",
+"level": 1,
+"prompt": "Extremity",
+"answer": "The farthest outer end or tip of a landform, island, or breakwater.",
+"options": [
+"Officially cancelled.",
+"The farthest outer end or tip of a landform, island, or breakwater.",
+"A living thing.",
+"Short and clear, without extra words."
+],
+"order": [],
+"data": {
+"urdu": "انتہائی سرا"
+},
+"lesson": "ror-b002",
+"source": ""
+},
+{
 "id": "lx-626ca2dcf5",
 "level": 3,
 "prompt": "FERVENT",
 "answer": "Showing strong feeling",
 "options": [
-"Honest and direct",
-"To make less severe",
+"A living thing.",
+"A hollow place in a hill or mountain.",
 "Showing strong feeling",
-"Fully independent, ruling itself."
+"Joined together into one."
 ],
 "order": [],
 "data": {
@@ -569,10 +551,10 @@
 "prompt": "FRUGAL",
 "answer": "Careful not to waste money",
 "options": [
-"Water falling from clouds as rain, snow or hail.",
+"Gentle and kind; not harmful",
 "Careful not to waste money",
-"Skill in making good judgements",
-"To make less severe"
+"A shortage of something",
+"Officially cancelled."
 ],
 "order": [],
 "data": {
@@ -587,10 +569,10 @@
 "prompt": "GRAVE",
 "answer": "Very serious",
 "options": [
+"Showing strong feeling",
 "Very serious",
-"Clear and easy to understand",
-"A living thing.",
-"Famous and respected"
+"Vapour turning back into liquid drops.",
+"Unfriendly; showing opposition"
 ],
 "order": [],
 "data": {
@@ -600,33 +582,15 @@
 "source": ""
 },
 {
-"id": "lx-636882e939",
-"level": 1,
-"prompt": "high seas",
-"answer": "Open ocean waters outside harbors, rivers, and inland waters.",
-"options": [
-"The basic law of a country.",
-"Open ocean waters outside harbors, rivers, and inland waters.",
-"A living thing.",
-"Great energy for a cause"
-],
-"order": [],
-"data": {
-"urdu": "کھلے سمندر"
-},
-"lesson": "ror-b002",
-"source": ""
-},
-{
 "id": "lx-5275478c01",
 "level": 3,
 "prompt": "HOSTILE",
 "answer": "Unfriendly; showing opposition",
 "options": [
-"To slow down or block",
-"Unfriendly; showing opposition",
-"Gentle and kind; not harmful",
-"A formal decision agreed at a meeting."
+"Acceptable; legally or logically sound",
+"The basic law of a country.",
+"Merged or combined.",
+"Unfriendly; showing opposition"
 ],
 "order": [],
 "data": {
@@ -641,10 +605,10 @@
 "prompt": "IMPEDE",
 "answer": "To slow down or block",
 "options": [
-"Acceptable; legally or logically sound",
-"The smallest unit of a living thing.",
+"The part of a cell that holds its chromosomes.",
 "To slow down or block",
-"Fully independent, ruling itself."
+"To become less strong",
+"Long and boring"
 ],
 "order": [],
 "data": {
@@ -659,10 +623,10 @@
 "prompt": "JUDICIOUS",
 "answer": "Showing good judgement",
 "options": [
-"Water turning into vapour (gas).",
-"The basic law of a country.",
+"A hollow place in a hill or mountain.",
+"An aircraft designed to maneuver on the water.",
 "Showing good judgement",
-"A newspaper's own opinion article."
+"The smallest unit of a living thing."
 ],
 "order": [],
 "data": {
@@ -672,15 +636,33 @@
 "source": ""
 },
 {
+"id": "lx-162342cd24",
+"level": 2,
+"prompt": "Jurisdiction",
+"answer": "The legal authority a country or agency holds over certain waters or vessels.",
+"options": [
+"A living thing.",
+"The legal authority a country or agency holds over certain waters or vessels.",
+"A crash or impact between two or more vessels.",
+"The part of a cell that holds its chromosomes."
+],
+"order": [],
+"data": {
+"urdu": "دائرہ اختیار"
+},
+"lesson": "ror-b002",
+"source": ""
+},
+{
 "id": "lx-3a7e896bef",
 "level": 1,
 "prompt": "LUCID",
 "answer": "Clear and easy to understand",
 "options": [
+"Driven or pushed forward by a force such as machinery.",
 "Clear and easy to understand",
-"Officially cancelled.",
-"The larger part of a group.",
-"Unusual and not part of normal working conditions."
+"Merged or combined.",
+"A formal international treaty agreed between states."
 ],
 "order": [],
 "data": {
@@ -695,10 +677,10 @@
 "prompt": "majority",
 "answer": "The larger part of a group.",
 "options": [
-"A newspaper's own opinion article.",
-"The larger part of a group.",
-"No longer used; out of date",
-"Water falling from clouds as rain, snow or hail."
+"Famous and respected",
+"To reduce or limit",
+"Short and clear, without extra words.",
+"The larger part of a group."
 ],
 "order": [],
 "data": {
@@ -714,9 +696,9 @@
 "answer": "To move or change course skillfully, especially to keep out of the way of another vessel.",
 "options": [
 "To move or change course skillfully, especially to keep out of the way of another vessel.",
-"Equipment or gear used for a particular task, such as nets or lines for fishing.",
-"A short summary that keeps the main ideas of a passage.",
-"Famous and respected"
+"The quality of deserving praise",
+"Vapour turning back into liquid drops.",
+"A formal speech."
 ],
 "order": [],
 "data": {
@@ -731,10 +713,10 @@
 "prompt": "MERIT",
 "answer": "The quality of deserving praise",
 "options": [
-"To bring together as one",
-"A beginner",
-"Careful not to waste money",
-"The quality of deserving praise"
+"More than one.",
+"To become less strong",
+"The quality of deserving praise",
+"To formally approve and make a treaty legally binding for a country."
 ],
 "order": [],
 "data": {
@@ -749,10 +731,10 @@
 "prompt": "MITIGATE",
 "answer": "To make less severe",
 "options": [
-"To make less severe",
-"Joined together into one.",
-"Practical and realistic",
-"Clear and easy to understand"
+"Acceptable; legally or logically sound",
+"To formally approve and make a treaty legally binding for a country.",
+"An aircraft designed to maneuver on the water.",
+"To make less severe"
 ],
 "order": [],
 "data": {
@@ -762,33 +744,15 @@
 "source": ""
 },
 {
-"id": "lx-e175237b0f",
-"level": 3,
-"prompt": "navigable",
-"answer": "Deep and wide enough for vessels to travel through safely.",
-"options": [
-"A formal international treaty agreed between states.",
-"Clear and easy to understand",
-"Deep and wide enough for vessels to travel through safely.",
-"A formal change or addition made to a law or regulation."
-],
-"order": [],
-"data": {
-"urdu": "جہاز رانی کے قابل"
-},
-"lesson": "ror-b002",
-"source": ""
-},
-{
 "id": "lx-01f9383c70",
 "level": 2,
 "prompt": "NOVICE",
 "answer": "A beginner",
 "options": [
+"A shortage of something",
 "A beginner",
-"The smallest unit of a living thing.",
-"To make less severe",
-"Deep and wide enough for vessels to travel through safely."
+"Careful not to waste money",
+"A formal decision agreed at a meeting."
 ],
 "order": [],
 "data": {
@@ -803,10 +767,10 @@
 "prompt": "nucleus",
 "answer": "The part of a cell that holds its chromosomes.",
 "options": [
-"Very serious",
-"To reduce or limit",
-"The part of a cell that holds its chromosomes.",
-"The smallest unit of a living thing."
+"Unusual and not part of normal working conditions.",
+"Toward the land or shore, away from the open sea.",
+"The legal authority a country or agency holds over certain waters or vessels.",
+"The part of a cell that holds its chromosomes."
 ],
 "order": [],
 "data": {
@@ -821,10 +785,10 @@
 "prompt": "OBSOLETE",
 "answer": "No longer used; out of date",
 "options": [
+"Gentle and kind; not harmful",
 "No longer used; out of date",
-"A formal international treaty agreed between states.",
-"To move or change course skillfully, especially to keep out of the way of another vessel.",
-"A formal speech."
+"Water falling from clouds as rain, snow or hail.",
+"Great energy for a cause"
 ],
 "order": [],
 "data": {
@@ -839,10 +803,10 @@
 "prompt": "organism",
 "answer": "A living thing.",
 "options": [
-"Water turning into vapour (gas).",
-"A formal international treaty agreed between states.",
-"A living thing.",
-"A group of ships sailing together under shared protection or coordination."
+"Equipment or gear used for a particular task, such as nets or lines for fishing.",
+"The part of a cell that holds its chromosomes.",
+"A crash or impact between two or more vessels.",
+"A living thing."
 ],
 "order": [],
 "data": {
@@ -857,10 +821,10 @@
 "prompt": "percentage",
 "answer": "A number out of 100.",
 "options": [
-"A formal decision agreed at a meeting.",
-"Driven or pushed forward by a force such as machinery.",
-"More than one.",
-"A number out of 100."
+"A hollow place in a hill or mountain.",
+"A number out of 100.",
+"Merged or combined.",
+"A beginner"
 ],
 "order": [],
 "data": {
@@ -875,9 +839,9 @@
 "prompt": "plural",
 "answer": "More than one.",
 "options": [
-"A group of ships sailing together under shared protection or coordination.",
-"Vapour turning back into liquid drops.",
-"A boundary line separating Inland Rules Waters from COLREGS Waters.",
+"To move or change course skillfully, especially to keep out of the way of another vessel.",
+"The legal authority a country or agency holds over certain waters or vessels.",
+"A formal speech.",
 "More than one."
 ],
 "order": [],
@@ -894,9 +858,9 @@
 "answer": "Practical and realistic",
 "options": [
 "Practical and realistic",
-"Equipment or gear used for a particular task, such as nets or lines for fishing.",
-"To bring together as one",
-"Having only one house of parliament."
+"To slow down or block",
+"Wise and careful about the future",
+"A newspaper's own opinion article."
 ],
 "order": [],
 "data": {
@@ -911,10 +875,10 @@
 "prompt": "precipitation",
 "answer": "Water falling from clouds as rain, snow or hail.",
 "options": [
-"Equipment or gear used for a particular task, such as nets or lines for fishing.",
 "Water falling from clouds as rain, snow or hail.",
-"Vapour turning back into liquid drops.",
-"A group of ships sailing together under shared protection or coordination."
+"The part of a cell that holds its chromosomes.",
+"A formal decision agreed at a meeting.",
+"Showing good judgement"
 ],
 "order": [],
 "data": {
@@ -929,10 +893,10 @@
 "prompt": "propelled",
 "answer": "Driven or pushed forward by a force such as machinery.",
 "options": [
-"Fully independent, ruling itself.",
-"A sheltered stretch of water near a harbor where ships can lie at anchor.",
+"Wise and careful about the future",
+"To formally approve and make a treaty legally binding for a country.",
 "Driven or pushed forward by a force such as machinery.",
-"The basic law of a country."
+"Not enough; hard to find"
 ],
 "order": [],
 "data": {
@@ -947,10 +911,10 @@
 "prompt": "PRUDENT",
 "answer": "Wise and careful about the future",
 "options": [
-"A number out of 100.",
+"To bring together as one",
+"To remove completely",
 "Wise and careful about the future",
-"A shortage of something",
-"A hollow place in a hill or mountain."
+"The basic law of a country."
 ],
 "order": [],
 "data": {
@@ -965,10 +929,10 @@
 "prompt": "précis",
 "answer": "A short summary that keeps the main ideas of a passage.",
 "options": [
+"A beginner",
 "A short summary that keeps the main ideas of a passage.",
-"Practical and realistic",
-"Merged or combined.",
-"Famous and respected"
+"To slow down or block",
+"To become less strong"
 ],
 "order": [],
 "data": {
@@ -983,10 +947,10 @@
 "prompt": "Ratify",
 "answer": "To formally approve and make a treaty legally binding for a country.",
 "options": [
-"Clear and easy to understand",
+"Famous and respected",
+"A formal international treaty agreed between states.",
 "To formally approve and make a treaty legally binding for a country.",
-"A message from God to a prophet.",
-"Water falling from clouds as rain, snow or hail."
+"A formal decision agreed at a meeting."
 ],
 "order": [],
 "data": {
@@ -1001,10 +965,10 @@
 "prompt": "RECTIFY",
 "answer": "To put right; correct",
 "options": [
-"Famous and respected",
+"A hollow place in a hill or mountain.",
+"To leave the main subject",
 "To put right; correct",
-"Showing good judgement",
-"Great energy for a cause"
+"Gentle and kind; not harmful"
 ],
 "order": [],
 "data": {
@@ -1019,10 +983,10 @@
 "prompt": "resolution",
 "answer": "A formal decision agreed at a meeting.",
 "options": [
-"Great energy for a cause",
+"The smallest unit of a living thing.",
+"To make less severe",
 "A formal decision agreed at a meeting.",
-"To reduce or limit",
-"To become less strong"
+"A shortage of something"
 ],
 "order": [],
 "data": {
@@ -1037,10 +1001,10 @@
 "prompt": "revelation",
 "answer": "A message from God to a prophet.",
 "options": [
-"Joined together into one.",
-"The smallest unit of a living thing.",
 "A message from God to a prophet.",
-"Officially cancelled."
+"Not enough; hard to find",
+"To move or change course skillfully, especially to keep out of the way of another vessel.",
+"A short summary that keeps the main ideas of a passage."
 ],
 "order": [],
 "data": {
@@ -1050,33 +1014,15 @@
 "source": ""
 },
 {
-"id": "lx-f36c12e75c",
-"level": 2,
-"prompt": "roadstead",
-"answer": "A sheltered stretch of water near a harbor where ships can lie at anchor.",
-"options": [
-"A beginner",
-"A sheltered stretch of water near a harbor where ships can lie at anchor.",
-"Skill in making good judgements",
-"An aircraft designed to maneuver on the water."
-],
-"order": [],
-"data": {
-"urdu": "لنگر گاہ"
-},
-"lesson": "ror-b002",
-"source": ""
-},
-{
 "id": "lx-d1d5bc146a",
 "level": 2,
 "prompt": "SCARCE",
 "answer": "Not enough; hard to find",
 "options": [
+"Famous and respected",
 "Not enough; hard to find",
-"The basic law of a country.",
-"A beginner",
-"Driven or pushed forward by a force such as machinery."
+"A short summary that keeps the main ideas of a passage.",
+"To support or strengthen"
 ],
 "order": [],
 "data": {
@@ -1091,10 +1037,10 @@
 "prompt": "seaplane",
 "answer": "An aircraft designed to maneuver on the water.",
 "options": [
+"The larger part of a group.",
+"A formal speech.",
 "An aircraft designed to maneuver on the water.",
-"To make less severe",
-"Not enough; hard to find",
-"To move or change course skillfully, especially to keep out of the way of another vessel."
+"To support or strengthen"
 ],
 "order": [],
 "data": {
@@ -1104,14 +1050,32 @@
 "source": ""
 },
 {
+"id": "lx-1546acda04",
+"level": 3,
+"prompt": "Shoreward",
+"answer": "Toward the land or shore, away from the open sea.",
+"options": [
+"Having only one house of parliament.",
+"Toward the land or shore, away from the open sea.",
+"The fixing of a boundary line separating two areas.",
+"Leaning unfairly to one side."
+],
+"order": [],
+"data": {
+"urdu": "ساحل کی طرف"
+},
+"lesson": "ror-b002",
+"source": ""
+},
+{
 "id": "lx-0aca995b93",
 "level": 1,
 "prompt": "singular",
 "answer": "One person or thing.",
 "options": [
-"Careful not to waste money",
-"Water turning into vapour (gas).",
-"No longer used; out of date",
+"Fully independent, ruling itself.",
+"Great energy for a cause",
+"To reduce or limit",
 "One person or thing."
 ],
 "order": [],
@@ -1127,10 +1091,10 @@
 "prompt": "sovereign",
 "answer": "Fully independent, ruling itself.",
 "options": [
+"A hollow place in a hill or mountain.",
+"One person or thing.",
 "Fully independent, ruling itself.",
-"Unfriendly; showing opposition",
-"Leaning unfairly to one side.",
-"The part of a cell that holds its chromosomes."
+"Showing strong feeling"
 ],
 "order": [],
 "data": {
@@ -1145,10 +1109,10 @@
 "prompt": "TEDIOUS",
 "answer": "Long and boring",
 "options": [
-"Unfriendly; showing opposition",
-"A message from God to a prophet.",
+"The part of a cell that holds its chromosomes.",
+"Great energy for a cause",
 "Long and boring",
-"A sheltered stretch of water near a harbor where ships can lie at anchor."
+"Clear and easy to understand"
 ],
 "order": [],
 "data": {
@@ -1163,10 +1127,10 @@
 "prompt": "unicameral",
 "answer": "Having only one house of parliament.",
 "options": [
-"Deep and wide enough for vessels to travel through safely.",
+"Toward the land or shore, away from the open sea.",
+"Practical and realistic",
 "Having only one house of parliament.",
-"The smallest unit of a living thing.",
-"To make less severe"
+"The farthest outer end or tip of a landform, island, or breakwater."
 ],
 "order": [],
 "data": {
@@ -1182,9 +1146,9 @@
 "answer": "To bring together as one",
 "options": [
 "To bring together as one",
-"To make less severe",
-"Water falling from clouds as rain, snow or hail.",
-"A sheltered stretch of water near a harbor where ships can lie at anchor."
+"Long and boring",
+"Officially cancelled.",
+"Acceptable; legally or logically sound"
 ],
 "order": [],
 "data": {
@@ -1199,10 +1163,10 @@
 "prompt": "VALID",
 "answer": "Acceptable; legally or logically sound",
 "options": [
-"Very serious",
-"To slow down or block",
-"Short and clear, without extra words.",
-"Acceptable; legally or logically sound"
+"Acceptable; legally or logically sound",
+"The quality of deserving praise",
+"A formal speech.",
+"Unfriendly; showing opposition"
 ],
 "order": [],
 "data": {
@@ -1217,10 +1181,10 @@
 "prompt": "WANE",
 "answer": "To become smaller or weaker",
 "options": [
+"Showing strong feeling",
 "To become smaller or weaker",
-"To make less severe",
-"An aircraft designed to maneuver on the water.",
-"The larger part of a group."
+"Skill in making good judgements",
+"The farthest outer end or tip of a landform, island, or breakwater."
 ],
 "order": [],
 "data": {
@@ -1235,10 +1199,10 @@
 "prompt": "ZEAL",
 "answer": "Great energy for a cause",
 "options": [
-"A message from God to a prophet.",
-"Great energy for a cause",
-"Merged or combined.",
-"Very serious"
+"Fully independent, ruling itself.",
+"A short summary that keeps the main ideas of a passage.",
+"A beginner",
+"Great energy for a cause"
 ],
 "order": [],
 "data": {
